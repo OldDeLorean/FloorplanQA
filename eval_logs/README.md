@@ -3,7 +3,9 @@
 Per-question logs of the **JSON-only evaluation** reported in the ICML 2026 paper:
 15 models × 8 tasks × 4 room sets. This is the input condition of the main results and of the appendix tables
 *Question-level accuracy on full dataset* / *on completed answers* and *% token-limit stop reason*.
-Tools were **off** in every run here. The tool-augmented and image-input runs are not part of this release.
+The main-paper results do not use tools: every run in this release uses the JSON-only input with tools **off**.
+The paper's separate tool-augmentation experiment (GPT-4.1 / GPT-4.1-mini with a Python interpreter) and the
+image-input runs (Boxes, Icons, GenImg) are not included in this release.
 
 | | |
 |---|---|
