@@ -2,11 +2,11 @@
 import json, os, numpy as np
 from pathlib import Path
 from typing import Dict, Optional, List
-from src.qa_pairs_generation.utils import generate_qa_pairs_with_subsampling, save_and_info, render_visibility_path, merge_objects_and_openings, _label
+from src.qa_generation.utils import generate_qa_pairs_with_subsampling, save_and_info, render_visibility_path, merge_objects_and_openings, _label
 
 # in your runner
 from functools import partial
-from src.qa_pairs_generation.shortest_path.pathfinder import (
+from src.qa_generation.shortest_path.pathfinder import (
     find_path_room_constrained_blocked,
 )
 

@@ -58,7 +58,7 @@ def swap_object_labels(
     return out
 
 
-from src.qa_pairs_generation.utils import build_room_polygon, get_polygon_centroid, merge_objects_and_openings, _label, generate_qa_pairs_with_subsampling, save_and_info
+from src.qa_generation.utils import build_room_polygon, get_polygon_centroid, merge_objects_and_openings, _label, generate_qa_pairs_with_subsampling, save_and_info
 
 # ---------------- helpers ----------------
 

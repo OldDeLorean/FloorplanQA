@@ -69,7 +69,7 @@ obj_for_movement = {
 
 GEOMETRY_TOLERANCE = 1e-4
 
-from src.qa_pairs_generation.utils import (
+from src.qa_generation.utils import (
     build_room_polygon,
     get_polygon_centroid,
     is_rug_label,

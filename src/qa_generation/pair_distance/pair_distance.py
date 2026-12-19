@@ -3,7 +3,7 @@ import json
 import numpy as np
 from typing import Dict, List
 from functools import partial
-from src.qa_pairs_generation.utils import (
+from src.qa_generation.utils import (
     merge_objects_and_openings,
     render_layout_pair,
     get_polygon_centroid,

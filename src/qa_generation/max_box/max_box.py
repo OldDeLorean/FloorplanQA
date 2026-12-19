@@ -6,7 +6,7 @@ import pandas as pd
 from functools import partial
 from shapely.geometry import Polygon as ShpPolygon
 
-from src.qa_pairs_generation.utils import (
+from src.qa_generation.utils import (
     generate_qa_pairs_with_subsampling,
     save_and_info,
     build_room_polygon,

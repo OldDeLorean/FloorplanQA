@@ -6,7 +6,7 @@ import heapq
 
 from shapely.geometry import Polygon as ShpPolygon, Point, LineString
 from shapely.ops import unary_union
-from src.qa_pairs_generation.utils import build_room_polygon, get_polygon_centroid, is_rug_label, is_light_label, _label
+from src.qa_generation.utils import build_room_polygon, get_polygon_centroid, is_rug_label, is_light_label, _label
 from shapely.geometry.base import BaseGeometry
 
 

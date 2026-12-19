@@ -19,7 +19,7 @@ import matplotlib.patches as patches
 from shapely.validation import make_valid
 
 # Assuming these utilities are in a shared location
-from src.qa_pairs_generation.utils import (
+from src.qa_generation.utils import (
     build_room_polygon,
     # _poly,
     merge_objects_and_openings,
@@ -33,7 +33,7 @@ from src.qa_pairs_generation.utils import (
     is_rug_label,
     is_light_label,
 )
-from src.qa_pairs_generation.placement.objects import kitchen_objects, living_room_objects, bedroom_objects
+from src.qa_generation.placement.objects import kitchen_objects, living_room_objects, bedroom_objects
 
 # ---------------- Object Definitions ----------------
 

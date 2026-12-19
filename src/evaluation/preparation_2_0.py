@@ -12,9 +12,9 @@ All conditions include coordinate grids on images.
 Runs across 8 question types × 200 rooms per dataset.
 
 Usage:
-    python -m src.llm_eval.preparation_2_0
-    python -m src.llm_eval.preparation_2_0 --room_types mixed
-    python -m src.llm_eval.preparation_2_0 --room_types hssd_data_simplified
+    python -m src.evaluation.preparation_2_0
+    python -m src.evaluation.preparation_2_0 --room_types mixed
+    python -m src.evaluation.preparation_2_0 --room_types hssd_data_simplified
 """
 
 import fire
@@ -27,15 +27,15 @@ import base64
 from io import BytesIO
 from PIL import Image
 
-from src.llm_eval.questions_images import (
+from src.evaluation.questions_images import (
     SYSTEM_PROMPTS as SYS_PROMPTS_JSON,
     PROMPTS as PROMPTS_JSON,
 )
-from src.llm_eval.questions_images_only import (
+from src.evaluation.questions_images_only import (
     SYSTEM_PROMPTS as SYS_PROMPTS_IMG_ONLY,
     PROMPTS as PROMPTS_IMG_ONLY,
 )
-from src.llm_eval.questions import (
+from src.evaluation.questions import (
     SYSTEM_PROMPTS as SYS_PROMPTS_TEXT_ONLY,
     PROMPTS as PROMPTS_TEXT_ONLY,
 )

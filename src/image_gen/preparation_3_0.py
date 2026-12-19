@@ -36,11 +36,11 @@ import base64
 from io import BytesIO
 from PIL import Image
 
-from src.llm_eval.questions_images import (
+from src.evaluation.questions_images import (
     SYSTEM_PROMPTS as SYS_PROMPTS_JSON,
     PROMPTS as PROMPTS_JSON,
 )
-from src.llm_eval.questions_images_only import (
+from src.evaluation.questions_images_only import (
     SYSTEM_PROMPTS as SYS_PROMPTS_IMG_ONLY,
     PROMPTS as PROMPTS_IMG_ONLY,
 )

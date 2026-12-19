@@ -5,7 +5,7 @@ import pandas as pd
 from typing import Dict
 from functools import partial
 from shapely.ops import unary_union
-from src.qa_pairs_generation.utils import (
+from src.qa_generation.utils import (
     generate_qa_pairs_with_subsampling,
     save_and_info,
     build_room_polygon,

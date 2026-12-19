@@ -6,7 +6,7 @@ from typing import Union
 
 import json
 
-from src.llm_eval.questions import SYSTEM_PROMPTS, PROMPTS
+from src.evaluation.questions import SYSTEM_PROMPTS, PROMPTS
 
 ###Swap labels ablation
 import copy

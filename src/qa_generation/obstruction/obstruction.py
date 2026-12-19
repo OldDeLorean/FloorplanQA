@@ -4,7 +4,7 @@ import json
 import numpy as np
 from typing import Dict, List
 from functools import partial
-from src.qa_pairs_generation.utils import (
+from src.qa_generation.utils import (
     merge_objects_and_openings,
     render_layout_pair,
     get_polygon_centroid,
@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 from shapely.geometry import Polygon as ShpPolygon, LineString, Point
 from shapely.ops import unary_union
-from src.qa_pairs_generation.utils import get_polygon_centroid
+from src.qa_generation.utils import get_polygon_centroid
 import hashlib
 
 ###Swap labels ablation
@@ -230,7 +230,7 @@ def render_direct_line(
     s = ent_map.get(start_label.strip().lower())
     g = ent_map.get(goal_label.strip().lower())
     if s and g:
-        from src.qa_pairs_generation.utils import get_polygon_centroid
+        from src.qa_generation.utils import get_polygon_centroid
 
         s_cent = get_polygon_centroid(s["points"])
         g_cent = get_polygon_centroid(g["points"])
