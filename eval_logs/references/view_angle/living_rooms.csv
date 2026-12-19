@@ -1,0 +1,601 @@
+layout_id,room_type,object_1,object_2,N_points_obj_1,N_points_obj_2,center_1,center_2,answer,N_objects
+0,living_room,window_1,bookshelf,4,4,"(3.781, 1.9)","(3.65, 0.8)",173.209,19
+1,living_room,floor lamp_1,floor lamp_2,4,4,"(0.225, 0.225)","(4.465, 0.225)",90.0,12
+2,living_room,rug,window_1,4,4,"(3.45, 2.7)","(0.019, 1.6)",107.776,14
+3,living_room,television,floor lamp,4,4,"(2.57, 0.025)","(0.17, 4.075)",30.651,18
+4,living_room,bookshelf,window_2,4,4,"(3.0, 3.95)","(0.019, 2.3)",118.965,18
+5,living_room,window_2,plant,4,4,"(2.45, 4.781)","(0.3, 4.5)",97.446,13
+6,living_room,rug,table lamp,4,4,"(3.0, 3.55)","(1.85, 4.35)",55.176,16
+7,living_room,window_2,side table,4,4,"(3.61, 0.019)","(1.15, 3.5)",35.249,14
+8,living_room,armchair,plant,4,4,"(0.6, 4.4)","(3.8, 3.6)",104.036,14
+9,living_room,rug,window_2,4,4,"(1.6, 2.1)","(0.019, 1.98)",94.341,14
+10,living_room,window_4,window_1,4,4,"(0.019, 2.75)","(1.1, 0.019)",158.405,13
+11,living_room,television,door,4,4,"(0.325, 1.925)","(4.593, 1.36)",97.541,14
+12,living_room,armchair,sofa,4,4,"(2.95, 0.65)","(3.86, 3.19)",19.711,14
+13,living_room,window_1,door,4,4,"(0.019, 1.25)","(4.5, 0.087)",104.55,17
+14,living_room,television,window_1,4,4,"(1.7, 3.25)","(4.5, 0.5)",134.484,14
+15,living_room,window_2,bookshelf,4,4,"(2.21, 0.019)","(3.88, 3.7)",24.403,14
+16,living_room,side table,table lamp,4,4,"(1.5, 2.35)","(1.5, 2.2)",180.0,12
+17,living_room,window_1,bookshelf,4,4,"(1.35, 0.019)","(0.25, 2.0)",29.042,15
+18,living_room,coffee table,window_2,4,4,"(3.35, 1.7)","(5.45, 2.6)",66.801,15
+19,living_room,side table_1,side table_2,4,4,"(3.83, 1.45)","(3.83, 3.95)",0.0,17
+20,living_room,rug,window_1,4,4,"(2.12, 2.57)","(0.019, 1.12)",124.611,21
+21,living_room,bookshelf,tv stand,4,4,"(3.75, 3.57)","(5.15, 1.0)",151.421,15
+22,living_room,plant,rug,4,4,"(0.45, 4.2)","(2.1, 2.85)",129.289,18
+23,living_room,plant,sofa_1,4,4,"(1.2, 0.3)","(3.77, 1.69)",61.593,14
+24,living_room,television,door,4,4,"(2.5, 3.975)","(5.413, 1.95)",124.805,16
+25,living_room,side table,sofa,4,4,"(3.0, 2.7)","(1.65, 2.95)",79.509,13
+26,living_room,window_1,side table,4,4,"(1.1, 0.019)","(5.75, 0.45)",84.704,16
+27,living_room,plant,fireplace,4,4,"(4.18, 4.25)","(1.4, 4.35)",87.94,16
+28,living_room,window_2,floor lamp,4,4,"(3.79, 0.019)","(4.54, 0.35)",66.187,13
+29,living_room,window_2,fireplace,4,4,"(4.481, 2.33)","(0.1, 0.75)",109.832,16
+30,living_room,television,coffee table,4,4,"(2.75, 3.98)","(2.75, 2.85)",180.0,14
+31,living_room,window_2,rug,4,4,"(0.019, 3.25)","(1.7, 3.05)",96.785,13
+32,living_room,window_2,coffee table,4,4,"(0.019, 2.73)","(2.65, 3.55)",72.689,15
+33,living_room,side table_1,window_1,4,4,"(3.45, 3.19)","(5.301, 1.85)",125.902,16
+34,living_room,door,fireplace,4,4,"(0.835, 0.088)","(1.315, 4.8)",5.817,13
+35,living_room,television,armchair_2,4,4,"(1.0, 4.025)","(3.4, 1.6)",135.297,17
+36,living_room,coffee table,television,4,4,"(3.2, 3.2)","(1.9, 0.3)",155.854,16
+37,living_room,sofa_1,plant_2,4,4,"(1.9, 4.55)","(3.55, 3.85)",112.989,16
+38,living_room,side table,sofa_2,4,4,"(1.3, 0.4)","(5.55, 1.9)",70.56,15
+39,living_room,side table,window_1,4,4,"(0.3, 1.1)","(0.019, 1.1)",90.0,13
+40,living_room,side table_2,plant,4,4,"(1.05, 0.4)","(3.98, 4.7)",34.27,15
+41,living_room,bookshelf_2,door,4,4,"(4.09, 3.37)","(0.088, 0.505)",125.599,15
+42,living_room,coffee table,window_1,4,4,"(2.22, 3.78)","(0.019, 0.7)",144.45,17
+43,living_room,side table,rug,4,4,"(1.3, 0.5)","(3.8, 2.15)",56.575,13
+44,living_room,bookshelf,television,4,4,"(2.35, 4.45)","(3.8, 2.0)",149.381,16
+45,living_room,window_5,plant,4,4,"(4.561, 1.8)","(0.2, 2.6)",79.605,19
+46,living_room,window_2,armchair,4,4,"(2.14, 0.019)","(2.2, 0.6)",5.896,14
+47,living_room,television,window_1,4,4,"(2.25, 4.25)","(0.019, 1.1)",144.692,15
+48,living_room,side table_1,sofa_2,4,4,"(3.6, 0.95)","(2.25, 3.4)",28.856,16
+49,living_room,tv stand,coffee table,4,4,"(1.75, 0.2)","(2.6, 1.61)",31.083,12
+50,living_room,window_1,door_2,4,4,"(4.701, 0.425)","(0.088, 0.515)",88.882,19
+51,living_room,tv stand,door,4,4,"(2.6, 0.2)","(3.45, 4.213)",11.959,14
+52,living_room,bookshelf_2,window_1,4,4,"(3.8, 4.35)","(0.019, 1.1)",130.681,13
+53,living_room,plant,fireplace,4,4,"(2.0, 3.6)","(1.25, 3.9)",68.199,16
+54,living_room,sofa,coffee table,4,4,"(1.9, 3.31)","(1.9, 2.16)",180.0,13
+55,living_room,window,plant,4,4,"(1.14, 0.019)","(3.8, 4.75)",29.347,14
+56,living_room,plant,rug,4,4,"(0.3, 3.7)","(2.1, 2.25)",128.853,17
+57,living_room,television,floor lamp,4,4,"(3.1, 0.25)","(4.75, 3.3)",28.413,17
+58,living_room,table lamp,armchair,4,4,"(0.45, 0.7)","(2.8, 1.1)",80.34,15
+59,living_room,plant,coffee table,4,4,"(0.3, 4.2)","(1.2, 3.35)",133.363,13
+60,living_room,armchair,sofa,4,4,"(0.725, 1.705)","(2.45, 1.63)",92.49,14
+61,living_room,bookshelf,rug,4,4,"(4.58, 1.585)","(2.8, 2.07)",74.759,13
+62,living_room,plant,side table,4,4,"(3.8, 0.25)","(1.2, 3.5)",38.66,13
+63,living_room,armchair,table lamp,4,4,"(0.6, 1.9)","(1.25, 1.9)",90.0,15
+64,living_room,table lamp,door,4,4,"(4.43, 4.45)","(4.593, 1.295)",177.042,16
+65,living_room,sofa,fireplace,4,4,"(0.5, 1.725)","(2.32, 0.65)",120.569,9
+66,living_room,door,window_2,4,4,"(0.088, 1.155)","(2.37, 4.771)",32.255,12
+67,living_room,plant,armchair_1,4,4,"(4.25, 5.25)","(0.6, 0.9)",140.001,16
+68,living_room,table lamp,bookshelf,4,4,"(0.4, 3.0)","(1.6, 0.25)",156.425,15
+69,living_room,loveseat,armchair,4,4,"(0.55, 2.35)","(0.9, 0.6)",168.69,12
+70,living_room,floor lamp_1,floor lamp_2,4,4,"(4.8, 0.2)","(0.4, 2.75)",59.906,14
+71,living_room,coffee table,window_2,4,4,"(2.0, 1.9)","(4.481, 3.47)",57.674,16
+72,living_room,window_3,window_1,4,4,"(0.019, 3.8)","(0.019, 1.1)",180.0,21
+73,living_room,rug_2,bookshelf,4,4,"(1.85, 4.45)","(2.85, 4.0)",114.228,14
+74,living_room,window_2,sofa,4,4,"(2.95, 0.019)","(2.95, 1.65)",0.0,14
+75,living_room,tv stand,bookshelf,4,4,"(4.3, 2.86)","(2.1, 0.15)",140.93,15
+76,living_room,window_1,plant,4,4,"(1.1, 0.019)","(0.3, 0.275)",72.255,16
+77,living_room,fireplace,rug_2,4,4,"(0.815, 4.93)","(2.0, 3.85)",132.346,13
+78,living_room,side table_1,plant_1,4,4,"(1.3, 0.95)","(0.35, 0.35)",122.276,16
+79,living_room,sofa_2,window_2,4,4,"(4.05, 2.9)","(0.019, 2.45)",96.37,14
+80,living_room,floor lamp,plant,4,4,"(0.3, 0.3)","(4.5, 0.3)",90.0,13
+81,living_room,coffee table,fireplace,4,4,"(2.7, 2.0)","(1.75, 0.1)",153.435,14
+82,living_room,bookshelf,door,4,4,"(1.5, 4.35)","(4.353, 1.52)",134.768,14
+83,living_room,floor lamp,armchair_1,4,4,"(5.75, 0.25)","(1.45, 1.8)",70.178,14
+84,living_room,side table_2,armchair_1,4,4,"(5.0, 3.7)","(2.6, 3.7)",90.0,19
+85,living_room,floor lamp,tv stand,4,4,"(0.3, 1.45)","(0.2, 2.5)",5.44,12
+86,living_room,side table_2,window_2,4,4,"(3.85, 2.05)","(0.019, 2.4)",84.78,18
+87,living_room,window_2,side table,4,4,"(0.019, 2.4)","(3.25, 1.45)",106.385,12
+88,living_room,side table_1,loveseat_2,4,4,"(1.7, 0.55)","(2.8, 3.75)",18.97,18
+89,living_room,floor lamp,window_1,4,4,"(0.2, 4.0)","(1.2, 0.019)",165.899,14
+90,living_room,armchair,rug_2,4,4,"(1.05, 4.15)","(1.05, 4.15)",90.0,15
+91,living_room,tv stand,bookshelf,4,4,"(0.45, 0.35)","(0.15, 1.3)",17.526,15
+92,living_room,coffee table,table lamp,4,4,"(3.19, 1.53)","(2.29, 2.73)",36.87,12
+93,living_room,window,door,4,4,"(0.93, 3.191)","(0.088, 0.84)",160.295,10
+94,living_room,fireplace,armchair_2,4,4,"(2.5, 4.1)","(3.8, 3.7)",107.103,18
+95,living_room,bookshelf,floor lamp,4,4,"(1.18, 0.7)","(0.3, 4.2)",14.113,13
+96,living_room,window_1,floor lamp,4,4,"(0.87, 0.019)","(3.4, 0.7)",74.935,12
+97,living_room,floor lamp,loveseat,4,4,"(3.45, 0.45)","(1.8, 0.75)",79.695,13
+98,living_room,coffee table,door,4,4,"(0.6, 3.1)","(2.45, 4.412)",54.656,12
+99,living_room,window_2,side table_2,4,4,"(2.45, 0.019)","(4.4, 3.55)",28.91,14
+100,living_room,window_2,plant,4,4,"(2.45, 0.019)","(4.65, 2.15)",45.913,14
+101,living_room,armchair_2,door,4,4,"(3.5, 3.8)","(5.112, 2.0)",138.154,14
+102,living_room,side table,coffee table,4,4,"(0.35, 3.2)","(1.7, 2.3)",123.69,16
+103,living_room,rug_1,side table,4,4,"(1.3, 1.5)","(1.25, 5.4)",0.735,14
+104,living_room,window_2,plant,4,4,"(2.58, 0.019)","(5.05, 3.25)",37.397,14
+105,living_room,coffee table,rug_2,4,4,"(1.3, 1.35)","(0.8, 3.65)",12.265,15
+106,living_room,door,table lamp,4,4,"(0.088, 2.45)","(2.5, 0.6)",127.488,15
+107,living_room,armchair,rug,4,4,"(2.1, 0.9)","(1.9, 3.8)",3.945,13
+108,living_room,sofa_1,window_2,4,4,"(2.45, 1.25)","(1.88, 0.019)",155.154,16
+109,living_room,armchair_3,floor lamp_1,4,4,"(2.545, 0.5)","(4.649, 3.599)",34.174,19
+110,living_room,table lamp,door,4,4,"(1.15, 0.75)","(1.95, 0.088)",129.608,13
+111,living_room,rug,armchair_2,4,4,"(1.905, 3.195)","(0.45, 3.55)",76.289,15
+112,living_room,sofa,tv stand,4,4,"(2.65, 1.5)","(0.2, 1.5)",90.0,17
+113,living_room,armchair_1,tv stand,4,4,"(1.425, 1.0)","(4.27, 2.575)",61.031,14
+114,living_room,sofa_2,window_1,4,4,"(3.1, 2.4)","(4.45, 1.25)",130.426,11
+115,living_room,bookshelf,floor lamp,4,4,"(0.15, 3.7)","(0.35, 0.35)",176.583,12
+116,living_room,rug,coffee table,4,4,"(2.5, 2.5)","(2.5, 2.45)",180.0,15
+117,living_room,window_1,coffee table,4,4,"(0.019, 1.6)","(1.65, 2.0)",76.22,19
+118,living_room,rug,door,4,4,"(2.45, 2.0)","(0.088, 1.01)",112.74,13
+119,living_room,bookshelf,door,4,4,"(1.4, 0.25)","(0.52, 0.088)",100.431,18
+120,living_room,window_2,coffee table,4,4,"(0.019, 1.24)","(2.1, 1.65)",78.854,13
+121,living_room,side table,armchair_1,4,4,"(4.7, 0.6)","(0.5, 0.9)",85.914,17
+122,living_room,window_1,floor lamp_2,4,4,"(3.831, 0.65)","(3.7, 0.15)",165.319,17
+123,living_room,tv stand,plant,4,4,"(5.6, 1.0)","(4.45, 0.25)",123.111,17
+124,living_room,window_1,plant,4,4,"(0.019, 1.1)","(0.15, 0.2)",171.718,14
+125,living_room,window_1,side table,4,4,"(1.1, 0.019)","(2.85, 2.175)",39.066,14
+126,living_room,sofa_1,armchair,4,4,"(2.37, 0.95)","(4.14, 2.15)",55.864,13
+127,living_room,side table_2,sofa,4,4,"(0.35, 3.95)","(0.55, 2.6)",171.573,19
+128,living_room,plant,door,4,4,"(0.4, 4.7)","(1.95, 0.088)",161.424,17
+129,living_room,side table_1,armchair_3,4,4,"(5.3, 1.55)","(0.6, 4.2)",60.584,20
+130,living_room,rug,floor lamp,4,4,"(3.9, 3.355)","(0.35, 3.96)",80.328,13
+131,living_room,armchair,side table_1,4,4,"(4.35, 2.6)","(0.1, 2.6)",90.0,18
+132,living_room,sofa_2,window_1,4,4,"(4.05, 2.95)","(1.6, 0.019)",140.108,14
+133,living_room,window_2,television,4,4,"(0.019, 2.49)","(0.9, 4.1)",28.688,14
+134,living_room,door,window_1,4,4,"(1.95, 0.088)","(0.019, 1.6)",51.939,12
+135,living_room,side table,table lamp,4,4,"(3.96, 2.93)","(3.96, 2.93)",90.0,14
+136,living_room,window_3,sofa,4,4,"(0.019, 3.98)","(2.15, 2.55)",123.863,15
+137,living_room,window_1,side table_1,4,4,"(0.019, 0.86)","(1.05, 1.31)",66.42,15
+138,living_room,floor lamp,side table,4,4,"(2.1, 1.2)","(1.7, 1.1)",104.036,17
+139,living_room,sofa_2,door,4,4,"(2.25, 1.8)","(0.95, 0.088)",142.789,9
+140,living_room,side table_2,bookshelf,4,4,"(2.25, 0.45)","(5.189, 0.15)",95.828,20
+141,living_room,tv stand,plant,4,4,"(3.06, 0.2)","(0.25, 4.1)",35.773,18
+142,living_room,fireplace,window_3,4,4,"(4.7, 1.6)","(3.72, 0.019)",148.207,16
+143,living_room,window_3,side table,4,4,"(1.1, 4.181)","(4.35, 2.25)",120.717,14
+144,living_room,window_1,coffee table,4,4,"(0.019, 1.2)","(1.55, 1.435)",81.274,11
+145,living_room,bookshelf,side table_2,4,4,"(3.0, 5.35)","(1.45, 4.85)",107.879,19
+146,living_room,door,window_1,4,4,"(0.088, 0.535)","(0.93, 3.881)",14.125,12
+147,living_room,door,sofa,4,4,"(1.24, 4.152)","(1.6, 0.45)",174.446,14
+148,living_room,table lamp,television,4,4,"(4.15, 0.35)","(2.25, 3.7)",29.56,13
+149,living_room,coffee table,television,4,4,"(1.99, 2.97)","(2.85, 0.1)",163.319,16
+150,living_room,side table,tv stand,4,4,"(1.15, 2.2)","(2.7, 3.8)",44.091,15
+151,living_room,bookshelf,side table,4,4,"(4.3, 0.35)","(2.92, 0.7)",75.769,15
+152,living_room,coffee table,side table,4,4,"(2.0, 2.95)","(3.15, 0.55)",154.398,14
+153,living_room,bookshelf,window_4,4,4,"(2.65, 0.8)","(5.981, 2.45)",63.649,19
+154,living_room,armchair,table lamp,4,4,"(1.2, 0.476)","(1.05, 3.626)",2.726,13
+155,living_room,coffee table,rug,4,4,"(1.55, 3.15)","(0.925, 3.15)",90.0,14
+156,living_room,television,window_2,4,4,"(3.6, 0.025)","(5.061, 2.36)",32.034,14
+157,living_room,fireplace,coffee table,4,4,"(2.515, 4.72)","(2.515, 3.6)",180.0,14
+158,living_room,door,rug,4,4,"(1.45, 5.913)","(1.125, 1.7)",175.589,15
+159,living_room,door,bookshelf,4,4,"(0.088, 0.47)","(4.0, 1.1)",80.851,13
+160,living_room,side table_2,sofa_1,4,4,"(4.05, 1.45)","(2.6, 1.45)",90.0,17
+161,living_room,window_3,plant,4,4,"(3.975, 1.1)","(0.925, 5.625)",33.981,17
+162,living_room,rug,sofa,4,4,"(3.005, 2.9)","(3.1, 2.95)",62.241,17
+163,living_room,plant,table lamp_1,4,4,"(4.29, 1.4)","(4.16, 1.95)",13.299,15
+164,living_room,sofa,armchair,4,4,"(2.51, 1.495)","(4.3, 3.35)",43.978,14
+165,living_room,side table_2,side table_1,4,4,"(4.1, 0.9)","(0.2, 0.9)",90.0,20
+166,living_room,plant,window_1,4,4,"(0.15, 0.2)","(1.1, 3.981)",14.104,16
+167,living_room,floor lamp_2,television,4,4,"(1.6, 0.3)","(2.1, 4.745)",6.418,14
+168,living_room,rug,side table_1,4,4,"(2.4, 2.45)","(1.05, 3.65)",48.366,22
+169,living_room,window_2,armchair_3,4,4,"(0.019, 2.4)","(0.6, 3.9)",21.173,16
+170,living_room,plant,window_1,4,4,"(3.67, 0.5)","(0.019, 0.72)",86.552,14
+171,living_room,window_1,television,4,4,"(0.019, 1.1)","(3.6, 3.85)",52.478,15
+172,living_room,coffee table,sofa,4,4,"(4.87, 1.945)","(3.72, 1.47)",112.443,13
+173,living_room,plant,fireplace,4,4,"(0.4, 0.4)","(1.5, 4.9)",13.736,13
+174,living_room,window_2,rug,4,4,"(0.019, 3.75)","(2.0, 3.2)",105.517,14
+175,living_room,side table_2,plant,4,4,"(2.2, 0.5)","(4.95, 0.35)",93.122,20
+176,living_room,rug,window_3,4,4,"(1.75, 2.9)","(3.4, 0.019)",150.199,16
+177,living_room,bookshelf,side table,4,4,"(0.15, 2.65)","(2.68, 0.3)",132.888,14
+178,living_room,plant,table lamp,4,4,"(4.2, 4.4)","(3.495, 1.45)",166.559,14
+179,living_room,door,window_2,4,4,"(0.515, 5.413)","(2.42, 0.019)",160.548,17
+180,living_room,armchair_2,plant,4,4,"(3.5, 3.7)","(5.45, 1.7)",135.725,17
+181,living_room,plant_2,window_2,4,4,"(3.37, 4.0)","(0.019, 4.25)",85.733,14
+182,living_room,armchair_1,plant,4,4,"(4.39, 2.75)","(4.64, 4.58)",7.779,19
+183,living_room,window_2,door,4,4,"(3.26, 0.019)","(0.78, 4.333)",29.893,15
+184,living_room,sofa_1,armchair,4,4,"(3.55, 1.0)","(2.2, 2.7)",38.454,16
+185,living_room,rug_1,coffee table,4,4,"(1.75, 4.55)","(1.75, 4.6)",0.0,17
+186,living_room,table lamp,sofa_1,4,4,"(0.2, 1.45)","(1.65, 1.45)",90.0,14
+187,living_room,floor lamp,armchair_1,4,4,"(0.4, 3.2)","(4.6, 0.9)",118.706,17
+188,living_room,bookshelf,television,4,4,"(2.85, 4.6)","(2.35, 5.67)",25.046,15
+189,living_room,armchair,table lamp,4,4,"(0.6, 0.9)","(1.15, 0.85)",95.194,15
+190,living_room,rug,armchair_1,4,4,"(1.95, 2.0)","(2.3, 0.65)",165.466,15
+191,living_room,door,television,4,4,"(0.9, 0.088)","(2.4, 0.2)",85.73,14
+192,living_room,rug_2,plant_2,4,4,"(0.4, 2.45)","(0.3, 0.3)",177.337,18
+193,living_room,table lamp_2,armchair,4,4,"(1.25, 0.625)","(0.6, 0.8)",74.932,19
+194,living_room,window_2,window_3,4,4,"(0.019, 2.45)","(0.019, 3.8)",0.0,16
+195,living_room,tv stand,coffee table,4,4,"(0.2, 2.2)","(2.5, 2.85)",74.219,14
+196,living_room,plant_2,armchair_1,4,4,"(0.3, 0.3)","(3.19, 5.5)",29.064,13
+197,living_room,window,door,4,4,"(5.091, 1.33)","(2.33, 4.193)",43.961,13
+198,living_room,rug,window_1,4,4,"(2.35, 1.8)","(3.95, 1.25)",108.97,12
+199,living_room,plant_1,rug_2,4,4,"(0.7, 3.8)","(1.1, 0.75)",172.528,14
+200,living_room,side table_2,tv stand,4,4,"(1.2, 2.5)","(1.7, 0.9)",162.646,16
+201,living_room,door_2,side table_1,4,4,"(0.088, 0.585)","(1.1, 2.89)",23.704,14
+202,living_room,armchair_2,sofa,4,4,"(4.1, 3.0)","(2.5, 3.05)",88.21,17
+203,living_room,rug,plant_2,4,4,"(2.75, 2.0)","(5.0, 0.4)",125.417,20
+204,living_room,floor lamp_2,side table_2,4,4,"(3.35, 4.25)","(0.25, 2.85)",114.305,16
+205,living_room,television,window_3,4,4,"(2.0, 5.7)","(3.255, 0.019)",167.543,20
+206,living_room,armchair,window_2,4,4,"(1.0, 4.1)","(2.45, 0.019)",160.44,11
+207,living_room,side table_1,television,4,4,"(1.05, 3.75)","(3.8, 2.25)",118.61,19
+208,living_room,window_1,door,4,4,"(4.95, 1.25)","(0.95, 0.088)",106.199,14
+209,living_room,side table,coffee table,4,4,"(3.65, 2.0)","(1.65, 2.0)",90.0,10
+210,living_room,coffee table,plant_2,4,4,"(4.05, 2.0)","(0.4, 3.8)",63.75,16
+211,living_room,table lamp_1,sofa,4,4,"(2.05, 0.65)","(2.05, 2.3)",0.0,19
+212,living_room,fireplace,bookshelf_2,4,4,"(2.9, 5.5)","(4.0, 5.45)",92.603,23
+213,living_room,floor lamp,coffee table,4,4,"(0.4, 3.4)","(2.7, 1.6)",128.047,16
+214,living_room,television,fireplace,4,4,"(1.6, 0.025)","(1.6, 0.1)",0.0,15
+215,living_room,window_2,window_1,4,4,"(0.019, 2.45)","(0.019, 1.1)",180.0,15
+216,living_room,door,window,4,4,"(2.08, 0.088)","(4.861, 0.84)",74.869,13
+217,living_room,plant_1,window_2,4,4,"(0.3, 0.4)","(2.45, 0.019)",100.049,18
+218,living_room,floor lamp,door,4,4,"(3.78, 0.5)","(1.455, 0.088)",100.049,15
+219,living_room,television,floor lamp,4,4,"(2.0, 0.275)","(0.4, 0.4)",85.533,13
+220,living_room,floor lamp_2,window,4,4,"(3.4, 4.2)","(2.53, 4.481)",72.1,17
+221,living_room,floor lamp,side table,4,4,"(0.25, 1.3)","(1.15, 1.9)",56.31,15
+222,living_room,door,rug,4,4,"(2.488, 5.913)","(1.65, 1.751)",168.616,16
+223,living_room,armchair_2,door_1,4,4,"(5.5, 2.1)","(0.95, 3.912)",68.285,17
+224,living_room,plant,bookshelf,4,4,"(2.42, 1.42)","(0.15, 2.075)",73.905,16
+225,living_room,plant,bookshelf_1,4,4,"(5.0, 4.2)","(1.6, 4.25)",89.157,17
+226,living_room,window,floor lamp,4,4,"(1.22, 0.019)","(3.88, 0.3)",83.97,13
+227,living_room,rug,television,4,4,"(1.505, 2.57)","(1.1, 0.25)",170.098,13
+228,living_room,floor lamp,door,4,4,"(4.2, 0.4)","(1.45, 0.088)",96.473,12
+229,living_room,window_3,rug,4,4,"(3.09, 4.23)","(1.1, 3.3)",115.048,15
+230,living_room,tv stand,fireplace,4,4,"(3.6, 4.3)","(5.1, 1.6)",150.945,16
+231,living_room,bookshelf,armchair_1,4,4,"(0.15, 1.0)","(2.9, 3.7)",45.526,16
+232,living_room,floor lamp,table lamp,4,4,"(2.05, 0.8)","(3.35, 0.7)",94.399,17
+233,living_room,door,television,4,4,"(3.45, 3.912)","(4.15, 0.075)",169.661,16
+234,living_room,window_1,rug,4,4,"(0.019, 0.92)","(2.025, 2.05)",60.607,16
+235,living_room,side table_2,side table_1,4,4,"(4.62, 1.77)","(1.22, 3.27)",66.194,15
+236,living_room,floor lamp,window_2,4,4,"(0.3, 4.7)","(3.981, 2.45)",121.435,13
+237,living_room,side table,plant,4,4,"(1.15, 0.71)","(0.2, 0.25)",115.837,14
+238,living_room,side table,bookshelf,4,4,"(4.05, 0.55)","(4.5, 3.85)",7.765,15
+239,living_room,sofa_1,window_1,4,4,"(2.25, 2.25)","(4.781, 0.55)",123.888,17
+240,living_room,floor lamp,window_1,4,4,"(4.7, 2.9)","(0.019, 1.21)",109.851,14
+241,living_room,armchair_1,bookshelf_1,4,4,"(2.4, 1.0)","(0.55, 0.15)",114.677,17
+242,living_room,sofa,ottoman,4,4,"(1.1, 0.65)","(1.4, 4.0)",5.117,20
+243,living_room,plant,armchair,4,4,"(0.3, 5.6)","(0.6, 0.8)",176.424,12
+244,living_room,window_2,sofa,4,4,"(5.281, 3.11)","(2.625, 1.95)",113.593,17
+245,living_room,plant_1,window,4,4,"(4.47, 2.65)","(4.601, 2.31)",158.929,13
+246,living_room,plant_1,rug,4,4,"(0.3, 3.0)","(1.9, 1.9)",124.509,16
+247,living_room,bookshelf,armchair_1,4,4,"(2.6, 0.15)","(5.22, 2.5)",48.11,15
+248,living_room,tv stand,bookshelf,4,4,"(0.2, 2.82)","(0.15, 0.4)",178.816,19
+249,living_room,rug,door,4,4,"(2.15, 3.95)","(0.84, 0.088)",161.263,15
+250,living_room,rug,tv stand,4,4,"(1.45, 3.025)","(4.27, 3.03)",89.898,13
+251,living_room,coffee table,floor lamp,4,4,"(1.55, 2.73)","(1.3, 0.25)",174.244,13
+252,living_room,plant,side table_2,4,4,"(0.15, 3.6)","(2.88, 4.15)",78.609,14
+253,living_room,coffee table,table lamp,4,4,"(2.55, 1.55)","(4.05, 0.45)",126.254,14
+254,living_room,television,table lamp_1,4,4,"(4.175, 2.225)","(2.75, 0.25)",144.189,16
+255,living_room,armchair_2,window_1,4,4,"(3.1, 1.7)","(0.019, 1.1)",101.02,19
+256,living_room,side table_1,bookshelf_2,4,4,"(0.95, 2.95)","(4.35, 4.25)",69.075,18
+257,living_room,window_1,plant,4,4,"(1.1, 0.019)","(0.25, 0.25)",74.796,11
+258,living_room,bookshelf_2,television,4,4,"(3.0, 3.95)","(1.75, 4.09)",83.61,18
+259,living_room,floor lamp,tv stand,4,4,"(1.9, 0.3)","(4.025, 3.15)",36.709,13
+260,living_room,door,window_2,4,4,"(0.62, 5.042)","(2.38, 0.019)",160.69,14
+261,living_room,rug,coffee table,4,4,"(1.7, 1.85)","(2.1, 1.65)",116.565,14
+262,living_room,plant_1,window_2,4,4,"(0.35, 0.25)","(1.55, 0.019)",100.896,18
+263,living_room,side table,window_1,4,4,"(1.13, 1.95)","(3.461, 1.29)",105.809,13
+264,living_room,television,rug,4,4,"(3.8, 3.75)","(1.6, 3.85)",87.397,15
+265,living_room,floor lamp,tv stand,4,4,"(3.8, 4.8)","(2.64, 4.8)",90.0,18
+266,living_room,sofa_2,rug,4,4,"(4.25, 2.6)","(2.75, 2.75)",84.289,18
+267,living_room,side table,door,4,4,"(3.05, 3.3)","(0.088, 0.9)",129.017,12
+268,living_room,door,bookshelf,4,4,"(3.5, 4.913)","(1.0, 1.65)",142.542,16
+269,living_room,window_3,rug,4,4,"(0.019, 1.75)","(1.9, 2.5)",68.262,14
+270,living_room,side table,coffee table,4,4,"(4.8, 1.06)","(2.7, 2.36)",58.241,14
+271,living_room,window_2,bookshelf,4,4,"(0.019, 2.42)","(4.14, 4.15)",67.227,16
+272,living_room,plant_1,television,4,4,"(5.7, 0.35)","(0.2, 1.55)",77.692,15
+273,living_room,armchair_2,armchair_1,4,4,"(2.835, 1.87)","(1.635, 1.87)",90.0,14
+274,living_room,door,rug,4,4,"(1.45, 0.088)","(3.3, 1.9)",45.595,11
+275,living_room,armchair_1,window_3,4,4,"(2.4, 3.5)","(3.74, 0.019)",158.946,16
+276,living_room,window_1,side table,4,4,"(0.019, 1.1)","(2.05, 4.65)",29.774,15
+277,living_room,plant,sofa,4,4,"(0.3, 0.3)","(3.65, 3.14)",49.71,14
+278,living_room,plant,rug,4,4,"(4.506, 4.05)","(1.5, 2.4)",118.762,13
+279,living_room,floor lamp,fireplace,4,4,"(4.1, 0.55)","(1.965, 0.1)",101.902,14
+280,living_room,door,coffee table,4,4,"(3.4, 0.088)","(2.8, 2.25)",15.51,13
+281,living_room,side table_2,table lamp_1,4,4,"(3.75, 3.05)","(1.25, 3.0)",91.146,17
+282,living_room,floor lamp,bookshelf,4,4,"(3.8, 0.4)","(2.6, 4.85)",15.092,14
+283,living_room,television,window_1,4,4,"(2.89, 0.2)","(3.601, 1.52)",28.309,14
+284,living_room,side table,armchair_2,4,4,"(1.2, 4.725)","(3.6, 4.6)",92.981,11
+285,living_room,fireplace,floor lamp,4,4,"(0.96, 3.4)","(4.3, 3.3)",91.715,15
+286,living_room,television,coffee table,4,4,"(3.1, 0.2)","(1.8, 2.6)",28.443,12
+287,living_room,window_2,door,4,4,"(2.43, 0.019)","(0.088, 1.96)",50.349,13
+288,living_room,bookshelf,armchair_1,4,4,"(3.605, 1.5)","(0.48, 3.6)",56.099,15
+289,living_room,window_1,side table,4,4,"(1.1, 0.019)","(1.9, 0.4)",64.534,13
+290,living_room,rug,armchair_1,4,4,"(1.5, 2.4)","(3.1, 0.8)",135.0,15
+291,living_room,armchair_1,fireplace,4,4,"(3.2, 5.4)","(4.9, 4.1)",127.405,17
+292,living_room,bookshelf,window_1,4,4,"(2.05, 4.65)","(0.019, 1.1)",150.226,13
+293,living_room,tv stand,floor lamp,4,4,"(3.7, 3.55)","(0.45, 0.75)",130.746,11
+294,living_room,plant_1,sofa_2,4,4,"(1.25, 0.25)","(3.35, 0.55)",81.87,16
+295,living_room,door,loveseat,4,4,"(0.95, 0.088)","(2.05, 2.6)",23.649,16
+296,living_room,table lamp_2,sofa,4,4,"(4.425, 2.075)","(2.3, 2.15)",87.979,19
+297,living_room,armchair_1,loveseat,4,4,"(2.0, 3.575)","(2.05, 2.225)",177.879,19
+298,living_room,rug,plant,4,4,"(2.425, 2.1)","(0.35, 0.35)",130.143,16
+299,living_room,ottoman,floor lamp,4,4,"(3.43, 3.32)","(3.18, 3.8)",27.512,16
+300,living_room,fireplace,bookshelf_2,4,4,"(4.9, 2.1)","(4.85, 3.3)",2.386,19
+301,living_room,armchair_2,coffee table,4,4,"(0.6, 0.7)","(4.0, 1.86)",71.162,16
+302,living_room,floor lamp,window,4,4,"(1.03, 3.7)","(0.019, 1.12)",158.602,10
+303,living_room,tv stand,coffee table,4,4,"(2.89, 3.6)","(1.6, 2.55)",129.144,16
+304,living_room,bookshelf,side table,4,4,"(4.5, 1.95)","(4.4, 3.0)",5.44,14
+305,living_room,armchair,plant,4,4,"(0.6, 3.4)","(3.2, 0.25)",140.464,15
+306,living_room,sofa,plant,4,4,"(0.55, 3.9)","(0.35, 5.6)",6.71,14
+307,living_room,floor lamp,window_3,4,4,"(1.3, 0.9)","(0.019, 1.63)",60.323,17
+308,living_room,floor lamp,bookshelf,4,4,"(3.05, 0.25)","(5.28, 3.38)",35.468,15
+309,living_room,sofa,armchair_3,4,4,"(3.45, 2.1)","(0.5, 4.6)",49.72,16
+310,living_room,table lamp,television,4,4,"(1.1, 1.1)","(0.2, 3.5)",20.556,14
+311,living_room,sofa,coffee table,4,4,"(2.1, 1.5)","(3.4, 1.5)",90.0,18
+312,living_room,fireplace,rug,4,4,"(1.6, 0.1)","(2.55, 2.25)",23.839,15
+313,living_room,floor lamp,coffee table,4,4,"(0.35, 4.75)","(1.6, 2.4)",151.991,12
+314,living_room,side table_1,window_1,4,4,"(1.25, 1.95)","(1.38, 0.019)",176.149,14
+315,living_room,window_1,floor lamp,4,4,"(0.019, 1.1)","(0.45, 0.45)",146.453,16
+316,living_room,door,fireplace,4,4,"(3.9, 0.088)","(5.4, 1.5)",46.731,18
+317,living_room,coffee table,window_2,4,4,"(1.95, 2.7)","(2.4, 4.95)",11.31,16
+318,living_room,bookshelf_1,door,4,4,"(0.1, 0.34)","(1.605, 0.088)",99.506,17
+319,living_room,window_1,armchair_1,4,4,"(4.781, 1.33)","(1.29, 2.35)",73.713,16
+320,living_room,window_1,coffee table,4,4,"(0.019, 0.65)","(1.7, 2.09)",49.416,13
+321,living_room,bookshelf,side table_1,4,4,"(3.2, 0.2)","(1.15, 1.25)",62.879,17
+322,living_room,coffee table,loveseat_2,4,4,"(2.75, 1.75)","(4.05, 0.8)",126.158,12
+323,living_room,rug_2,coffee table,4,4,"(0.85, 5.0)","(2.2, 2.75)",149.036,13
+324,living_room,rug,table lamp_2,4,4,"(2.665, 3.15)","(4.015, 1.95)",131.634,18
+325,living_room,fireplace,armchair,4,4,"(3.19, 3.54)","(4.79, 2.8)",114.821,13
+326,living_room,armchair_2,fireplace,4,4,"(1.9, 2.5)","(5.7, 1.0)",111.541,16
+327,living_room,pouf_2,side table,4,4,"(3.45, 4.6)","(1.0, 1.35)",142.989,17
+328,living_room,door,sofa,4,4,"(4.165, 4.173)","(1.6, 1.95)",130.914,11
+329,living_room,floor lamp,sofa,4,4,"(2.005, 4.425)","(3.83, 1.45)",148.473,12
+330,living_room,door,rug,4,4,"(0.68, 0.087)","(1.89, 3.35)",20.346,15
+331,living_room,loveseat,side table_1,4,4,"(1.0, 2.45)","(1.25, 3.55)",12.804,13
+332,living_room,television,armchair,4,4,"(0.1, 2.0)","(4.3, 3.3)",72.801,14
+333,living_room,window_2,television,4,4,"(5.781, 2.41)","(4.25, 2.04)",103.586,13
+334,living_room,armchair_2,rug_2,4,4,"(3.37, 2.0)","(2.285, 3.1)",44.607,16
+335,living_room,armchair,sofa,4,4,"(3.17, 0.5)","(1.9, 3.85)",20.762,13
+336,living_room,rug,door,4,4,"(1.55, 2.25)","(0.55, 4.913)",20.582,15
+337,living_room,tv stand,armchair_1,4,4,"(3.16, 0.2)","(1.56, 2.42)",35.781,14
+338,living_room,side table,window_1,4,4,"(1.25, 4.85)","(0.019, 1.1)",161.827,16
+339,living_room,fireplace,bookshelf,4,4,"(1.71, 0.1)","(0.55, 2.95)",22.147,14
+340,living_room,window_2,fireplace,4,4,"(2.45, 4.781)","(4.9, 2.2)",136.492,15
+341,living_room,floor lamp,door_1,4,4,"(4.48, 0.3)","(1.685, 0.088)",94.338,17
+342,living_room,plant,floor lamp,4,4,"(0.25, 3.65)","(1.15, 0.25)",165.174,15
+343,living_room,tv stand,window_1,4,4,"(5.1, 1.885)","(0.019, 0.83)",101.73,13
+344,living_room,table lamp,coffee table,4,4,"(1.2, 3.85)","(2.65, 1.75)",145.376,15
+345,living_room,bookshelf,armchair_2,4,4,"(0.5, 5.85)","(0.5, 4.4)",180.0,17
+346,living_room,floor lamp,television,4,4,"(2.9, 4.0)","(4.6, 2.8)",125.218,13
+347,living_room,rug,floor lamp,4,4,"(2.93, 2.4)","(1.995, 4.55)",23.503,14
+348,living_room,coffee table,window_2,4,4,"(1.4, 3.95)","(2.15, 0.019)",169.198,12
+349,living_room,rug,bookshelf,4,4,"(1.45, 1.9)","(3.35, 2.8)",64.654,14
+350,living_room,armchair_2,window_3,4,4,"(1.9, 3.0)","(0.019, 0.6)",141.912,16
+351,living_room,bookshelf_1,side table_3,4,4,"(0.25, 4.27)","(3.4, 3.17)",109.25,19
+352,living_room,tv stand,rug,4,4,"(0.2, 2.06)","(3.25, 2.9)",74.602,15
+353,living_room,window_1,sofa,4,4,"(3.481, 1.652)","(2.75, 1.8)",78.554,14
+354,living_room,door,floor lamp,4,4,"(0.959, 4.213)","(3.374, 1.8)",134.976,13
+355,living_room,sofa,armchair_2,4,4,"(2.55, 2.65)","(0.4, 0.7)",132.207,14
+356,living_room,loveseat,fireplace,4,4,"(3.8, 1.5)","(0.5, 0.3)",109.983,14
+357,living_room,television,floor lamp,4,4,"(4.675, 1.06)","(0.2, 3.88)",57.782,14
+358,living_room,plant,floor lamp,4,4,"(5.25, 1.85)","(5.2, 3.7)",1.548,16
+359,living_room,door,side table,4,4,"(3.385, 0.088)","(2.7, 0.55)",56.002,14
+360,living_room,window_1,window_2,4,4,"(0.95, 0.019)","(2.0, 0.019)",90.0,14
+361,living_room,rug,side table_1,4,4,"(2.6, 1.95)","(1.95, 2.9)",34.38,16
+362,living_room,television,rug_2,4,4,"(0.1, 1.25)","(2.75, 3.3)",52.275,14
+363,living_room,door,television,4,4,"(1.45, 0.088)","(3.6, 0.275)",85.029,14
+364,living_room,tv stand,table lamp,4,4,"(2.04, 4.21)","(3.29, 1.16)",157.714,12
+365,living_room,sofa_2,bookshelf,4,4,"(0.45, 3.35)","(4.75, 3.3)",90.666,12
+366,living_room,television,tv stand,4,4,"(5.275, 2.25)","(5.275, 2.25)",90.0,12
+367,living_room,rug,plant,4,4,"(2.1, 3.2)","(0.3, 0.4)",147.265,15
+368,living_room,window_2,rug,4,4,"(2.981, 2.6)","(1.5, 2.4)",97.691,13
+369,living_room,plant_2,window_1,4,4,"(1.885, 4.2)","(0.019, 1.28)",147.42,16
+370,living_room,armchair_1,window_2,4,4,"(0.45, 0.6)","(0.019, 2.36)",13.76,16
+371,living_room,rug,window_2,4,4,"(3.65, 2.375)","(2.61, 3.921)",33.929,15
+372,living_room,floor lamp,window_1,4,4,"(4.49, 0.3)","(0.019, 0.93)",81.979,13
+373,living_room,floor lamp,door,4,4,"(1.25, 0.55)","(3.412, 0.77)",84.19,14
+374,living_room,armchair,bookshelf,4,4,"(0.45, 1.0)","(0.55, 5.16)",1.377,12
+375,living_room,tv stand,door,4,4,"(4.75, 2.0)","(3.39, 3.912)",35.424,14
+376,living_room,armchair_1,armchair_2,4,4,"(0.5, 0.5)","(1.9, 0.5)",90.0,15
+377,living_room,armchair_2,plant,4,4,"(2.35, 0.8)","(5.5, 0.2)",100.784,17
+378,living_room,floor lamp,bookshelf_2,4,4,"(0.2, 0.4)","(3.6, 4.95)",36.769,12
+379,living_room,plant,door,4,4,"(0.3, 0.3)","(0.994, 0.088)",106.987,15
+380,living_room,side table,armchair_1,4,4,"(3.29, 0.45)","(3.89, 4.35)",8.746,17
+381,living_room,plant,window_1,4,4,"(0.175, 0.275)","(0.96, 0.019)",108.062,11
+382,living_room,fireplace,armchair_1,4,4,"(0.1, 1.6)","(0.6, 2.45)",30.466,13
+383,living_room,armchair_1,tv stand,4,4,"(2.6, 3.24)","(4.0, 3.37)",84.695,17
+384,living_room,side table_1,tv stand,4,4,"(0.55, 3.4)","(5.165, 2.05)",106.305,15
+385,living_room,window_3,rug,4,4,"(0.019, 3.3)","(1.25, 3.05)",101.48,14
+386,living_room,table lamp,rug_1,4,4,"(0.3, 3.55)","(1.6, 4.25)",61.699,20
+387,living_room,door,rug,4,4,"(0.088, 2.45)","(2.5, 2.0)",100.568,15
+388,living_room,sofa,rug,4,4,"(2.5, 2.5)","(1.95, 2.0)",132.274,13
+389,living_room,bookshelf_1,fireplace,4,4,"(0.98, 0.15)","(2.03, 0.1)",92.726,18
+390,living_room,floor lamp,table lamp,4,4,"(3.98, 4.58)","(0.25, 2.45)",119.728,13
+391,living_room,fireplace,coffee table,4,4,"(2.75, 0.1)","(2.7, 1.95)",1.548,19
+392,living_room,coffee table,window_2,4,4,"(3.05, 1.75)","(0.019, 2.45)",76.996,12
+393,living_room,rug,side table,4,4,"(1.75, 1.95)","(4.4, 0.4)",120.324,15
+394,living_room,coffee table,window_1,4,4,"(2.6, 3.0)","(4.961, 0.65)",134.866,14
+395,living_room,side table_2,sofa,4,4,"(3.85, 3.71)","(2.6, 4.06)",74.358,20
+396,living_room,table lamp_2,floor lamp,4,4,"(3.0, 3.04)","(2.01, 0.3)",160.135,17
+397,living_room,window_2,side table_1,4,4,"(4.75, 2.45)","(1.2, 3.3)",76.535,17
+398,living_room,window,door,4,4,"(0.8, 0.019)","(0.088, 1.05)",34.629,9
+399,living_room,floor lamp,window_2,4,4,"(0.5, 4.05)","(4.95, 3.1)",102.051,18
+400,living_room,coffee table,plant,4,4,"(1.2, 2.5)","(3.75, 0.3)",130.786,14
+401,living_room,bookshelf,side table_1,4,4,"(2.1, 5.5)","(4.011, 2.578)",146.815,16
+402,living_room,television,window_1,4,4,"(1.9, 0.1)","(0.019, 0.4)",80.938,15
+403,living_room,armchair,table lamp,4,4,"(2.9, 1.4)","(4.35, 0.75)",114.146,18
+404,living_room,window_2,armchair_2,4,4,"(5.0, 2.04)","(2.9, 3.9)",48.468,16
+405,living_room,window_2,side table_1,4,4,"(0.019, 2.29)","(1.25, 1.85)",109.669,19
+406,living_room,rug_2,tv stand,4,4,"(3.7, 3.1)","(2.8, 3.3)",77.471,13
+407,living_room,sofa,door,4,4,"(2.0, 2.73)","(0.088, 1.17)",129.211,15
+408,living_room,television,sofa,4,4,"(2.15, 5.75)","(1.2, 2.95)",161.259,13
+409,living_room,sofa,television,4,4,"(2.8, 3.75)","(2.5, 0.225)",175.135,15
+410,living_room,armchair,rug,4,4,"(4.49, 1.75)","(3.5, 1.25)",116.796,15
+411,living_room,sofa_1,sofa_2,4,4,"(2.8, 0.55)","(0.65, 1.6)",63.97,14
+412,living_room,window_1,plant,4,4,"(0.019, 1.183)","(3.75, 0.3)",103.315,13
+413,living_room,armchair_2,fireplace,4,4,"(3.0, 2.6)","(3.5, 3.1)",45.0,18
+414,living_room,side table,window_2,4,4,"(0.45, 2.15)","(0.019, 2.6)",43.765,14
+415,living_room,loveseat_2,window_1,4,4,"(1.85, 3.4)","(1.0, 0.019)",165.888,15
+416,living_room,armchair_2,tv stand,4,4,"(0.5, 5.3)","(3.25, 2.58)",134.686,15
+417,living_room,door,recamiere,4,4,"(0.635, 5.303)","(1.85, 2.67)",155.229,14
+418,living_room,rug,television,4,4,"(2.425, 1.75)","(2.7, 3.67)",8.151,13
+419,living_room,rug_2,door,4,4,"(1.75, 4.25)","(1.45, 5.913)",10.226,18
+420,living_room,window_1,bookshelf,4,4,"(1.1, 0.019)","(3.55, 0.4)",81.161,19
+421,living_room,sofa_2,sofa_1,4,4,"(3.43, 2.69)","(4.63, 3.51)",55.654,17
+422,living_room,television,side table,4,4,"(1.755, 4.88)","(2.41, 0.5)",171.495,12
+423,living_room,bookshelf,armchair,4,4,"(5.3, 0.2)","(0.4, 4.4)",49.399,17
+424,living_room,rug_2,rug_1,4,4,"(3.3, 4.7)","(2.9, 2.2)",170.91,19
+425,living_room,sofa_2,coffee table,4,4,"(1.9, 0.55)","(1.8, 1.7)",4.97,14
+426,living_room,tv stand,table lamp,4,4,"(3.8, 3.1)","(1.05, 3.35)",84.806,13
+427,living_room,plant,window,4,4,"(4.6, 0.5)","(4.881, 1.4)",17.34,16
+428,living_room,floor lamp,coffee table,4,4,"(3.91, 3.825)","(2.9, 0.9)",160.95,12
+429,living_room,sofa_2,side table_2,4,4,"(4.86, 2.04)","(2.66, 3.49)",56.611,14
+430,living_room,ottoman,television,4,4,"(3.2, 2.85)","(4.3, 1.65)",137.49,13
+431,living_room,plant,tv stand,4,4,"(0.3, 0.3)","(3.8, 2.955)",52.817,15
+432,living_room,side table,floor lamp,4,4,"(2.6, 1.8)","(2.23, 1.74)",99.211,9
+433,living_room,coffee table,sofa_2,4,4,"(3.35, 2.15)","(3.25, 3.45)",4.399,13
+434,living_room,window_1,coffee table,4,4,"(0.019, 1.1)","(1.55, 1.1)",90.0,14
+435,living_room,side table,bookshelf,4,4,"(4.1, 0.3)","(3.1, 4.56)",13.211,13
+436,living_room,window_1,coffee table,4,4,"(1.1, 0.019)","(2.45, 3.25)",22.677,15
+437,living_room,armchair_1,floor lamp,4,4,"(3.3, 3.4)","(0.35, 1.25)",126.085,18
+438,living_room,window_2,door,4,4,"(2.32, 0.019)","(0.087, 2.41)",43.043,15
+439,living_room,television,window_3,4,4,"(2.1, 0.3)","(0.019, 3.65)",31.848,16
+440,living_room,tv stand,door,4,4,"(2.8, 2.0)","(1.4, 0.088)",143.788,14
+441,living_room,coffee table,side table,4,4,"(2.1, 1.7)","(1.55, 4.14)",12.703,18
+442,living_room,side table,rug,4,4,"(1.3, 0.5)","(2.5, 3.3)",23.199,16
+443,living_room,sofa,television,4,4,"(3.65, 2.0)","(0.2, 2.0)",90.0,17
+444,living_room,table lamp,window_1,4,4,"(2.97, 4.785)","(4.051, 1.01)",164.021,16
+445,living_room,rug,bookshelf_2,4,4,"(2.4, 1.95)","(3.07, 0.15)",159.584,14
+446,living_room,plant,television,4,4,"(4.9, 0.3)","(2.55, 0.175)",93.045,17
+447,living_room,floor lamp,armchair_3,4,4,"(1.8, 3.8)","(0.5, 4.0)",81.254,15
+448,living_room,sofa,plant_2,4,4,"(1.5, 3.25)","(3.25, 1.8)",129.644,15
+449,living_room,window_2,plant_2,4,4,"(3.581, 2.45)","(2.5, 4.5)",27.803,15
+450,living_room,fireplace,coffee table,4,4,"(0.1, 0.55)","(4.0, 1.75)",72.897,13
+451,living_room,coffee table,table lamp,4,4,"(1.8, 3.6)","(2.6, 5.3)",25.201,15
+452,living_room,door,floor lamp,4,4,"(0.088, 1.95)","(4.75, 0.45)",107.836,15
+453,living_room,rug_2,armchair_2,4,4,"(2.85, 3.5)","(2.9, 2.1)",177.955,16
+454,living_room,rug,sofa,4,4,"(1.35, 2.35)","(0.9, 1.85)",138.013,16
+455,living_room,armchair,bookshelf,4,4,"(0.4, 1.66)","(3.9, 0.15)",113.337,13
+456,living_room,armchair,coffee table,4,4,"(4.74, 3.35)","(1.9, 2.5)",106.662,17
+457,living_room,television,rug,4,4,"(0.2, 1.1)","(3.6, 1.6)",81.634,15
+458,living_room,coffee table,floor lamp,4,4,"(1.75, 2.05)","(3.2, 5.0)",26.175,13
+459,living_room,window_3,floor lamp,4,4,"(3.981, 1.1)","(3.775, 4.0)",4.063,18
+460,living_room,coffee table,sofa_1,4,4,"(1.9, 1.7)","(1.1, 0.55)",145.176,14
+461,living_room,window_3,window_2,4,4,"(1.21, 5.481)","(0.019, 2.5)",158.222,16
+462,living_room,window_3,bookshelf,4,4,"(0.019, 3.8)","(1.0, 4.65)",49.092,17
+463,living_room,window_2,bookshelf,4,4,"(4.95, 2.4)","(2.8, 0.15)",136.302,14
+464,living_room,floor lamp,television,4,4,"(0.4, 0.4)","(0.94, 2.815)",12.604,12
+465,living_room,window_3,coffee table,4,4,"(4.2, 0.019)","(2.9, 2.25)",30.229,15
+466,living_room,plant,loveseat,4,4,"(4.6, 0.4)","(4.35, 1.45)",13.392,14
+467,living_room,sofa,table lamp,4,4,"(2.0, 2.85)","(0.45, 2.55)",100.954,14
+468,living_room,window_1,sofa,4,4,"(3.781, 0.7)","(1.9, 3.55)",33.425,16
+469,living_room,side table,tv stand,4,4,"(3.0, 5.5)","(0.2, 2.5)",136.975,12
+470,living_room,rug,plant,4,4,"(2.2, 3.24)","(0.4, 0.3)",148.523,11
+471,living_room,coffee table,floor lamp_1,4,4,"(4.35, 1.3)","(5.25, 0.3)",138.013,17
+472,living_room,floor lamp,coffee table,4,4,"(0.25, 0.5)","(2.5, 1.8)",59.982,13
+473,living_room,window_1,rug,4,4,"(0.019, 1.39)","(1.325, 1.56)",82.584,17
+474,living_room,window_1,tv stand,4,4,"(0.019, 1.1)","(3.0, 2.0)",73.2,12
+475,living_room,tv stand,rug,4,4,"(1.75, 0.3)","(1.725, 1.65)",1.061,15
+476,living_room,fireplace,bookshelf_2,4,4,"(4.1, 1.4)","(3.95, 2.4)",8.531,14
+477,living_room,window_1,table lamp,4,4,"(0.019, 1.03)","(0.3, 0.25)",160.188,13
+478,living_room,rug,table lamp_2,4,4,"(2.93, 2.1)","(4.13, 0.75)",138.366,18
+479,living_room,table lamp,television,4,4,"(3.6, 0.8)","(1.8, 0.05)",112.62,12
+480,living_room,door_2,window_1,4,4,"(4.913, 1.005)","(1.27, 4.7)",44.594,17
+481,living_room,window_2,coffee table,4,4,"(3.981, 2.68)","(2.3, 4.0)",51.859,19
+482,living_room,window_1,tv stand,4,4,"(1.673, 0.019)","(0.3, 3.136)",23.773,17
+483,living_room,television,sofa,4,4,"(0.045, 2.0)","(2.8, 3.55)",60.637,15
+484,living_room,window_2,fireplace,4,4,"(2.45, 0.019)","(1.15, 5.4)",13.582,17
+485,living_room,tv stand,window_1,4,4,"(1.9, 5.0)","(0.019, 1.5)",151.745,14
+486,living_room,table lamp,armchair_1,4,4,"(1.875, 0.55)","(1.85, 2.25)",0.843,16
+487,living_room,door,side table,4,4,"(3.25, 4.413)","(0.45, 1.25)",138.484,12
+488,living_room,window_2,tv stand,4,4,"(3.781, 2.45)","(0.2, 1.75)",101.06,14
+489,living_room,window_2,bookshelf,4,4,"(0.019, 1.73)","(4.025, 2.87)",74.115,13
+490,living_room,coffee table,side table_2,4,4,"(3.1, 2.5)","(2.6, 4.3)",15.524,19
+491,living_room,floor lamp,television,4,4,"(0.25, 4.0)","(4.29, 0.025)",134.535,13
+492,living_room,window_2,plant,4,4,"(0.019, 2.7)","(3.0, 4.8)",54.837,11
+493,living_room,window_2,door,4,4,"(2.25, 0.019)","(0.088, 1.45)",56.5,14
+494,living_room,plant,window_2,4,4,"(2.6, 2.2)","(0.019, 2.45)",84.467,14
+495,living_room,sofa,floor lamp,4,4,"(0.55, 2.1)","(2.07, 4.96)",27.989,17
+496,living_room,table lamp,window_3,4,4,"(1.15, 0.325)","(3.8, 0.019)",96.587,14
+497,living_room,plant,sofa,4,4,"(0.2, 4.3)","(1.5, 3.05)",133.877,15
+498,living_room,plant,rug,4,4,"(4.5, 0.275)","(1.9, 2.0)",56.437,15
+499,living_room,door,window_1,4,4,"(0.087, 2.0)","(1.6, 0.019)",142.629,15
+500,living_room,bookshelf_2,side table,4,4,"(3.3, 4.05)","(4.15, 3.4)",127.405,15
+501,living_room,door,window_1,4,4,"(0.088, 1.37)","(1.02, 0.019)",145.4,13
+502,living_room,door,sofa,4,4,"(0.8, 0.088)","(1.8, 2.95)",19.26,15
+503,living_room,sofa_2,rug,4,4,"(3.0, 4.05)","(2.85, 3.35)",167.905,17
+504,living_room,tv stand,window_1,4,4,"(2.56, 3.495)","(0.93, 0.019)",154.877,14
+505,living_room,window_1,bookshelf,4,4,"(4.181, 1.1)","(1.35, 4.25)",41.947,14
+506,living_room,armchair_1,floor lamp,4,4,"(2.6, 3.9)","(2.9, 0.3)",175.236,15
+507,living_room,armchair,plant,4,4,"(0.95, 1.6)","(3.15, 4.8)",34.509,13
+508,living_room,window_2,side table,4,4,"(2.45, 0.019)","(2.3, 5.2)",1.658,15
+509,living_room,window_2,side table_1,4,4,"(0.019, 2.73)","(1.3, 2.325)",107.545,19
+510,living_room,side table,coffee table,4,4,"(2.82, 4.0)","(3.07, 1.5)",174.289,16
+511,living_room,plant,door,4,4,"(3.8, 4.55)","(0.088, 2.45)",119.498,12
+512,living_room,tv stand,coffee table,4,4,"(0.2, 2.65)","(3.9, 2.0)",99.964,14
+513,living_room,rug,window_2,4,4,"(2.925, 1.735)","(0.019, 2.05)",83.813,13
+514,living_room,bookshelf,window,4,4,"(0.15, 4.0)","(2.981, 0.65)",139.8,10
+515,living_room,coffee table,bookshelf_2,4,4,"(2.52, 1.645)","(0.15, 2.58)",68.47,17
+516,living_room,sofa_1,television,4,4,"(2.7, 4.55)","(3.9, 0.1)",164.908,13
+517,living_room,floor lamp,window_1,4,4,"(4.15, 0.3)","(0.019, 0.7)",84.469,15
+518,living_room,rug,armchair,4,4,"(1.75, 1.95)","(2.8, 1.4)",117.646,16
+519,living_room,armchair,floor lamp,4,4,"(4.0, 1.96)","(4.7, 2.06)",81.87,19
+520,living_room,armchair_1,door,4,4,"(3.2, 1.5)","(1.395, 0.088)",128.035,14
+521,living_room,sofa_1,plant_2,4,4,"(4.92, 3.14)","(1.25, 2.05)",106.542,15
+522,living_room,tv stand,rug,4,4,"(2.3, 0.3)","(1.95, 1.35)",18.435,14
+523,living_room,armchair_2,tv stand,4,4,"(2.25, 3.85)","(5.75, 2.25)",114.567,16
+524,living_room,door,television,4,4,"(1.0, 0.087)","(3.2, 0.15)",88.36,14
+525,living_room,bookshelf,plant,4,4,"(0.15, 1.9)","(1.3, 2.0)",85.03,14
+526,living_room,rug,floor lamp,4,4,"(4.725, 1.7)","(3.3, 0.275)",135.0,14
+527,living_room,plant_1,window_2,4,4,"(3.45, 0.45)","(0.019, 2.6)",57.927,19
+528,living_room,window_3,sofa_1,4,4,"(0.019, 4.19)","(3.35, 3.84)",95.998,16
+529,living_room,television,tv stand,4,4,"(0.2, 1.5)","(0.2, 1.5)",90.0,13
+530,living_room,coffee table,table lamp_2,4,4,"(2.4, 3.0)","(3.75, 4.05)",52.125,14
+531,living_room,window,rug,4,4,"(1.97, 0.019)","(2.39, 2.65)",9.07,12
+532,living_room,bookshelf,sofa,4,4,"(3.96, 0.25)","(2.25, 1.93)",45.507,14
+533,living_room,table lamp_2,window_2,4,4,"(2.55, 0.45)","(0.019, 2.4)",52.388,15
+534,living_room,floor lamp,window_1,4,4,"(1.8, 4.7)","(1.1, 5.181)",55.505,16
+535,living_room,door,tv stand,4,4,"(3.587, 4.612)","(4.881, 2.35)",150.228,17
+536,living_room,armchair_1,window_1,4,4,"(0.4, 2.95)","(0.7, 3.91)",17.354,19
+537,living_room,rug,television,4,4,"(2.25, 2.25)","(3.775, 0.2)",143.354,15
+538,living_room,floor lamp_1,armchair_1,4,4,"(3.47, 0.2)","(0.59, 0.8)",78.232,19
+539,living_room,armchair_1,fireplace,4,4,"(1.62, 3.2)","(4.09, 4.3)",65.994,15
+540,living_room,coffee table,rug_1,4,4,"(1.65, 2.4)","(0.9, 2.4)",90.0,18
+541,living_room,window_1,tv stand,4,4,"(0.87, 0.019)","(2.345, 4.49)",18.258,13
+542,living_room,window_3,door,4,4,"(0.019, 0.91)","(0.57, 0.087)",146.198,16
+543,living_room,rug,floor lamp,4,4,"(2.15, 1.6)","(3.8, 3.4)",42.51,16
+544,living_room,sofa,armchair,4,4,"(2.9, 3.55)","(0.95, 2.7)",113.552,14
+545,living_room,side table,coffee table,4,4,"(3.95, 1.9)","(1.9, 1.7)",95.572,14
+546,living_room,sofa_2,bookshelf,4,4,"(2.93, 3.05)","(1.18, 2.1)",118.496,13
+547,living_room,television,fireplace,4,4,"(2.5, 4.78)","(2.5, 4.7)",180.0,20
+548,living_room,armchair_1,rug,4,4,"(1.5, 2.85)","(2.7, 2.45)",108.435,17
+549,living_room,tv stand,armchair_2,4,4,"(3.54, 5.15)","(0.55, 2.4)",132.606,13
+550,living_room,window_2,armchair,4,4,"(0.019, 2.4)","(1.9, 1.7)",110.412,14
+551,living_room,door,tv stand,4,4,"(1.45, 4.913)","(4.8, 3.5)",112.87,15
+552,living_room,tv stand,sofa,4,4,"(2.56, 4.075)","(1.2, 0.55)",158.903,17
+553,living_room,table lamp_1,table lamp_2,4,4,"(3.555, 3.765)","(4.705, 0.405)",161.106,15
+554,living_room,bookshelf,door,4,4,"(4.3, 1.0)","(4.413, 2.5)",4.308,16
+555,living_room,rug,coffee table,4,4,"(2.55, 2.5)","(2.35, 2.35)",126.87,16
+556,living_room,bookshelf,table lamp_1,4,4,"(3.2, 4.75)","(0.95, 0.95)",149.37,16
+557,living_room,plant_1,window_1,4,4,"(0.075, 0.3)","(0.019, 1.05)",4.27,21
+558,living_room,armchair,rug,4,4,"(4.9, 2.72)","(2.14, 1.125)",120.024,13
+559,living_room,window_1,television,4,4,"(3.781, 2.0)","(2.65, 1.3)",121.754,12
+560,living_room,window_1,floor lamp,4,4,"(1.6, 0.019)","(1.65, 3.15)",0.915,15
+561,living_room,bookshelf,sofa,4,4,"(2.6, 0.25)","(0.55, 3.15)",35.256,14
+562,living_room,bookshelf,rug,4,4,"(4.255, 1.4)","(2.19, 2.55)",60.887,17
+563,living_room,sofa,coffee table,4,4,"(0.45, 2.7)","(1.55, 2.7)",90.0,14
+564,living_room,tv stand,rug_3,4,4,"(3.0, 3.75)","(5.35, 1.4)",135.0,21
+565,living_room,side table_1,side table_2,4,4,"(4.95, 0.55)","(4.95, 2.75)",0.0,15
+566,living_room,armchair_3,door,4,4,"(2.1, 4.2)","(1.45, 0.088)",171.017,18
+567,living_room,television,floor lamp,4,4,"(0.09, 3.68)","(0.3, 5.07)",8.591,14
+568,living_room,window_1,plant,4,4,"(3.481, 1.1)","(0.35, 5.35)",36.379,16
+569,living_room,television,plant,4,4,"(0.025, 2.3)","(4.45, 0.35)",113.782,17
+570,living_room,plant,coffee table,4,4,"(0.3, 4.7)","(3.5, 1.55)",134.549,17
+571,living_room,floor lamp,window_2,4,4,"(3.61, 4.35)","(0.019, 2.05)",122.639,14
+572,living_room,floor lamp,bookshelf,4,4,"(4.0, 3.8)","(1.65, 4.0)",85.135,15
+573,living_room,plant,coffee table,4,4,"(1.5, 0.3)","(3.0, 2.95)",29.511,13
+574,living_room,sofa_1,table lamp,4,4,"(0.4, 1.4)","(0.6, 0.4)",168.69,14
+575,living_room,window_2,sofa,4,4,"(4.16, 0.019)","(3.45, 2.84)",14.127,16
+576,living_room,fireplace,window_1,4,4,"(2.72, 5.45)","(2.36, 0.019)",176.208,18
+577,living_room,plant_1,plant_2,4,4,"(5.55, 0.25)","(0.25, 0.65)",85.684,17
+578,living_room,rug_2,bookshelf,4,4,"(4.2, 4.0)","(0.15, 3.8)",92.827,15
+579,living_room,coffee table,window_2,4,4,"(2.55, 1.85)","(4.281, 2.19)",78.888,12
+580,living_room,sofa,tv stand,4,4,"(4.69, 2.62)","(0.2, 2.62)",90.0,14
+581,living_room,table lamp,television,4,4,"(0.45, 0.6)","(3.8, 3.0)",54.382,15
+582,living_room,floor lamp,coffee table,4,4,"(3.25, 4.65)","(1.05, 2.0)",140.301,12
+583,living_room,rug,sofa_2,4,4,"(1.2, 4.0)","(1.45, 4.96)",14.597,16
+584,living_room,armchair_2,window_2,4,4,"(2.25, 3.12)","(2.89, 0.019)",168.339,19
+585,living_room,coffee table,television,4,4,"(1.25, 3.6)","(0.2, 3.6)",90.0,12
+586,living_room,plant,coffee table,4,4,"(4.27, 0.3)","(0.95, 0.995)",78.177,11
+587,living_room,coffee table,window_3,4,4,"(1.6, 3.26)","(0.019, 1.56)",137.077,13
+588,living_room,armchair,door,4,4,"(1.9, 0.9)","(0.088, 0.95)",88.419,16
+589,living_room,armchair,floor lamp,4,4,"(0.5, 3.6)","(0.25, 2.95)",158.962,12
+590,living_room,plant,armchair_2,4,4,"(0.45, 4.75)","(0.6, 1.9)",176.987,13
+591,living_room,fireplace,armchair_2,4,4,"(0.1, 1.025)","(0.55, 4.15)",8.194,15
+592,living_room,armchair,television,4,4,"(4.5, 2.9)","(2.5, 4.05)",60.101,14
+593,living_room,floor lamp,window_2,4,4,"(3.9, 4.0)","(4.481, 3.1)",147.156,15
+594,living_room,coffee table,side table,4,4,"(2.0, 1.05)","(1.3, 3.9)",13.799,13
+595,living_room,window_1,side table_3,4,4,"(0.019, 0.7)","(1.0, 1.1)",67.817,19
+596,living_room,plant,table lamp,4,4,"(4.39, 1.2)","(3.49, 4.32)",16.091,14
+597,living_room,plant,floor lamp,4,4,"(0.45, 0.45)","(4.75, 0.45)",90.0,13
+598,living_room,door,sofa,4,4,"(2.805, 5.913)","(3.22, 1.7)",174.374,18
+599,living_room,window_1,plant,4,4,"(4.291, 1.16)","(4.11, 3.898)",3.782,13

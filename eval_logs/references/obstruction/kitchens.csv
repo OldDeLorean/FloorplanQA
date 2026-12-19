@@ -1,0 +1,601 @@
+answer,layout_id,room_type,object_1,object_2,N_points_obj_1,N_points_obj_2,center_1,center_2,N_objects
+[],0,kitchen,base cabinet_3,base cabinet_2,4,4,"(2.5, 2.1)","(2.5, 1.5)",10
+"['stove', 'base cabinet_3']",1,kitchen,sink,base cabinet_2,4,4,"(2.1, 2.0)","(2.7, 0.25)",11
+[],2,kitchen,base cabinet_2,chair_2,4,4,"(2.95, 0.3)","(0.6, 2.65)",16
+[],3,kitchen,base cabinet_1,chair_2,4,4,"(1.25, 3.2)","(1.2, 1.1)",14
+[],4,kitchen,dishwasher,door,4,4,"(1.5, 2.3)","(2.513, 1.25)",9
+[],5,kitchen,chair_2,base cabinet_6,4,4,"(0.9, 2.0)","(2.9, 3.7)",17
+[],6,kitchen,dishwasher,base cabinet_3,4,4,"(1.8, 4.2)","(2.4, 3.5)",15
+['table'],7,kitchen,window_1,base cabinet_5,4,4,"(1.1, 0.019)","(3.4, 2.7)",15
+[],8,kitchen,base cabinet_1,dishwasher,4,4,"(0.95, 0.3)","(2.2, 1.5)",8
+['chair_2'],9,kitchen,fridge,window_1,4,4,"(2.4, 1.5)","(0.85, 0.019)",13
+"['table', 'chair_2']",10,kitchen,door,chair_1,4,4,"(1.4, 4.272)","(1.0, 1.88)",20
+"['dishwasher', 'sink']",11,kitchen,corner cabinet,fridge,4,4,"(0.3, 2.24)","(0.325, 0.37)",8
+[],12,kitchen,base cabinet_7,base cabinet_3,4,4,"(2.29, 1.5)","(0.3, 2.7)",18
+"['sink', 'dishwasher', 'base cabinet_1']",13,kitchen,window_1,door,4,4,"(0.019, 1.32)","(1.3, 4.143)",16
+[],14,kitchen,base cabinet,window,4,4,"(2.32, 1.025)","(1.195, 0.019)",8
+[],15,kitchen,window_1,table,4,4,"(0.8, 0.019)","(0.7, 0.3)",15
+[],16,kitchen,base cabinet_4,door,4,4,"(0.49, 2.66)","(0.087, 1.36)",14
+['sink'],17,kitchen,window_2,chair_1,4,4,"(0.019, 2.72)","(3.4, 2.0)",18
+['dishwasher'],18,kitchen,base cabinet_4,base cabinet_7,4,4,"(1.365, 0.3)","(2.84, 2.255)",14
+['corner cabinet'],19,kitchen,dishwasher,stove,4,4,"(1.65, 0.3)","(2.4, 0.9)",9
+"['sink', 'base cabinet_1', 'base cabinet_2']",20,kitchen,dishwasher,window,4,4,"(1.0, 2.3)","(2.481, 1.3)",9
+[],21,kitchen,chair_2,dishwasher,4,4,"(1.55, 1.2)","(1.6, 2.7)",14
+"['base cabinet_3', 'sink', 'dishwasher']",22,kitchen,base cabinet_4,corner cabinet,4,4,"(3.7, 2.5)","(3.7, 0.3)",12
+['dishwasher'],23,kitchen,chair_1,corner cabinet,4,4,"(1.7, 2.5)","(0.3, 0.3)",14
+['base cabinet_1'],24,kitchen,base cabinet_2,fridge,4,4,"(1.3, 0.3)","(0.3, 3.9)",12
+[],25,kitchen,sink,fridge,4,4,"(1.7, 2.0)","(0.3, 1.3)",15
+['sink'],26,kitchen,window_1,corner cabinet_2,4,4,"(1.4, 4.181)","(3.5, 0.3)",12
+"['base cabinet_3', 'base cabinet_4', 'stove']",27,kitchen,table,corner cabinet_1,4,4,"(1.0, 0.3)","(4.2, 3.5)",17
+[],28,kitchen,window_2,chair_2,4,4,"(2.5, 4.981)","(1.5, 2.2)",18
+"['base cabinet_3', 'sink', 'base cabinet_4']",29,kitchen,stove,corner cabinet,4,4,"(2.3, 2.3)","(0.3, 2.3)",9
+['base cabinet_2'],30,kitchen,corner cabinet,base cabinet_1,4,4,"(0.3, 1.9)","(0.3, 0.9)",9
+['base cabinet_2'],31,kitchen,window_1,fridge,4,4,"(1.0, 0.019)","(3.2, 3.2)",12
+"['table', 'chair_1']",32,kitchen,chair_2,sink,4,4,"(3.0, 0.5)","(1.5, 2.7)",14
+['sink'],33,kitchen,dishwasher,window,4,4,"(1.6, 0.3)","(0.019, 1.1)",9
+['sink'],34,kitchen,door,corner cabinet,4,4,"(2.712, 1.2)","(0.3, 2.1)",10
+['sink'],35,kitchen,base cabinet_1,dishwasher,4,4,"(0.3, 2.85)","(1.7, 3.9)",16
+['base cabinet_4'],36,kitchen,base cabinet_2,base cabinet_3,4,4,"(2.9, 3.7)","(4.7, 1.5)",21
+['fridge'],37,kitchen,base cabinet,chair_2,4,4,"(0.3, 0.75)","(1.9, 2.15)",11
+['sink'],38,kitchen,dishwasher,corner cabinet_1,4,4,"(1.7, 2.6)","(0.3, 3.2)",14
+"['sink', 'dishwasher']",39,kitchen,base cabinet_3,base cabinet_4,4,4,"(0.8, 2.2)","(2.4, 2.2)",10
+['base cabinet_2'],40,kitchen,stove,fridge,4,4,"(2.2, 1.7)","(2.2, 0.3)",9
+['chair_1'],41,kitchen,table,window_3,4,4,"(2.4, 0.9)","(3.1, 0.019)",20
+['stove'],42,kitchen,corner cabinet,base cabinet_2,4,4,"(2.5, 0.3)","(2.5, 1.85)",9
+['chair_3'],43,kitchen,table,base cabinet_6,4,4,"(1.8, 1.4)","(4.5, 1.5)",21
+['base cabinet_2'],44,kitchen,base cabinet_3,base cabinet_1,4,4,"(2.7, 1.5)","(0.3, 0.3)",11
+['chair_1'],45,kitchen,window_2,table,4,4,"(2.03, 0.019)","(2.6, 0.9)",15
+[],46,kitchen,window_3,base cabinet_3,4,4,"(0.019, 3.18)","(4.4, 0.5)",13
+"['dishwasher', 'sink']",47,kitchen,corner cabinet_1,fridge,4,4,"(2.9, 0.3)","(2.28, 2.5)",11
+"['sink', 'stove']",48,kitchen,base cabinet_2,base cabinet_1,4,4,"(3.5, 1.35)","(1.61, 0.3)",15
+"['base cabinet_2', 'base cabinet_3', 'base cabinet_4', 'base cabinet_5', 'base cabinet_6']",49,kitchen,base cabinet_1,base cabinet_7,4,4,"(0.3, 0.3)","(3.7, 0.3)",17
+['base cabinet_2'],50,kitchen,chair_2,window_1,4,4,"(0.35, 1.0)","(2.881, 0.55)",13
+"['base cabinet_3', 'fridge']",51,kitchen,dishwasher,door,4,4,"(3.1, 4.4)","(0.65, 4.613)",17
+['base cabinet_3'],52,kitchen,fridge,stove,4,4,"(3.0, 0.3)","(3.0, 1.8)",9
+[],53,kitchen,chair_1,fridge,4,4,"(1.2, 1.05)","(3.5, 0.4)",19
+[],54,kitchen,door,stove,4,4,"(1.25, 0.088)","(2.2, 0.9)",9
+[],55,kitchen,window_2,window_1,4,4,"(1.95, 0.019)","(0.95, 0.019)",12
+"['table', 'chair_3']",56,kitchen,chair_2,stove,4,4,"(0.9, 2.95)","(4.2, 0.9)",20
+['fridge'],57,kitchen,corner cabinet,chair_2,4,4,"(4.5, 3.7)","(1.4, 1.9)",15
+['base cabinet_2'],58,kitchen,base cabinet_4,fridge,4,4,"(1.65, 0.3)","(0.3, 3.2)",17
+[],59,kitchen,chair_1,base cabinet_4,4,4,"(0.9, 2.15)","(2.8, 3.7)",16
+[],60,kitchen,corner cabinet,base cabinet_1,4,4,"(0.3, 2.1)","(0.3, 1.2)",9
+"['sink', 'base cabinet_3']",61,kitchen,dishwasher,base cabinet_2,4,4,"(0.3, 2.3)","(2.2, 1.9)",13
+['stove'],62,kitchen,base cabinet_2,base cabinet_3,4,4,"(3.3, 3.7)","(4.5, 3.7)",11
+[],63,kitchen,sink,stove,4,4,"(1.6, 0.3)","(2.3, 0.9)",8
+[],64,kitchen,base cabinet_3,door,4,4,"(0.8, 2.4)","(1.95, 0.088)",11
+"['dishwasher', 'base cabinet_1', 'sink']",65,kitchen,fridge,corner cabinet,4,4,"(0.3, 2.1)","(2.5, 2.1)",10
+['table'],66,kitchen,door,window_2,4,4,"(2.0, 3.412)","(0.019, 2.4)",15
+[],67,kitchen,chair_2,dishwasher,4,4,"(3.0, 1.35)","(1.9, 2.5)",13
+['sink'],68,kitchen,dishwasher,window,4,4,"(2.2, 1.7)","(1.2, 0.019)",10
+['dishwasher'],69,kitchen,fridge,base cabinet,4,4,"(0.3, 0.3)","(2.0, 2.1)",7
+"['base cabinet_1', 'sink']",70,kitchen,dishwasher,base cabinet_4,4,4,"(1.3, 2.7)","(3.7, 2.1)",13
+['base cabinet_1'],71,kitchen,dishwasher,window,4,4,"(1.3, 0.3)","(0.019, 1.1)",9
+[],72,kitchen,window_2,door,4,4,"(1.8, 0.019)","(2.912, 0.9)",11
+['base cabinet_2'],73,kitchen,base cabinet_3,sink,4,4,"(2.3, 2.1)","(1.7, 0.3)",10
+"['stove', 'base cabinet_2', 'base cabinet_4']",74,kitchen,window_2,base cabinet_1,4,4,"(3.481, 2.1)","(1.0, 2.7)",15
+['chair_2'],75,kitchen,base cabinet_1,table,4,4,"(1.8, 0.3)","(0.7, 3.2)",15
+"['base cabinet_3', 'sink']",76,kitchen,dishwasher,base cabinet_2,4,4,"(2.2, 2.2)","(0.3, 1.75)",9
+"['base cabinet_2', 'table', 'chair_2']",77,kitchen,corner cabinet,chair_3,4,4,"(3.5, 3.5)","(0.6, 1.2)",16
+"['base cabinet_4', 'table']",78,kitchen,base cabinet_3,chair_2,4,4,"(4.1, 0.3)","(2.8, 3.8)",15
+"['table', 'chair_2']",79,kitchen,fridge,window_2,4,4,"(0.3, 2.2)","(2.1, 0.019)",13
+"['sink', 'base cabinet_2']",80,kitchen,fridge,window,4,4,"(2.4, 2.1)","(0.019, 1.1)",9
+['stove'],81,kitchen,sink,corner cabinet,4,4,"(2.6, 2.5)","(2.6, 1.3)",9
+[],82,kitchen,base cabinet_2,door,4,4,"(2.2, 2.7)","(1.45, 2.912)",11
+"['base cabinet_2', 'stove', 'base cabinet_3']",83,kitchen,base cabinet_4,corner cabinet,4,4,"(2.4, 2.4)","(2.4, 0.3)",13
+[],84,kitchen,dishwasher,sink,4,4,"(1.6, 2.4)","(0.95, 2.4)",8
+"['stove', 'base cabinet_2']",85,kitchen,base cabinet_3,corner cabinet,4,4,"(2.2, 2.0)","(2.2, 0.3)",10
+['chair_2'],86,kitchen,table,window_2,4,4,"(0.4, 0.8)","(0.019, 2.65)",15
+[],87,kitchen,base cabinet_4,table,4,4,"(2.2, 2.0)","(4.4, 1.6)",14
+['dishwasher'],88,kitchen,stove,sink,4,4,"(0.9, 2.0)","(0.3, 0.5)",9
+"['table', 'chair_2']",89,kitchen,base cabinet_5,chair_3,4,4,"(3.7, 2.15)","(1.8, 0.75)",17
+[],90,kitchen,dishwasher,base cabinet_3,4,4,"(1.9, 3.7)","(2.9, 2.35)",14
+"['dishwasher', 'stove']",91,kitchen,base cabinet_1,base cabinet_2,4,4,"(0.3, 2.25)","(1.9, 2.7)",8
+[],92,kitchen,base cabinet_3,table,4,4,"(2.3, 0.4)","(1.5, 0.3)",14
+['chair_3'],93,kitchen,window_3,door,4,4,"(3.4, 3.481)","(4.25, 0.088)",17
+"['base cabinet_1', 'base cabinet_2']",94,kitchen,fridge,corner cabinet_1,4,4,"(3.9, 0.3)","(3.9, 3.7)",16
+"['base cabinet_3', 'stove', 'base cabinet_4']",95,kitchen,fridge,base cabinet_2,4,4,"(0.3, 2.4)","(2.2, 2.025)",10
+[],96,kitchen,chair_2,door,4,4,"(2.5, 0.8)","(3.812, 1.5)",14
+['base cabinet_1'],97,kitchen,base cabinet_2,fridge,4,4,"(2.5, 1.85)","(0.3, 0.3)",9
+[],98,kitchen,fridge,door,4,4,"(2.2, 2.3)","(2.412, 1.25)",10
+['sink'],99,kitchen,window,dishwasher,4,4,"(2.981, 1.05)","(2.7, 0.3)",10
+[],100,kitchen,window_2,base cabinet_3,4,4,"(1.725, 0.019)","(3.2, 0.6)",11
+[],101,kitchen,base cabinet_2,door,4,4,"(2.2, 0.3)","(2.0, 3.113)",17
+"['base cabinet_2', 'dishwasher', 'sink', 'stove']",102,kitchen,base cabinet_3,corner cabinet_1,4,4,"(3.3, 3.5)","(0.3, 3.5)",17
+"['base cabinet_2', 'stove']",103,kitchen,sink,base cabinet_5,4,4,"(4.5, 1.8)","(3.1, 0.3)",18
+[],104,kitchen,window_2,base cabinet_4,4,4,"(2.45, 0.019)","(3.9, 1.55)",14
+[],105,kitchen,base cabinet_1,table,4,4,"(2.65, 1.8)","(0.4, 0.5)",14
+[],106,kitchen,window_2,stove,4,4,"(1.625, 2.781)","(2.2, 2.5)",11
+['base cabinet_1'],107,kitchen,fridge,sink,4,4,"(0.3, 0.3)","(1.5, 1.9)",9
+"['base cabinet_2', 'table']",108,kitchen,corner cabinet,chair_2,4,4,"(3.5, 0.3)","(0.8, 2.9)",15
+[],109,kitchen,window_2,fridge,4,4,"(2.4, 0.019)","(3.7, 0.3)",16
+['table'],110,kitchen,base cabinet_4,window_3,4,4,"(1.885, 3.72)","(1.04, 0.019)",16
+[],111,kitchen,sink,base cabinet_1,4,4,"(1.0, 2.44)","(0.3, 1.77)",10
+[],112,kitchen,dishwasher,sink,4,4,"(2.3, 0.3)","(1.6, 0.3)",18
+"['base cabinet_2', 'sink']",113,kitchen,dishwasher,stove,4,4,"(3.1, 2.82)","(1.1, 2.82)",15
+[],114,kitchen,sink,base cabinet_5,4,4,"(1.9, 0.3)","(1.995, 2.24)",14
+[],115,kitchen,chair_2,table,4,4,"(0.7, 2.6)","(0.35, 2.28)",13
+[],116,kitchen,base cabinet_2,stove,4,4,"(0.3, 3.045)","(0.3, 1.8)",15
+"['dishwasher', 'base cabinet_2']",117,kitchen,window,corner cabinet,4,4,"(0.019, 0.89)","(2.28, 0.3)",11
+['dishwasher'],118,kitchen,corner cabinet,door,4,4,"(0.3, 1.7)","(1.905, 0.088)",8
+['chair_1'],119,kitchen,base cabinet_3,door,4,4,"(2.325, 4.6)","(0.088, 1.215)",16
+['base cabinet_2'],120,kitchen,fridge,stove,4,4,"(0.3, 2.28)","(1.5, 0.3)",8
+['sink'],121,kitchen,dishwasher,stove,4,4,"(1.9, 2.32)","(0.3, 1.0)",10
+[],122,kitchen,window,base cabinet_3,4,4,"(0.73, 0.019)","(2.41, 1.555)",10
+[],123,kitchen,fridge,base cabinet_2,4,4,"(0.3, 0.35)","(2.425, 2.39)",9
+['table'],124,kitchen,window_2,window_1,4,4,"(0.019, 1.99)","(0.019, 0.71)",17
+[],125,kitchen,window_1,base cabinet_3,4,4,"(0.019, 1.0)","(2.57, 2.895)",11
+['base cabinet_2'],126,kitchen,corner cabinet,stove,4,4,"(0.3, 2.26)","(0.3, 0.5)",9
+"['base cabinet_1', 'stove']",127,kitchen,dishwasher,fridge,4,4,"(3.0, 4.68)","(4.06, 0.3)",14
+[],128,kitchen,base cabinet_4,door,4,4,"(2.86, 1.81)","(0.088, 0.605)",11
+[],129,kitchen,dishwasher,base cabinet_2,4,4,"(1.7, 2.3)","(2.3, 2.3)",10
+[],130,kitchen,dishwasher,base cabinet_1,4,4,"(1.0, 0.3)","(1.4, 0.3)",9
+[],131,kitchen,fridge,base cabinet_3,4,4,"(3.23, 3.8)","(4.5, 2.05)",15
+['stove'],132,kitchen,base cabinet_1,base cabinet_3,4,4,"(0.3, 0.4)","(2.05, 2.5)",9
+['base cabinet_3'],133,kitchen,door,corner cabinet_2,4,4,"(0.088, 1.235)","(4.6, 2.5)",16
+[],134,kitchen,door,base cabinet_4,4,4,"(2.712, 0.865)","(1.9, 2.6)",11
+[],135,kitchen,base cabinet_3,stove,4,4,"(1.4, 3.0)","(1.8, 3.0)",14
+[],136,kitchen,window_2,dishwasher,4,4,"(0.019, 2.4)","(1.49, 0.3)",12
+['island'],137,kitchen,window_2,sink,4,4,"(2.64, 0.019)","(1.6, 4.5)",12
+[],138,kitchen,dishwasher,door,4,4,"(0.9, 2.4)","(2.412, 0.8)",10
+['sink'],139,kitchen,stove,door,4,4,"(0.3, 0.3)","(1.21, 2.513)",8
+['sink'],140,kitchen,dishwasher,base cabinet_5,4,4,"(3.46, 0.3)","(2.035, 0.3)",15
+['base cabinet_2'],141,kitchen,corner cabinet,chair_1,4,4,"(2.2, 2.4)","(0.4, 0.9)",13
+['sink'],142,kitchen,corner cabinet,window,4,4,"(0.3, 2.2)","(2.481, 0.98)",9
+[],143,kitchen,window,stove,4,4,"(2.781, 1.1)","(0.3, 1.6)",9
+[],144,kitchen,chair_2,base cabinet_2,4,4,"(0.4, 1.3)","(3.2, 2.75)",15
+[],145,kitchen,chair_1,base cabinet_3,4,4,"(2.85, 1.5)","(1.3, 2.1)",18
+[],146,kitchen,door,window_1,4,4,"(0.6, 0.087)","(0.019, 1.1)",19
+['sink'],147,kitchen,window_2,corner cabinet,4,4,"(0.019, 2.4)","(2.2, 3.7)",14
+[],148,kitchen,base cabinet_8,sink,4,4,"(2.4, 2.1)","(1.2, 4.5)",19
+[],149,kitchen,base cabinet_2,corner cabinet,4,4,"(0.3, 1.65)","(0.3, 2.4)",11
+['base cabinet'],150,kitchen,sink,fridge,4,4,"(0.9, 2.4)","(0.3, 1.3)",8
+[],151,kitchen,chair_1,dishwasher,4,4,"(0.5, 1.1)","(3.7, 3.0)",14
+['dishwasher'],152,kitchen,fridge,stove,4,4,"(0.3, 2.1)","(2.6, 0.3)",9
+[],153,kitchen,chair_1,window_3,4,4,"(3.3, 1.5)","(4.681, 3.7)",16
+"['stove', 'base cabinet_4']",154,kitchen,base cabinet_2,fridge,4,4,"(2.25, 0.3)","(2.8, 2.7)",15
+"['sink', 'dishwasher']",155,kitchen,corner cabinet,stove,4,4,"(3.3, 0.3)","(1.5, 0.3)",9
+['base cabinet_7'],156,kitchen,sink,window_2,4,4,"(1.8, 4.2)","(2.4, 0.019)",15
+['dishwasher'],157,kitchen,corner cabinet,sink,4,4,"(2.2, 2.3)","(2.2, 1.1)",9
+[],158,kitchen,door,sink,4,4,"(2.4, 0.088)","(0.9, 2.0)",9
+"['table', 'chair_2']",159,kitchen,door,window_1,4,4,"(3.412, 1.5)","(1.1, 0.019)",14
+['base cabinet_3'],160,kitchen,fridge,corner cabinet_1,4,4,"(1.4, 3.5)","(3.7, 0.3)",17
+['base cabinet_3'],161,kitchen,window_3,sink,4,4,"(2.65, 0.019)","(2.2, 4.2)",14
+[],162,kitchen,base cabinet,corner cabinet,4,4,"(1.9, 2.5)","(2.5, 2.5)",8
+"['dishwasher', 'base cabinet_4']",163,kitchen,chair_2,base cabinet_2,4,4,"(3.0, 2.4)","(0.25, 3.6)",16
+[],164,kitchen,base cabinet_1,base cabinet_3,4,4,"(3.15, 0.3)","(3.55, 3.2)",14
+[],165,kitchen,dishwasher,sink,4,4,"(1.5, 2.3)","(0.9, 2.3)",8
+['table'],166,kitchen,chair_1,window_1,4,4,"(2.2, 0.7)","(0.95, 0.019)",14
+[],167,kitchen,table,fridge,4,4,"(0.35, 2.3)","(0.3, 0.3)",14
+"['stove', 'base cabinet_5', 'base cabinet_6']",168,kitchen,base cabinet_3,base cabinet_4,4,4,"(3.15, 4.2)","(3.7, 1.15)",20
+[],169,kitchen,window_2,dishwasher,4,4,"(1.5, 0.019)","(1.7, 2.0)",11
+[],170,kitchen,window_1,door,4,4,"(0.019, 0.8)","(1.4, 2.412)",10
+[],171,kitchen,chair_3,base cabinet_1,4,4,"(0.5, 2.25)","(0.85, 4.2)",23
+['base cabinet_2'],172,kitchen,fridge,dishwasher,4,4,"(4.05, 0.3)","(2.6, 0.3)",18
+[],173,kitchen,window_1,fridge,4,4,"(1.2, 0.05)","(0.3, 3.7)",18
+[],174,kitchen,door,sink,4,4,"(3.212, 0.9)","(1.6, 2.2)",9
+['fridge'],175,kitchen,base cabinet_2,chair_1,4,4,"(1.7, 2.75)","(2.8, 0.9)",14
+"['table', 'chair_1']",176,kitchen,base cabinet_1,window_3,4,4,"(0.3, 2.15)","(2.95, 3.981)",17
+[],177,kitchen,sink,chair_1,4,4,"(3.9, 2.3)","(0.6, 2.6)",16
+['base cabinet_2'],178,kitchen,base cabinet_3,fridge,4,4,"(0.3, 1.65)","(0.3, 0.3)",10
+"['dishwasher', 'base cabinet_2']",179,kitchen,window,stove,4,4,"(0.019, 1.1)","(2.7, 1.9)",7
+['stove'],180,kitchen,sink,base cabinet_5,4,4,"(1.6, 0.3)","(3.2, 2.5)",15
+[],181,kitchen,fridge,base cabinet_4,4,4,"(3.7, 3.7)","(2.0, 1.7)",10
+[],182,kitchen,dishwasher,chair_2,4,4,"(0.3, 0.9)","(2.0, 1.4)",9
+[],183,kitchen,window,door,4,4,"(2.481, 1.1)","(0.088, 1.25)",9
+[],184,kitchen,corner cabinet,sink,4,4,"(0.3, 2.7)","(0.3, 2.0)",13
+[],185,kitchen,sink,door,4,4,"(2.0, 0.3)","(0.55, 2.712)",14
+"['base cabinet_2', 'dishwasher', 'sink']",186,kitchen,base cabinet_3,corner cabinet_1,4,4,"(3.275, 3.9)","(0.3, 3.9)",14
+"['table', 'chair_4']",187,kitchen,chair_1,base cabinet_2,4,4,"(1.9, 0.9)","(4.5, 2.5)",16
+"['dishwasher', 'sink']",188,kitchen,base cabinet_1,fridge,4,4,"(2.1, 2.5)","(0.3, 2.5)",12
+['dishwasher'],189,kitchen,sink,stove,4,4,"(1.55, 0.3)","(0.3, 0.9)",8
+['dishwasher'],190,kitchen,sink,base cabinet_3,4,4,"(4.7, 3.0)","(4.1, 4.7)",18
+['base cabinet_3'],191,kitchen,door,corner cabinet_2,4,4,"(2.4, 0.087)","(4.5, 2.7)",16
+[],192,kitchen,sink,base cabinet_3,4,4,"(2.1, 2.3)","(2.5, 2.3)",10
+"['sink', 'dishwasher']",193,kitchen,base cabinet_3,window,4,4,"(0.3, 1.45)","(1.35, 0.019)",12
+[],194,kitchen,window_1,window_2,4,4,"(1.1, 0.019)","(0.019, 0.95)",15
+['sink'],195,kitchen,corner cabinet,dishwasher,4,4,"(3.19, 2.55)","(3.19, 1.35)",10
+"['table', 'chair_1']",196,kitchen,window_2,sink,4,4,"(0.019, 2.78)","(3.18, 0.3)",15
+[],197,kitchen,window,door,4,4,"(1.27, 0.019)","(0.088, 1.19)",10
+['base cabinet_2'],198,kitchen,corner cabinet,fridge,4,4,"(0.3, 2.22)","(2.5, 0.3)",10
+"['stove', 'base cabinet_1']",199,kitchen,fridge,base cabinet_2,4,4,"(2.42, 0.3)","(2.42, 1.685)",9
+['base cabinet_3'],200,kitchen,stove,corner cabinet,4,4,"(0.3, 1.3)","(0.3, 4.34)",10
+['sink'],201,kitchen,window,dishwasher,4,4,"(0.019, 1.185)","(1.6, 2.21)",9
+"['dishwasher', 'base cabinet_3']",202,kitchen,corner cabinet,base cabinet_2,4,4,"(3.66, 0.3)","(2.01, 0.3)",17
+[],203,kitchen,corner cabinet,window,4,4,"(1.535, 0.3)","(1.24, 2.691)",9
+[],204,kitchen,base cabinet_5,fridge,4,4,"(1.9, 1.8)","(4.58, 4.09)",13
+[],205,kitchen,base cabinet_2,door,4,4,"(0.3, 1.8)","(2.433, 1.31)",10
+['base cabinet_2'],206,kitchen,corner cabinet_2,window_2,4,4,"(3.48, 3.88)","(2.36, 4.161)",13
+"['base cabinet_1', 'stove']",207,kitchen,base cabinet_2,fridge,4,4,"(0.3, 3.19)","(0.3, 0.3)",21
+[],208,kitchen,chair_2,door,4,4,"(2.0, 0.7)","(2.633, 1.21)",12
+['sink'],209,kitchen,fridge,base cabinet_2,4,4,"(3.69, 2.12)","(0.745, 3.97)",13
+['chair_1'],210,kitchen,dishwasher,table,4,4,"(1.5, 2.29)","(2.025, 0.595)",12
+['sink'],211,kitchen,fridge,dishwasher,4,4,"(3.46, 2.04)","(1.66, 0.3)",14
+['base cabinet_2'],212,kitchen,corner cabinet,stove,4,4,"(2.27, 2.21)","(2.27, 1.1)",9
+['base cabinet_1'],213,kitchen,sink,fridge,4,4,"(2.85, 1.3)","(0.3, 0.3)",9
+[],214,kitchen,base cabinet_1,fridge,4,4,"(0.3, 1.0)","(0.35, 0.35)",15
+"['sink', 'dishwasher', 'base cabinet_2']",215,kitchen,window_2,window_1,4,4,"(4.121, 2.46)","(4.121, 1.16)",15
+"['table', 'chair_1']",216,kitchen,window,chair_2,4,4,"(0.019, 1.15)","(1.45, 0.6)",14
+"['sink', 'dishwasher']",217,kitchen,base cabinet_2,window,4,4,"(2.39, 2.275)","(2.671, 0.7)",9
+[],218,kitchen,dishwasher,door,4,4,"(1.5, 2.26)","(1.985, 0.088)",9
+['chair_2'],219,kitchen,base cabinet_1,table,4,4,"(0.9, 3.22)","(0.6, 0.6)",16
+['base cabinet_2'],220,kitchen,dishwasher,window,4,4,"(2.23, 1.5)","(1.28, 2.651)",8
+[],221,kitchen,stove,base cabinet_2,4,4,"(0.3, 1.3)","(0.3, 2.92)",15
+[],222,kitchen,door,base cabinet_2,4,4,"(4.603, 0.5)","(0.3, 2.205)",15
+"['base cabinet_1', 'stove']",223,kitchen,base cabinet_2,window_1,4,4,"(0.3, 2.1)","(0.91, 0.019)",10
+[],224,kitchen,window_1,island,4,4,"(0.019, 1.19)","(2.48, 2.54)",17
+[],225,kitchen,fridge,base cabinet_2,4,4,"(2.9, 2.4)","(2.2, 2.4)",9
+[],226,kitchen,window_2,chair_1,4,4,"(2.57, 0.019)","(4.02, 0.75)",16
+['base cabinet_2'],227,kitchen,stove,dishwasher,4,4,"(2.9, 2.51)","(1.7, 2.51)",13
+[],228,kitchen,stove,base cabinet,4,4,"(2.39, 1.24)","(2.39, 1.74)",8
+['base cabinet_1'],229,kitchen,window_1,dishwasher,4,4,"(0.019, 1.29)","(2.1, 3.81)",13
+['sink'],230,kitchen,base cabinet_4,corner cabinet_1,4,4,"(3.58, 4.65)","(4.65, 1.83)",17
+[],231,kitchen,stove,fridge,4,4,"(2.1, 2.33)","(0.3, 0.36)",8
+[],232,kitchen,chair_1,table,4,4,"(2.0, 2.1)","(2.5, 2.1)",12
+['fridge'],233,kitchen,door,base cabinet_1,4,4,"(0.088, 2.25)","(0.3, 3.65)",15
+"['base cabinet_3', 'table']",234,kitchen,window_1,corner cabinet_2,4,4,"(1.625, 0.019)","(3.9, 4.2)",16
+['base cabinet_2'],235,kitchen,stove,fridge,4,4,"(2.2, 1.2)","(2.2, 0.3)",10
+"['dishwasher', 'base cabinet_5', 'stove']",236,kitchen,sink,base cabinet_6,4,4,"(1.5, 2.7)","(3.8, 2.7)",13
+[],237,kitchen,dishwasher,base cabinet_4,4,4,"(4.2, 2.7)","(1.95, 2.4)",12
+"['base cabinet_4', 'stove']",238,kitchen,fridge,base cabinet_5,4,4,"(0.3, 4.6)","(3.45, 4.6)",15
+['base cabinet_2'],239,kitchen,corner cabinet,window_1,4,4,"(2.45, 2.21)","(0.79, 0.019)",10
+"['sink', 'dishwasher', 'base cabinet_3']",240,kitchen,corner cabinet_2,window_1,4,4,"(3.57, 2.86)","(3.851, 1.14)",13
+[],241,kitchen,base cabinet_3,dishwasher,4,4,"(0.3, 1.1)","(2.1, 3.91)",19
+[],242,kitchen,base cabinet_1,chair_1,4,4,"(1.14, 0.3)","(1.0, 2.05)",13
+"['base cabinet_3', 'stove']",243,kitchen,window_3,base cabinet_4,4,4,"(0.019, 1.41)","(0.3, 3.945)",19
+[],244,kitchen,window_2,fridge,4,4,"(1.49, 0.019)","(0.3, 0.35)",11
+[],245,kitchen,fridge,window_2,4,4,"(2.84, 3.23)","(2.04, 0.019)",10
+['chair_1'],246,kitchen,table,base cabinet_2,4,4,"(3.0, 0.25)","(1.165, 2.83)",17
+[],247,kitchen,base cabinet_8,base cabinet_3,4,4,"(1.99, 1.9)","(4.28, 2.7)",16
+['chair_1'],248,kitchen,base cabinet_4,table,4,4,"(3.49, 0.3)","(2.28, 2.31)",18
+"['island cabinet', 'chair_1']",249,kitchen,table,window_3,4,4,"(1.6, 0.6)","(0.019, 3.89)",15
+[],250,kitchen,dishwasher,sink,4,4,"(1.5, 0.3)","(0.9, 0.3)",11
+[],251,kitchen,corner cabinet,base cabinet_1,4,4,"(2.71, 2.4)","(2.105, 2.4)",9
+['table'],252,kitchen,chair_2,base cabinet_5,4,4,"(3.67, 0.5)","(2.64, 2.4)",15
+['stove'],253,kitchen,base cabinet_3,dishwasher,4,4,"(0.71, 4.43)","(4.14, 2.35)",18
+['sink'],254,kitchen,stove,dishwasher,4,4,"(0.3, 1.63)","(1.7, 2.23)",9
+[],255,kitchen,fridge,window,4,4,"(0.35, 2.23)","(1.38, 0.019)",10
+['table'],256,kitchen,base cabinet_3,chair_1,4,4,"(2.4, 3.87)","(3.7, 0.3)",16
+"['table', 'chair_4']",257,kitchen,window_2,chair_2,4,4,"(2.84, 0.019)","(1.9, 1.0)",16
+['corner cabinet'],258,kitchen,dishwasher,stove,4,4,"(0.9, 2.37)","(0.3, 1.77)",9
+[],259,kitchen,stove,fridge,4,4,"(2.73, 2.8)","(0.3, 2.73)",12
+[],260,kitchen,door,window_3,4,4,"(4.583, 2.35)","(3.63, 4.581)",16
+['base cabinet_2'],261,kitchen,base cabinet_3,fridge,4,4,"(0.3, 1.6)","(0.3, 0.35)",17
+['sink'],262,kitchen,dishwasher,window_1,4,4,"(1.57, 3.57)","(0.87, 3.851)",13
+"['sink', 'dishwasher']",263,kitchen,base cabinet_2,base cabinet_4,4,4,"(1.9, 0.3)","(2.5, 2.35)",11
+[],264,kitchen,corner cabinet,base cabinet_2,4,4,"(0.3, 2.3)","(0.3, 1.6)",9
+[],265,kitchen,base cabinet_2,dishwasher,4,4,"(3.2, 0.9)","(1.8, 2.7)",10
+['base cabinet_2'],266,kitchen,stove,dishwasher,4,4,"(0.3, 2.1)","(0.9, 3.9)",14
+[],267,kitchen,base cabinet_3,sink,4,4,"(4.1, 0.3)","(3.55, 0.3)",13
+"['base cabinet_1', 'dishwasher']",268,kitchen,door,base cabinet_3,4,4,"(0.95, 0.088)","(3.5, 2.25)",10
+[],269,kitchen,window_1,dishwasher,4,4,"(1.1, 0.019)","(1.5, 3.2)",15
+['sink'],270,kitchen,dishwasher,base cabinet_3,4,4,"(4.2, 2.3)","(2.2, 1.0)",15
+['window_2'],271,kitchen,window_3,window_1,4,4,"(3.55, 0.019)","(1.1, 0.019)",17
+[],272,kitchen,base cabinet_1,corner cabinet,4,4,"(2.3, 1.55)","(2.3, 2.2)",9
+[],273,kitchen,base cabinet_1,fridge,4,4,"(3.5, 0.8)","(3.5, 0.3)",15
+['fridge'],274,kitchen,door,stove,4,4,"(0.088, 0.615)","(2.36, 2.865)",15
+[],275,kitchen,stove,door,4,4,"(0.3, 1.1)","(1.87, 0.088)",11
+['chair_1'],276,kitchen,window_1,table,4,4,"(2.38, 0.019)","(4.17, 0.895)",14
+[],277,kitchen,sink,fridge,4,4,"(1.0, 0.3)","(0.935, 2.04)",14
+['base cabinet_2'],278,kitchen,stove,corner cabinet,4,4,"(1.3, 2.33)","(0.3, 2.33)",10
+['sink'],279,kitchen,base cabinet_3,fridge,4,4,"(2.365, 2.2)","(1.73, 0.4)",12
+['stove'],280,kitchen,window,base cabinet_2,4,4,"(1.01, 0.019)","(2.2, 1.845)",9
+[],281,kitchen,stove,base cabinet_3,4,4,"(3.2, 3.85)","(2.778, 3.85)",15
+[],282,kitchen,sink,dishwasher,4,4,"(2.2, 1.4)","(2.2, 2.15)",9
+['base cabinet_2'],283,kitchen,dishwasher,stove,4,4,"(1.2, 0.3)","(0.3, 1.5)",9
+['dishwasher'],284,kitchen,base cabinet_2,stove,4,4,"(2.5, 1.25)","(0.3, 0.3)",9
+"['sink', 'dishwasher']",285,kitchen,corner cabinet,stove,4,4,"(0.3, 2.0)","(2.1, 2.0)",9
+['sink'],286,kitchen,base cabinet_3,dishwasher,4,4,"(2.775, 3.5)","(0.9, 3.5)",18
+[],287,kitchen,window,door,4,4,"(0.019, 1.3)","(0.6, 0.088)",8
+['fridge'],288,kitchen,chair_2,base cabinet_1,4,4,"(0.8, 1.6)","(3.6, 0.3)",17
+[],289,kitchen,window,sink,4,4,"(2.981, 1.4)","(2.7, 1.4)",11
+[],290,kitchen,sink,base cabinet_1,4,4,"(4.6, 1.2)","(2.75, 0.3)",15
+['sink'],291,kitchen,dishwasher,corner cabinet,4,4,"(1.7, 0.3)","(0.3, 0.3)",13
+[],292,kitchen,chair_2,window_2,4,4,"(2.7, 1.1)","(1.875, 3.981)",14
+['chair_1'],293,kitchen,base cabinet_1,chair_2,4,4,"(0.5, 0.3)","(0.9, 2.9)",16
+[],294,kitchen,stove,base cabinet_1,4,4,"(0.9, 2.2)","(1.075, 0.3)",13
+[],295,kitchen,door,fridge,4,4,"(0.088, 1.2)","(0.3, 2.1)",10
+[],296,kitchen,base cabinet_4,fridge,4,4,"(2.7, 2.4)","(0.3, 0.3)",12
+"['dishwasher', 'sink']",297,kitchen,base cabinet_1,corner cabinet,4,4,"(0.45, 0.3)","(2.4, 0.3)",9
+[],298,kitchen,sink,dishwasher,4,4,"(0.9, 2.2)","(1.5, 2.2)",10
+[],299,kitchen,chair_1,chair_2,4,4,"(0.3, 3.2)","(0.7, 3.2)",15
+['base cabinet_1'],300,kitchen,corner cabinet_1,table,4,4,"(0.3, 4.2)","(2.0, 0.9)",17
+['dishwasher'],301,kitchen,sink,base cabinet_2,4,4,"(4.2, 1.8)","(3.25, 0.3)",16
+['chair_1'],302,kitchen,chair_2,door,4,4,"(2.8, 1.7)","(0.087, 2.0)",17
+['corner cabinet_1'],303,kitchen,base cabinet_2,base cabinet_1,4,4,"(0.7, 3.2)","(0.3, 2.8)",12
+[],304,kitchen,chair_1,base cabinet_3,4,4,"(1.0, 3.5)","(3.9, 3.65)",15
+[],305,kitchen,sink,base cabinet_2,4,4,"(1.5, 2.3)","(0.3, 0.95)",9
+"['dishwasher', 'sink', 'base cabinet_1', 'stove']",306,kitchen,corner cabinet,base cabinet_2,4,4,"(0.3, 2.1)","(2.7, 2.1)",9
+['table'],307,kitchen,base cabinet_4,chair_2,4,4,"(2.9, 2.7)","(0.4, 2.5)",13
+[],308,kitchen,base cabinet_5,base cabinet_6,4,4,"(3.7, 2.1)","(3.7, 2.65)",16
+['chair_1'],309,kitchen,dishwasher,table,4,4,"(0.3, 1.2)","(2.2, 0.5)",10
+['base cabinet_2'],310,kitchen,fridge,base cabinet_1,4,4,"(2.3, 0.3)","(0.4, 2.3)",9
+[],311,kitchen,stove,sink,4,4,"(0.3, 1.5)","(1.5, 0.3)",18
+['stove'],312,kitchen,corner cabinet,sink,4,4,"(2.7, 0.3)","(2.7, 1.6)",9
+['dishwasher'],313,kitchen,fridge,stove,4,4,"(2.5, 2.1)","(1.9, 0.3)",9
+[],314,kitchen,sink,door,4,4,"(1.5, 2.5)","(0.088, 0.6)",6
+[],315,kitchen,window_1,table,4,4,"(2.0, 0.019)","(0.7, 0.35)",17
+"['sink', 'dishwasher']",316,kitchen,door,corner cabinet,4,4,"(0.088, 0.6)","(0.3, 2.7)",9
+[],317,kitchen,base cabinet_1,door,4,4,"(0.8, 0.3)","(0.95, 2.412)",9
+['sink'],318,kitchen,corner cabinet,door,4,4,"(0.3, 1.9)","(2.912, 0.9)",9
+"['table', 'chair_1']",319,kitchen,window_1,sink,4,4,"(1.1, 0.019)","(1.0, 2.7)",14
+[],320,kitchen,window_1,dishwasher,4,4,"(3.781, 1.1)","(0.3, 2.1)",12
+"['table', 'chair_3']",321,kitchen,chair_1,base cabinet_4,4,4,"(0.3, 3.15)","(4.5, 1.5)",22
+['stove'],322,kitchen,base cabinet_2,fridge,4,4,"(2.9, 1.0)","(1.35, 0.3)",13
+['table'],323,kitchen,chair_2,sink,4,4,"(1.15, 2.2)","(4.2, 1.0)",16
+['dishwasher'],324,kitchen,sink,stove,4,4,"(1.0, 4.7)","(2.5, 4.1)",16
+['sink'],325,kitchen,corner cabinet,dishwasher,4,4,"(2.7, 1.7)","(1.5, 1.7)",8
+"['sink', 'dishwasher']",326,kitchen,base cabinet_1,corner cabinet,4,4,"(2.1, 2.9)","(0.3, 2.9)",16
+"['base cabinet_3', 'base cabinet_4']",327,kitchen,stove,base cabinet_5,4,4,"(4.2, 0.9)","(4.2, 3.55)",14
+['base cabinet_3'],328,kitchen,window_2,base cabinet_4,4,4,"(2.4, 0.019)","(4.7, 2.7)",17
+['sink'],329,kitchen,dishwasher,stove,4,4,"(1.9, 2.1)","(0.3, 1.5)",10
+[],330,kitchen,door,base cabinet_2,4,4,"(0.087, 2.0)","(3.5, 2.1)",14
+"['base cabinet_1', 'stove']",331,kitchen,fridge,base cabinet_3,4,4,"(0.3, 0.35)","(1.05, 3.9)",16
+['base cabinet_2'],332,kitchen,base cabinet_1,base cabinet_3,4,4,"(0.3, 0.8)","(0.7, 2.7)",12
+['dishwasher'],333,kitchen,door,stove,4,4,"(2.812, 1.95)","(0.9, 2.8)",12
+['corner cabinet_2'],334,kitchen,base cabinet_3,dishwasher,4,4,"(3.3, 3.2)","(3.7, 2.6)",15
+"['stove', 'dishwasher']",335,kitchen,base cabinet_2,base cabinet_1,4,4,"(0.725, 3.3)","(0.3, 1.6)",17
+['base cabinet_2'],336,kitchen,base cabinet_1,window_2,4,4,"(0.8, 2.2)","(0.019, 1.5)",11
+[],337,kitchen,corner cabinet,base cabinet_1,4,4,"(0.3, 2.4)","(0.3, 1.35)",8
+['table'],338,kitchen,base cabinet_3,chair_1,4,4,"(3.7, 1.05)","(1.3, 0.9)",14
+"['base cabinet_1', 'sink', 'dishwasher', 'base cabinet_2']",339,kitchen,corner cabinet,stove,4,4,"(0.3, 0.3)","(3.3, 0.3)",18
+"['base cabinet_1', 'stove']",340,kitchen,window,corner cabinet,4,4,"(0.019, 1.1)","(2.5, 0.3)",9
+['chair_2'],341,kitchen,table,window_2,4,4,"(2.0, 0.3)","(1.2, 0.019)",14
+[],342,kitchen,base cabinet_4,dishwasher,4,4,"(3.2, 2.3)","(3.2, 1.9)",12
+['table'],343,kitchen,fridge,chair_2,4,4,"(0.3, 0.4)","(2.0, 1.85)",17
+[],344,kitchen,chair_1,sink,4,4,"(2.4, 0.45)","(0.3, 2.2)",15
+"['chair_1', 'chair_2']",345,kitchen,base cabinet_8,base cabinet_3,4,4,"(4.2, 2.9)","(0.3, 3.0)",21
+['table'],346,kitchen,chair_1,sink,4,4,"(2.6, 0.9)","(1.0, 3.7)",16
+['dishwasher'],347,kitchen,base cabinet_1,sink,4,4,"(0.3, 1.65)","(1.5, 2.3)",9
+[],348,kitchen,base cabinet_1,door,4,4,"(0.75, 0.3)","(1.4, 0.088)",7
+[],349,kitchen,sink,chair_2,4,4,"(2.9, 1.9)","(0.4, 1.1)",12
+"['stove', 'sink']",350,kitchen,base cabinet_2,window_2,4,4,"(0.7, 3.7)","(3.981, 2.25)",14
+"['fridge', 'chair_1']",351,kitchen,table,base cabinet_4,4,4,"(2.0, 3.4)","(2.0, 0.85)",16
+[],352,kitchen,sink,base cabinet_1,4,4,"(1.0, 2.2)","(0.35, 2.2)",8
+"['fridge', 'base cabinet_2']",353,kitchen,base cabinet_3,sink,4,4,"(0.3, 0.3)","(0.9, 2.1)",10
+[],354,kitchen,table,chair_1,4,4,"(1.05, 2.3)","(1.05, 2.05)",16
+"['dishwasher', 'base cabinet_2']",355,kitchen,sink,stove,4,4,"(2.7, 2.7)","(0.9, 2.7)",13
+['dishwasher'],356,kitchen,sink,corner cabinet,4,4,"(1.3, 0.3)","(2.5, 0.3)",10
+['base cabinet_1'],357,kitchen,sink,stove,4,4,"(1.1, 0.3)","(2.2, 1.1)",10
+[],358,kitchen,corner cabinet_2,stove,4,4,"(2.7, 2.7)","(2.1, 2.7)",12
+['dishwasher'],359,kitchen,door,base cabinet_1,4,4,"(1.0, 0.087)","(2.7, 2.1)",11
+[],360,kitchen,base cabinet_3,door,4,4,"(2.2, 0.3)","(2.712, 1.45)",11
+"['corner cabinet', 'base cabinet_4']",361,kitchen,stove,base cabinet_2,4,4,"(2.3, 1.5)","(1.9, 2.3)",11
+['base cabinet_2'],362,kitchen,base cabinet_1,dishwasher,4,4,"(0.3, 0.9)","(1.5, 2.1)",9
+[],363,kitchen,door,base cabinet_1,4,4,"(0.55, 0.088)","(0.3, 1.4)",13
+"['stove', 'base cabinet_2']",364,kitchen,corner cabinet,fridge,4,4,"(3.7, 0.3)","(3.7, 2.5)",13
+['stove'],365,kitchen,corner cabinet,window_1,4,4,"(2.9, 3.7)","(1.1, 0.019)",10
+['sink'],366,kitchen,dishwasher,base cabinet_1,4,4,"(3.7, 1.7)","(3.7, 0.3)",14
+[],367,kitchen,sink,chair_1,4,4,"(4.2, 1.2)","(0.8, 2.35)",16
+['dishwasher'],368,kitchen,window_2,sink,4,4,"(2.25, 4.181)","(1.2, 3.9)",15
+['table'],369,kitchen,chair_2,chair_3,4,4,"(0.8, 3.5)","(0.4, 2.9)",16
+[],370,kitchen,dishwasher,chair_2,4,4,"(2.7, 2.7)","(1.8, 0.75)",16
+[],371,kitchen,base cabinet_1,window_2,4,4,"(0.3, 2.2)","(2.4, 0.019)",21
+[],372,kitchen,table,chair_3,4,4,"(2.4, 1.3)","(1.6, 1.3)",19
+['base cabinet_6'],373,kitchen,dishwasher,window_3,4,4,"(3.2, 4.2)","(3.525, 4.481)",19
+[],374,kitchen,dishwasher,chair_1,4,4,"(4.5, 1.5)","(0.45, 1.7)",18
+[],375,kitchen,stove,door,4,4,"(0.5, 0.3)","(1.25, 2.413)",9
+['base cabinet_2'],376,kitchen,dishwasher,stove,4,4,"(1.9, 3.2)","(2.9, 3.2)",16
+['base cabinet_4'],377,kitchen,sink,window_1,4,4,"(4.2, 2.3)","(0.019, 1.375)",12
+[],378,kitchen,base cabinet_5,base cabinet_4,4,4,"(0.3, 3.4)","(3.7, 3.3)",14
+[],379,kitchen,chair_1,table,4,4,"(2.45, 2.1)","(2.45, 2.45)",16
+['dishwasher'],380,kitchen,base cabinet_3,sink,4,4,"(2.7, 4.0)","(1.0, 4.7)",16
+[],381,kitchen,chair_1,window_1,4,4,"(1.95, 1.6)","(1.6, 0.019)",15
+['base cabinet_1'],382,kitchen,fridge,sink,4,4,"(0.35, 2.5)","(1.4, 2.5)",9
+"['base cabinet_1', 'sink']",383,kitchen,dishwasher,corner cabinet,4,4,"(1.9, 0.3)","(0.3, 0.3)",13
+[],384,kitchen,base cabinet_2,dishwasher,4,4,"(0.3, 0.95)","(0.9, 0.3)",9
+"['corner cabinet', 'base cabinet_3', 'base cabinet_4']",385,kitchen,window_2,sink,4,4,"(2.981, 1.825)","(2.1, 2.7)",15
+[],386,kitchen,dishwasher,base cabinet_2,4,4,"(0.9, 3.2)","(0.3, 2.1)",15
+[],387,kitchen,stove,base cabinet_1,4,4,"(0.3, 1.68)","(0.3, 0.99)",9
+['base cabinet_2'],388,kitchen,dishwasher,stove,4,4,"(2.01, 2.4)","(3.34, 1.0)",13
+[],389,kitchen,fridge,corner cabinet_1,4,4,"(0.3, 0.9)","(0.3, 0.3)",14
+[],390,kitchen,fridge,base cabinet_2,4,4,"(2.46, 2.99)","(2.46, 1.945)",10
+"['dishwasher', 'sink']",391,kitchen,corner cabinet,base cabinet_1,4,4,"(4.61, 4.4)","(1.805, 4.4)",16
+[],392,kitchen,stove,window_2,4,4,"(1.77, 1.84)","(2.06, 3.481)",9
+['chair_3'],393,kitchen,fridge,table,4,4,"(0.3, 0.3)","(3.15, 1.63)",18
+"['table', 'chair_1', 'chair_2']",394,kitchen,dishwasher,window_1,4,4,"(3.0, 3.95)","(0.78, 0.019)",18
+"['sink', 'corner cabinet_2']",395,kitchen,base cabinet_4,base cabinet_1,4,4,"(2.26, 3.675)","(0.3, 0.95)",19
+"['stove', 'base cabinet_7', 'base cabinet_8', 'base cabinet_9']",396,kitchen,base cabinet_6,base cabinet_10,4,4,"(4.59, 0.9)","(4.59, 3.9)",23
+['fridge'],397,kitchen,window_2,base cabinet_2,4,4,"(2.31, 4.931)","(2.3, 0.82)",15
+"['table', 'chair_1']",398,kitchen,window_1,chair_4,4,4,"(0.84, 0.019)","(3.7, 1.2)",19
+['sink'],399,kitchen,base cabinet,window,4,4,"(2.3, 1.95)","(1.3, 0.019)",8
+"['dishwasher', 'base cabinet_2', 'stove']",400,kitchen,base cabinet_1,base cabinet_3,4,4,"(0.3, 2.05)","(3.2, 2.7)",11
+"['sink', 'dishwasher']",401,kitchen,base cabinet_2,stove,4,4,"(2.4, 2.1)","(0.3, 1.5)",9
+[],402,kitchen,fridge,chair_1,4,4,"(0.25, 2.15)","(2.0, 0.45)",11
+['sink'],403,kitchen,stove,corner cabinet_2,4,4,"(3.3, 0.3)","(4.2, 2.7)",14
+['sink'],404,kitchen,window_1,base cabinet_2,4,4,"(3.481, 1.1)","(2.55, 0.3)",16
+"['stove', 'sink']",405,kitchen,window,base cabinet_1,4,4,"(2.881, 1.95)","(1.5, 0.3)",9
+[],406,kitchen,window_1,base cabinet_1,4,4,"(1.6, 0.019)","(4.2, 0.3)",11
+[],407,kitchen,stove,window,4,4,"(0.3, 2.3)","(0.019, 1.3)",9
+"['dishwasher', 'base cabinet_3', 'stove']",408,kitchen,base cabinet_4,sink,4,4,"(3.3, 2.7)","(0.9, 2.7)",15
+"['stove', 'base cabinet_2']",409,kitchen,base cabinet_1,sink,4,4,"(0.9, 4.7)","(2.9, 4.7)",18
+[],410,kitchen,sink,base cabinet_1,4,4,"(1.5, 0.3)","(2.0, 0.3)",10
+[],411,kitchen,fridge,base cabinet_1,4,4,"(0.35, 2.7)","(0.9, 2.7)",15
+['table'],412,kitchen,window_2,chair_2,4,4,"(2.1, 4.181)","(2.6, 3.85)",15
+[],413,kitchen,base cabinet_2,corner cabinet_1,4,4,"(0.3, 3.75)","(0.3, 4.2)",17
+['sink'],414,kitchen,dishwasher,base cabinet_2,4,4,"(1.9, 2.2)","(0.3, 1.25)",8
+[],415,kitchen,stove,chair_1,4,4,"(3.3, 2.7)","(2.8, 0.6)",14
+[],416,kitchen,base cabinet_3,corner cabinet,4,4,"(0.3, 0.7)","(0.3, 0.3)",10
+[],417,kitchen,window_3,sink,4,4,"(4.781, 1.375)","(4.5, 1.4)",13
+['base cabinet_1'],418,kitchen,fridge,stove,4,4,"(2.7, 2.0)","(0.3, 0.9)",13
+[],419,kitchen,base cabinet_2,door,4,4,"(3.5, 2.1)","(0.087, 1.9)",10
+[],420,kitchen,chair_2,base cabinet_5,4,4,"(3.3, 1.35)","(4.7, 2.0)",18
+[],421,kitchen,base cabinet_2,base cabinet_1,4,4,"(2.1, 0.3)","(0.9, 0.3)",12
+['sink'],422,kitchen,fridge,dishwasher,4,4,"(0.3, 2.1)","(2.7, 0.3)",17
+[],423,kitchen,sink,dishwasher,4,4,"(2.21, 0.9)","(2.21, 1.5)",9
+"['table', 'chair_4']",424,kitchen,chair_2,sink,4,4,"(1.5, 2.4)","(3.79, 1.2)",17
+"['sink', 'base cabinet_2']",425,kitchen,corner cabinet_2,dishwasher,4,4,"(3.31, 0.3)","(1.11, 0.3)",15
+['base cabinet_2'],426,kitchen,corner cabinet_1,fridge,4,4,"(0.3, 2.85)","(0.3, 1.93)",11
+[],427,kitchen,sink,window,4,4,"(1.0, 2.41)","(2.541, 1.1)",9
+['dishwasher'],428,kitchen,base cabinet_5,base cabinet_3,4,4,"(2.44, 2.46)","(4.44, 0.66)",12
+[],429,kitchen,corner cabinet,base cabinet_1,4,4,"(2.39, 3.2)","(2.39, 2.25)",9
+[],430,kitchen,base cabinet_3,corner cabinet_2,4,4,"(1.93, 1.145)","(1.93, 0.3)",11
+[],431,kitchen,chair_3,base cabinet_1,4,4,"(1.34, 2.42)","(1.4, 0.3)",20
+[],432,kitchen,base cabinet_6,base cabinet_7,4,4,"(4.27, 2.4)","(4.27, 3.0)",16
+[],433,kitchen,sink,base cabinet_1,4,4,"(0.9, 4.55)","(0.3, 2.925)",10
+['fridge'],434,kitchen,window,stove,4,4,"(1.26, 0.019)","(0.3, 1.0)",9
+['dishwasher'],435,kitchen,sink,base cabinet_4,4,4,"(0.3, 1.4)","(0.3, 2.5)",10
+['dishwasher'],436,kitchen,base cabinet_2,base cabinet_1,4,4,"(2.5, 2.2)","(1.15, 0.3)",9
+"['stove', 'sink']",437,kitchen,base cabinet_1,dishwasher,4,4,"(1.35, 0.3)","(0.3, 1.65)",10
+"['corner cabinet', 'base cabinet_1', 'sink']",438,kitchen,base cabinet_4,window,4,4,"(0.3, 1.75)","(1.3, 2.481)",10
+['stove'],439,kitchen,sink,window,4,4,"(1.55, 2.4)","(0.019, 1.3)",10
+[],440,kitchen,base cabinet_1,door,4,4,"(0.3, 2.15)","(0.088, 1.45)",13
+['base cabinet_6'],441,kitchen,sink,fridge,4,4,"(3.7, 1.8)","(1.5, 3.5)",18
+[],442,kitchen,base cabinet_4,dishwasher,4,4,"(2.3, 1.0)","(3.9, 1.7)",16
+['stove'],443,kitchen,base cabinet_1,corner cabinet_1,4,4,"(0.4, 0.3)","(1.7, 0.3)",14
+['island counter'],444,kitchen,table,window_1,4,4,"(3.0, 1.7)","(0.9, 0.019)",14
+[],445,kitchen,base cabinet_2,stove,4,4,"(2.1, 0.3)","(0.9, 2.7)",13
+"['sink', 'dishwasher']",446,kitchen,base cabinet_3,corner cabinet,4,4,"(2.5, 2.15)","(2.5, 0.3)",10
+['dishwasher'],447,kitchen,stove,sink,4,4,"(2.1, 2.3)","(0.9, 2.3)",8
+['base cabinet_2'],448,kitchen,corner cabinet,chair_1,4,4,"(3.2, 2.7)","(1.05, 0.9)",14
+['table'],449,kitchen,window_2,chair_3,4,4,"(2.6, 0.019)","(3.4, 1.8)",15
+"['dishwasher', 'sink', 'base cabinet_2']",450,kitchen,corner cabinet_1,base cabinet_3,4,4,"(4.5, 0.3)","(4.5, 2.75)",15
+['table'],451,kitchen,stove,chair_2,4,4,"(3.9, 2.3)","(2.0, 2.4)",15
+"['sink', 'dishwasher']",452,kitchen,door,stove,4,4,"(2.25, 0.088)","(0.3, 0.9)",9
+[],453,kitchen,chair_3,dishwasher,4,4,"(2.9, 1.0)","(0.3, 3.3)",19
+"['sink', 'dishwasher']",454,kitchen,base cabinet_2,fridge,4,4,"(2.1, 4.7)","(0.3, 4.1)",16
+['dishwasher'],455,kitchen,sink,stove,4,4,"(0.9, 2.2)","(2.1, 2.2)",8
+['sink'],456,kitchen,dishwasher,base cabinet_3,4,4,"(3.7, 2.1)","(3.7, 0.9)",14
+['fridge'],457,kitchen,base cabinet_3,stove,4,4,"(0.3, 0.3)","(2.7, 3.7)",17
+['corner cabinet_2'],458,kitchen,dishwasher,base cabinet_4,4,4,"(1.9, 0.3)","(3.2, 1.8)",14
+"['sink', 'dishwasher', 'base cabinet_6', 'stove', 'base cabinet_7']",459,kitchen,window_1,base cabinet_5,4,4,"(4.881, 0.7)","(0.9, 0.3)",16
+"['dishwasher', 'sink']",460,kitchen,base cabinet_1,corner cabinet,4,4,"(0.95, 3.7)","(2.8, 3.7)",13
+[],461,kitchen,window,door,4,4,"(0.7, 0.019)","(0.087, 0.585)",10
+['table'],462,kitchen,window_3,chair_1,4,4,"(3.36, 0.019)","(2.1, 1.4)",15
+['chair_1'],463,kitchen,window_2,table,4,4,"(2.01, 0.019)","(3.55, 1.2)",16
+[],464,kitchen,dishwasher,base cabinet_1,4,4,"(2.7, 2.7)","(4.1, 1.05)",15
+['base cabinet_1'],465,kitchen,window_3,stove,4,4,"(0.019, 3.38)","(3.1, 1.98)",14
+"['stove', 'base cabinet_2']",466,kitchen,sink,base cabinet_1,4,4,"(0.9, 2.3)","(0.3, 0.35)",10
+"['base cabinet_1', 'base cabinet_2']",467,kitchen,fridge,sink,4,4,"(0.3, 0.3)","(0.9, 2.3)",10
+['chair_1'],468,kitchen,chair_2,fridge,4,4,"(2.1, 0.9)","(0.35, 2.4)",15
+"['base cabinet_3', 'stove']",469,kitchen,base cabinet_4,corner cabinet,4,4,"(2.9, 4.1)","(0.3, 4.1)",16
+[],470,kitchen,stove,window_1,4,4,"(1.43, 0.3)","(4.981, 0.7)",17
+[],471,kitchen,dishwasher,sink,4,4,"(1.0, 2.4)","(1.6, 2.4)",9
+[],472,kitchen,stove,dishwasher,4,4,"(0.3, 2.2)","(1.7, 0.3)",9
+['table'],473,kitchen,window_1,base cabinet_2,4,4,"(3.481, 1.0)","(1.05, 2.7)",13
+[],474,kitchen,window,sink,4,4,"(0.019, 1.5)","(1.3, 2.7)",9
+[],475,kitchen,corner cabinet_1,stove,4,4,"(0.3, 1.8)","(0.9, 1.8)",15
+"['sink', 'table']",476,kitchen,corner cabinet,chair_2,4,4,"(0.3, 0.3)","(3.4, 1.95)",13
+[],477,kitchen,chair_2,fridge,4,4,"(2.175, 2.125)","(0.3, 2.2)",11
+['stove'],478,kitchen,base cabinet_1,base cabinet_2,4,4,"(0.7, 0.3)","(1.7, 0.3)",11
+[],479,kitchen,chair_1,sink,4,4,"(2.3, 0.3)","(0.3, 1.9)",11
+[],480,kitchen,door,chair_2,4,4,"(0.6, 2.912)","(0.9, 0.85)",14
+[],481,kitchen,window_1,stove,4,4,"(1.45, 3.981)","(1.9, 1.2)",16
+['chair_1'],482,kitchen,chair_2,fridge,4,4,"(3.35, 1.0)","(0.3, 0.3)",17
+['base cabinet'],483,kitchen,corner cabinet,stove,4,4,"(2.4, 0.3)","(1.2, 0.3)",8
+['base cabinet_1'],484,kitchen,window_3,corner cabinet_1,4,4,"(3.7, 0.019)","(2.1, 4.5)",16
+[],485,kitchen,base cabinet_2,window,4,4,"(1.35, 2.1)","(0.019, 1.2)",8
+[],486,kitchen,window,sink,4,4,"(2.481, 1.4)","(1.55, 2.5)",10
+"['chair_1', 'chair_2']",487,kitchen,door,base cabinet_3,4,4,"(1.5, 0.087)","(2.4, 3.2)",14
+"['sink', 'table']",488,kitchen,window_2,corner cabinet,4,4,"(2.4, 3.181)","(0.3, 0.3)",14
+['table'],489,kitchen,window_3,chair_1,4,4,"(3.1, 0.019)","(1.2, 1.0)",15
+[],490,kitchen,fridge,base cabinet_3,4,4,"(0.3, 3.65)","(4.05, 0.3)",15
+"['dishwasher', 'base cabinet_1', 'stove']",491,kitchen,chair_2,corner cabinet_2,4,4,"(3.1, 0.75)","(0.3, 3.2)",15
+[],492,kitchen,window_2,base cabinet_3,4,4,"(2.4, 0.019)","(1.55, 2.1)",16
+[],493,kitchen,window_2,door,4,4,"(0.019, 2.4)","(1.95, 0.088)",13
+['chair_4'],494,kitchen,table,window_3,4,4,"(3.6, 1.3)","(4.981, 3.7)",19
+"['base cabinet_3', 'stove', 'base cabinet_4']",495,kitchen,corner cabinet,fridge,4,4,"(0.3, 0.3)","(2.2, 0.3)",14
+[],496,kitchen,base cabinet_1,window_2,4,4,"(0.3, 0.95)","(2.2, 0.019)",11
+[],497,kitchen,sink,base cabinet_2,4,4,"(1.5, 2.7)","(2.4, 0.3)",15
+['table'],498,kitchen,chair_2,base cabinet,4,4,"(2.6, 0.8)","(0.8, 2.2)",10
+[],499,kitchen,door,chair_1,4,4,"(0.088, 1.95)","(1.8, 2.3)",12
+"['stove', 'dishwasher']",500,kitchen,door,base cabinet_3,4,4,"(2.5, 0.088)","(0.3, 2.15)",13
+['table'],501,kitchen,door,window_1,4,4,"(3.412, 0.55)","(1.75, 0.019)",14
+[],502,kitchen,fridge,base cabinet_1,4,4,"(3.7, 0.3)","(3.7, 0.75)",14
+['dishwasher'],503,kitchen,stove,sink,4,4,"(1.5, 4.2)","(2.7, 2.25)",15
+['stove'],504,kitchen,corner cabinet,window,4,4,"(0.3, 1.3)","(1.6, 2.481)",8
+[],505,kitchen,window_1,chair_2,4,4,"(0.019, 1.25)","(0.3, 1.9)",14
+['fridge'],506,kitchen,base cabinet_1,base cabinet_2,4,4,"(1.45, 0.3)","(2.0, 1.5)",14
+"['fridge', 'base cabinet', 'corner cabinet_1', 'chair_2']",507,kitchen,sink,table,4,4,"(2.7, 2.7)","(0.35, 0.75)",12
+['fridge'],508,kitchen,window_2,base cabinet_3,4,4,"(4.781, 2.55)","(1.0, 4.2)",16
+"['sink', 'chair_4']",509,kitchen,window_3,dishwasher,4,4,"(3.8, 0.019)","(2.2, 3.7)",19
+[],510,kitchen,table,dishwasher,4,4,"(2.3, 1.3)","(0.3, 1.35)",9
+['base cabinet_1'],511,kitchen,chair_1,window_2,4,4,"(2.1, 0.3)","(0.019, 0.8)",12
+['base cabinet_2'],512,kitchen,base cabinet_3,stove,4,4,"(3.7, 2.3)","(3.7, 1.1)",18
+"['sink', 'base cabinet_1']",513,kitchen,corner cabinet,window,4,4,"(2.5, 0.3)","(0.019, 1.15)",13
+[],514,kitchen,base cabinet_2,window,4,4,"(1.85, 2.5)","(1.25, 0.019)",9
+['base cabinet_1'],515,kitchen,fridge,dishwasher,4,4,"(2.7, 0.3)","(1.5, 2.0)",12
+[],516,kitchen,sink,base cabinet_1,4,4,"(1.0, 2.4)","(0.35, 2.4)",13
+[],517,kitchen,fridge,chair_2,4,4,"(2.7, 2.0)","(2.3, 0.7)",11
+['dishwasher'],518,kitchen,sink,door,4,4,"(1.6, 2.7)","(0.088, 1.45)",14
+[],519,kitchen,base cabinet_1,chair_1,4,4,"(2.2, 0.3)","(2.4, 1.85)",13
+['base cabinet_1'],520,kitchen,stove,door,4,4,"(3.7, 1.4)","(2.9, 0.088)",14
+['fridge'],521,kitchen,base cabinet,window_1,4,4,"(0.3, 2.85)","(1.35, 0.019)",12
+['dishwasher'],522,kitchen,corner cabinet_1,sink,4,4,"(2.1, 0.3)","(0.3, 1.8)",14
+[],523,kitchen,fridge,island counter,4,4,"(3.5, 0.9)","(1.6, 2.0)",15
+"['base cabinet_1', 'base cabinet_2']",524,kitchen,window_2,fridge,4,4,"(4.181, 1.45)","(3.9, 0.3)",16
+[],525,kitchen,table,chair_1,4,4,"(0.35, 1.75)","(0.9, 1.45)",16
+[],526,kitchen,stove,sink,4,4,"(1.1, 0.3)","(1.0, 2.2)",17
+"['base cabinet_1', 'sink']",527,kitchen,base cabinet_2,window,4,4,"(0.3, 1.4)","(1.2, 0.019)",11
+"['stove', 'base cabinet_2']",528,kitchen,window,corner cabinet,4,4,"(2.581, 1.3)","(2.3, 2.3)",13
+[],529,kitchen,dishwasher,sink,4,4,"(0.3, 1.7)","(0.3, 1.0)",14
+[],530,kitchen,base cabinet_2,sink,4,4,"(2.5, 1.275)","(0.7, 4.2)",14
+[],531,kitchen,window_2,stove,4,4,"(2.4, 0.019)","(4.5, 1.7)",16
+[],532,kitchen,chair_2,base cabinet_1,4,4,"(2.8, 1.225)","(1.5, 2.3)",14
+[],533,kitchen,dishwasher,window,4,4,"(1.6, 2.4)","(1.2, 0.019)",12
+[],534,kitchen,base cabinet_2,stove,4,4,"(2.75, 3.7)","(3.2, 3.7)",9
+['dishwasher'],535,kitchen,door,sink,4,4,"(1.45, 2.612)","(0.3, 1.1)",11
+"['stove', 'sink']",536,kitchen,base cabinet_1,window,4,4,"(0.3, 1.65)","(1.4, 2.481)",8
+[],537,kitchen,base cabinet_2,sink,4,4,"(3.7, 3.55)","(1.1, 0.3)",15
+"['sink', 'dishwasher']",538,kitchen,base cabinet_3,stove,4,4,"(0.3, 3.675)","(0.9, 0.3)",17
+['base cabinet'],539,kitchen,stove,corner cabinet,4,4,"(1.2, 0.3)","(1.2, 1.2)",8
+[],540,kitchen,fridge,sink,4,4,"(0.3, 2.25)","(1.1, 2.9)",11
+"['fridge', 'base cabinet']",541,kitchen,chair_2,stove,4,4,"(3.0, 1.3)","(1.55, 3.2)",13
+['chair_2'],542,kitchen,window_2,door,4,4,"(2.4, 3.981)","(0.088, 1.45)",14
+['base cabinet_4'],543,kitchen,corner cabinet_2,chair_2,4,4,"(4.7, 4.2)","(2.7, 1.0)",17
+['sink'],544,kitchen,base cabinet_1,fridge,4,4,"(3.7, 0.3)","(4.5, 1.7)",17
+['fridge'],545,kitchen,sink,base cabinet_2,4,4,"(1.0, 2.1)","(0.3, 0.9)",13
+[],546,kitchen,dishwasher,chair_1,4,4,"(1.95, 0.3)","(1.2, 1.8)",14
+['base cabinet_1'],547,kitchen,sink,corner cabinet,4,4,"(1.5, 0.3)","(2.5, 0.3)",13
+['dishwasher'],548,kitchen,sink,base cabinet_1,4,4,"(1.0, 2.7)","(2.45, 2.7)",13
+[],549,kitchen,base cabinet_1,stove,4,4,"(1.3, 0.3)","(0.3, 0.9)",14
+"['corner cabinet_1', 'base cabinet_1']",550,kitchen,window,base cabinet_2,4,4,"(0.019, 1.4)","(0.75, 0.3)",10
+[],551,kitchen,door,fridge,4,4,"(1.45, 0.088)","(1.8, 2.3)",13
+"['fridge', 'base cabinet_2', 'stove', 'base cabinet_3']",552,kitchen,corner cabinet,base cabinet_1,4,4,"(3.9, 0.3)","(0.3, 0.3)",15
+[],553,kitchen,table,chair_2,4,4,"(2.7, 0.7)","(2.2, 0.95)",10
+['chair_2'],554,kitchen,table,door,4,4,"(0.35, 1.85)","(2.45, 2.912)",13
+[],555,kitchen,base cabinet_2,base cabinet_1,4,4,"(0.3, 1.45)","(0.3, 0.9)",10
+[],556,kitchen,chair_1,sink,4,4,"(1.2, 2.0)","(1.25, 3.7)",17
+[],557,kitchen,fridge,window,4,4,"(0.3, 2.6)","(1.4, 2.881)",11
+['stove'],558,kitchen,base cabinet_2,base cabinet_3,4,4,"(2.95, 3.2)","(4.2, 3.2)",10
+"['sink', 'table', 'chair_1']",559,kitchen,window_2,dishwasher,4,4,"(4.781, 2.3)","(0.9, 0.3)",15
+[],560,kitchen,window_1,stove,4,4,"(1.375, 0.019)","(3.2, 2.6)",17
+"['dishwasher', 'base cabinet_2']",561,kitchen,fridge,sink,4,4,"(2.2, 2.2)","(0.3, 0.3)",9
+['chair_2'],562,kitchen,table,dishwasher,4,4,"(0.7, 0.275)","(1.9, 2.2)",12
+[],563,kitchen,door,base cabinet_1,4,4,"(2.412, 1.3)","(1.55, 0.3)",13
+['stove'],564,kitchen,corner cabinet,chair_1,4,4,"(0.3, 2.7)","(2.05, 0.8)",14
+[],565,kitchen,base cabinet_2,chair_1,4,4,"(3.7, 2.35)","(1.0, 2.3)",13
+[],566,kitchen,table,door,4,4,"(0.35, 2.5)","(0.087, 4.0)",13
+"['table', 'chair_2']",567,kitchen,sink,chair_3,4,4,"(3.45, 4.2)","(0.85, 0.4)",16
+[],568,kitchen,window_1,chair_2,4,4,"(0.019, 0.5)","(0.35, 1.4)",11
+[],569,kitchen,base cabinet_1,window,4,4,"(2.65, 0.3)","(2.781, 1.3)",9
+[],570,kitchen,chair_2,dishwasher,4,4,"(2.3, 2.6)","(2.4, 0.3)",12
+['table'],571,kitchen,chair_1,window,4,4,"(2.15, 0.5)","(1.75, 0.019)",13
+['chair_2'],572,kitchen,base cabinet_2,table,4,4,"(2.25, 4.2)","(0.3, 1.5)",14
+"['base cabinet_1', 'fridge', 'base cabinet_3']",573,kitchen,chair_1,stove,4,4,"(0.8, 2.85)","(3.4, 0.3)",17
+"['fridge', 'chair_2']",574,kitchen,base cabinet,table,4,4,"(0.3, 1.95)","(1.95, 0.55)",12
+['table'],575,kitchen,window_1,stove,4,4,"(2.0, 0.019)","(0.9, 3.2)",12
+"['stove', 'base cabinet_1']",576,kitchen,corner cabinet,window,4,4,"(0.3, 0.3)","(1.25, 0.019)",9
+['chair_2'],577,kitchen,base cabinet_2,table,4,4,"(0.4, 2.2)","(0.3, 0.3)",11
+"['table', 'chair_1']",578,kitchen,window_1,corner cabinet_2,4,4,"(3.981, 0.95)","(1.2, 1.7)",16
+['table'],579,kitchen,dishwasher,window_2,4,4,"(0.3, 1.5)","(2.4, 0.019)",15
+"['base cabinet_1', 'sink']",580,kitchen,dishwasher,fridge,4,4,"(1.9, 3.2)","(0.3, 3.2)",16
+"['base cabinet', 'sink', 'dishwasher']",581,kitchen,stove,fridge,4,4,"(2.5, 1.5)","(0.3, 1.5)",8
+[],582,kitchen,chair_1,base cabinet_1,4,4,"(2.3, 1.3)","(0.3, 2.85)",15
+[],583,kitchen,dishwasher,stove,4,4,"(0.9, 0.3)","(0.3, 0.9)",15
+[],584,kitchen,sink,window_3,4,4,"(4.2, 2.2)","(0.019, 1.8)",15
+"['sink', 'dishwasher']",585,kitchen,base cabinet_2,base cabinet_1,4,4,"(4.3, 0.3)","(2.65, 0.3)",18
+"['table', 'chair_1']",586,kitchen,window_1,sink,4,4,"(4.781, 1.6)","(0.3, 1.05)",16
+[],587,kitchen,dishwasher,window,4,4,"(0.3, 1.5)","(0.019, 1.3)",12
+"['dishwasher', 'stove']",588,kitchen,sink,door,4,4,"(0.9, 0.3)","(0.088, 2.2)",10
+['base cabinet_3'],589,kitchen,corner cabinet_2,stove,4,4,"(2.6, 2.0)","(2.6, 0.3)",11
+['table'],590,kitchen,chair_1,base cabinet_2,4,4,"(1.8, 2.0)","(0.3, 2.1)",13
+"['sink', 'dishwasher']",591,kitchen,corner cabinet_1,base cabinet_1,4,4,"(0.3, 0.3)","(2.325, 0.3)",12
+"['sink', 'dishwasher']",592,kitchen,base cabinet_1,fridge,4,4,"(1.3, 3.2)","(3.7, 3.2)",14
+"['sink', 'dishwasher', 'base cabinet_2']",593,kitchen,fridge,window,4,4,"(2.7, 2.5)","(2.981, 1.0)",9
+[],594,kitchen,sink,base cabinet_1,4,4,"(2.0, 1.5)","(2.5, 1.5)",8
+[],595,kitchen,chair_2,fridge,4,4,"(0.6, 1.2)","(2.7, 0.3)",15
+[],596,kitchen,chair_1,table,4,4,"(0.9, 2.6)","(0.4, 2.9)",15
+[],597,kitchen,table,chair_2,4,4,"(2.4, 3.65)","(2.7, 3.1)",14
+[],598,kitchen,window_2,base cabinet_1,4,4,"(2.4, 0.019)","(0.3, 0.3)",11
+[],599,kitchen,window_2,chair_1,4,4,"(0.019, 1.65)","(0.45, 0.9)",17

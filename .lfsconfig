@@ -1,0 +1,4 @@
+[lfs]
+	# A plain clone downloads the code and the small graded tables only.
+	# Raw responses and prompts: see eval_logs/README.md (git lfs pull --include=...).
+	fetchexclude = eval_logs/responses/**,eval_logs/prompts/**

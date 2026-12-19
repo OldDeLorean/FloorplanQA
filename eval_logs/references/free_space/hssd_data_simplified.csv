@@ -1,0 +1,201 @@
+layout_id,room_type,answer,N_objects
+0,bedroom,16.37,24
+1,bedroom,1.31,9
+2,dining room,3.47,13
+3,kitchen,9.19,15
+4,bathroom,4.54,8
+5,living room,13.01,36
+6,living room,38.43,13
+7,bedroom,10.31,14
+8,bathroom,3.28,6
+9,bathroom,2.21,7
+10,living room,35.67,13
+11,bedroom,3.23,13
+12,bedroom,11.43,13
+13,bedroom,5.34,9
+14,bathroom,2.63,10
+15,office,7.71,9
+16,bedroom,23.6,10
+17,bathroom,8.05,10
+18,bedroom,16.93,8
+19,living room,12.61,14
+20,kitchen,10.88,24
+21,bathroom,2.42,7
+22,bedroom,19.53,11
+23,living room,11.52,10
+24,bedroom,9.5,13
+25,bathroom,6.76,10
+26,bathroom,8.63,7
+27,bathroom,7.81,10
+28,bedroom,21.63,6
+29,bedroom,5.81,11
+30,kitchen,5.37,19
+31,bathroom,1.52,9
+32,living room,10.25,18
+33,kitchen,12.4,21
+34,bedroom,5.74,9
+35,office,7.43,14
+36,bedroom,9.75,11
+37,bathroom,2.72,6
+38,bedroom,6.22,7
+39,bedroom,7.66,9
+40,bedroom,8.11,7
+41,living room,30.2,15
+42,office,4.15,4
+43,dining room,7.54,6
+44,kitchen,14.01,9
+45,kitchen,9.69,31
+46,living room,4.78,15
+47,bedroom,5.58,15
+48,bathroom,6.4,9
+49,kitchen,10.04,20
+50,bedroom,10.58,14
+51,bathroom,2.67,4
+52,dining room,5.52,7
+53,bedroom,7.04,11
+54,bathroom,4.43,6
+55,living room,8.66,18
+56,bedroom,6.11,14
+57,bedroom,7.59,6
+58,living room,9.68,12
+59,bedroom,7.5,16
+60,bedroom,18.2,26
+61,dining room,10.41,20
+62,bedroom,4.4,10
+63,bedroom,7.57,7
+64,office,5.28,9
+65,office,8.05,11
+66,bathroom,6.98,12
+67,kitchen,10.2,19
+68,living room,35.29,17
+69,bedroom,25.28,14
+70,kitchen,13.82,20
+71,living room,24.9,13
+72,kitchen,23.33,22
+73,bedroom,5.46,11
+74,dining room,5.65,8
+75,bedroom,12.63,8
+76,bedroom,20.02,11
+77,bathroom,9.87,10
+78,living room,27.92,7
+79,bedroom,14.85,12
+80,terrace,12.51,10
+81,dining room,7.49,3
+82,bathroom,4.53,8
+83,office,4.95,11
+84,bathroom,3.87,8
+85,bedroom,10.84,11
+86,kitchen,17.7,18
+87,bedroom,4.66,13
+88,bedroom,7.94,12
+89,bathroom,4.0,13
+90,kitchen,35.83,18
+91,bedroom,8.25,10
+92,bedroom,22.97,12
+93,bedroom,12.07,14
+94,dining room,6.64,18
+95,bathroom,1.09,9
+96,bedroom,5.52,17
+97,bedroom,2.72,11
+98,bedroom,6.38,11
+99,bedroom,7.84,17
+100,bedroom,6.98,14
+101,dining room,23.86,12
+102,living room,22.4,7
+103,bathroom,3.83,8
+104,bathroom,3.82,9
+105,bedroom,11.24,8
+106,bedroom,4.73,5
+107,bedroom,4.11,7
+108,living room,2.14,11
+109,living room,18.91,13
+110,bedroom,9.79,13
+111,bathroom,5.02,8
+112,bedroom,12.08,10
+113,bedroom,2.49,8
+114,bedroom,8.57,10
+115,bedroom,11.48,12
+116,bedroom,10.88,9
+117,bedroom,10.45,10
+118,bedroom,10.1,10
+119,bedroom,4.64,10
+120,bathroom,5.63,8
+121,bedroom,10.89,7
+122,bathroom,3.06,10
+123,bedroom,3.94,7
+124,bedroom,5.73,14
+125,bedroom,9.38,21
+126,bathroom,7.89,12
+127,kitchen,19.52,33
+128,dining room,25.64,13
+129,living room,33.18,20
+130,bedroom,3.39,13
+131,bedroom,8.37,7
+132,bedroom,8.37,11
+133,bedroom,2.81,7
+134,living room,24.33,32
+135,kitchen,14.83,30
+136,bedroom,3.2,13
+137,kitchen,3.43,19
+138,living room,6.17,21
+139,bedroom,11.46,16
+140,bedroom,10.93,17
+141,bedroom,5.83,10
+142,bedroom,16.96,9
+143,kitchen,4.97,15
+144,bathroom,5.51,12
+145,bedroom,12.91,11
+146,bedroom,9.61,15
+147,rec/game,11.2,6
+148,bathroom,4.49,5
+149,bedroom,8.52,12
+150,living room,18.71,12
+151,bedroom,7.84,12
+152,bedroom,7.07,6
+153,kitchen,8.53,19
+154,bedroom,10.02,16
+155,bedroom,14.24,22
+156,bathroom,3.85,9
+157,bathroom,2.37,9
+158,bedroom,9.87,19
+159,bedroom,6.96,16
+160,bedroom,8.28,8
+161,bedroom,11.87,11
+162,bedroom,6.66,9
+163,kitchen,11.07,8
+164,bedroom,3.27,7
+165,living room,29.92,20
+166,bedroom,7.48,9
+167,living room,11.3,18
+168,bathroom,5.05,7
+169,living room,12.45,8
+170,bathroom,5.72,5
+171,kitchen,8.66,22
+172,bathroom,3.44,13
+173,kitchen,9.97,12
+174,rec/game,6.77,4
+175,office,4.65,8
+176,office,9.8,13
+177,bedroom,8.53,19
+178,bedroom,2.27,9
+179,bedroom,6.6,12
+180,kitchen,4.57,18
+181,office,7.9,8
+182,bathroom,4.72,9
+183,bedroom,6.76,15
+184,living room,2.63,9
+185,bedroom,4.72,4
+186,bathroom,1.76,7
+187,bedroom,9.5,8
+188,bedroom,6.07,15
+189,kitchen,9.72,15
+190,office,5.71,17
+191,familyroom,22.65,17
+192,bathroom,3.12,5
+193,bedroom,3.73,12
+194,bedroom,4.64,10
+195,bedroom,5.24,12
+196,bedroom,2.36,12
+197,bathroom,2.89,8
+198,bathroom,2.47,8
+199,living room,3.23,13

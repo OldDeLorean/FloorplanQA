@@ -1,0 +1,601 @@
+layout_id,room_type,object_1,object_2,clearance,path_len,answer,N_objects
+0,bedroom,door,window,0.1,0,[],12
+1,bedroom,bookshelf,mirror,0.1,2,"[(1.55, 3.35), (2.3, 3.475)]",13
+2,bedroom,mirror,window_1,0.1,3,"[(0.025, 2.1), (2.45, 2.0), (3.281, 1.25)]",16
+3,bedroom,window_1,wardrobe,0.1,2,"[(0.95, 0.019), (0.3, 0.7)]",11
+4,bedroom,table lamp_1,table lamp_2,0.1,0,[],19
+5,bedroom,bench,plant,0.1,2,"[(3.45, 2.85), (2.8, 2.3)]",15
+6,bedroom,bed,dresser,0.1,2,"[(1.6, 3.0), (3.25, 0.5)]",10
+7,bedroom,mirror,window_1,0.1,0,[],12
+8,bedroom,door,nightstand_2,0.1,3,"[(3.912, 0.5), (3.3, 0.85), (2.95, 3.3)]",15
+9,bedroom,plant,nightstand_2,0.1,2,"[(3.8, 0.56), (3.75, 0.2)]",11
+10,bedroom,nightstand_1,table lamp_2,0.1,0,[],12
+11,bedroom,bed,wardrobe,0.1,2,"[(2.55, 1.05), (2.45, 3.15)]",12
+12,bedroom,window_3,door,0.1,2,"[(1.25, 4.481), (0.55, 0.088)]",19
+13,bedroom,wardrobe,nightstand,0.1,3,"[(0.3, 2.79), (1.1, 1.75), (2.04, 0.2)]",11
+14,bedroom,armchair,nightstand_2,0.1,2,"[(4.03, 3.25), (3.73, 0.3)]",13
+15,bedroom,window_1,door,0.1,2,"[(0.74, 0.019), (0.088, 0.49)]",13
+16,bedroom,mirror,plant,0.1,4,"[(2.8, 0.125), (2.2, 0.0), (1.95, -0.0), (0.25, 2.4)]",19
+17,bedroom,nightstand,table lamp_2,0.1,0,[],12
+18,bedroom,nightstand_2,wardrobe,0.1,3,"[(3.12, 5.12), (2.97, 3.22), (2.26, 0.4)]",15
+19,bedroom,bookshelf,plant,0.1,2,"[(2.5, 0.15), (3.0, 0.15)]",10
+20,bedroom,nightstand_2,mirror,0.1,4,"[(0.925, 3.1), (2.8, 2.95), (3.2, 2.7), (5.025, 0.8)]",14
+21,bedroom,plant,window,0.1,0,[],15
+22,bedroom,window_1,table lamp_1,0.1,0,[],15
+23,bedroom,wardrobe,window_2,0.1,2,"[(0.3, 0.7), (2.9, 0.019)]",12
+24,bedroom,table lamp_1,dresser,0.1,0,[],15
+25,bedroom,door,table lamp_1,0.1,0,[],17
+26,bedroom,table lamp_1,window_3,0.1,0,[],19
+27,bedroom,armchair,table lamp_1,0.1,0,[],17
+28,bedroom,bed_2,table lamp_2,0.1,3,"[(3.47, 3.17), (2.9, 2.39), (2.7, 2.24)]",19
+29,bedroom,window_3,floor lamp,0.1,2,"[(5.481, 4.9), (0.45, 5.95)]",17
+30,bedroom,mirror,plant_1,0.1,0,[],20
+31,bedroom,dresser,door,0.1,2,"[(0.2, 1.75), (0.088, 0.5)]",17
+32,bedroom,bed,armchair,0.1,3,"[(3.25, 1.0), (1.0, 3.1), (0.5, 3.6)]",18
+33,bedroom,bed,window_4,0.1,2,"[(3.105, 3.44), (4.101, 3.85)]",19
+34,bedroom,wardrobe,bed,0.1,2,"[(1.425, 0.35), (2.725, 1.05)]",12
+35,bedroom,door,chair,0.1,2,"[(0.5, 3.113), (1.9, 0.65)]",11
+36,bedroom,table lamp_1,bookshelf,0.1,0,[],16
+37,bedroom,mirror,wardrobe,0.1,2,"[(3.175, 2.45), (1.7, 2.7)]",11
+38,bedroom,bed,nightstand_1,0.1,2,"[(2.125, 4.64), (0.975, 3.865)]",16
+39,bedroom,table lamp,floor lamp,0.1,0,[],11
+40,bedroom,bed,door_1,0.1,3,"[(2.42, 1.1), (1.02, 0.6), (0.66, 0.088)]",16
+41,bedroom,dresser,window_2,0.1,2,"[(3.7, 3.07), (2.29, 3.401)]",13
+42,bedroom,door,table lamp,0.1,0,[],9
+43,bedroom,desk,chair,0.1,2,"[(0.4, 2.75), (0.4, 2.25)]",12
+44,bedroom,plant,nightstand_2,0.1,3,"[(0.3, 0.3), (2.4, 2.65), (4.25, 2.8)]",13
+45,bedroom,mirror,window_2,0.1,0,[],15
+46,bedroom,dresser,bed,0.1,2,"[(0.35, 3.0), (3.3, 2.5)]",10
+47,bedroom,table lamp,plant,0.1,0,[],12
+48,bedroom,mirror,bookshelf,0.1,0,[],11
+49,bedroom,nightstand_1,window_2,0.1,0,[],19
+50,bedroom,nightstand,table lamp_1,0.1,0,[],12
+51,bedroom,table lamp_2,nightstand_2,0.1,2,"[(4.15, 3.25), (4.15, 3.3)]",17
+52,bedroom,table lamp_2,door,0.1,3,"[(1.35, 2.4), (1.6, 0.7), (4.713, 0.5)]",17
+53,bedroom,table lamp_2,plant,0.1,0,[],14
+54,bedroom,table lamp_1,door,0.1,0,[],17
+55,bedroom,desk,chair,0.1,2,"[(2.5, 0.3), (2.5, 0.9)]",15
+56,bedroom,closet alcove,side table,0.1,3,"[(0.79, 5.7), (0.87, 3.04), (1.1, 0.55)]",15
+57,bedroom,window_2,nightstand_1,0.1,2,"[(0.019, 2.61), (0.345, 2.96)]",16
+58,bedroom,armchair,nightstand_2,0.1,2,"[(3.43, 2.42), (2.9, 0.2)]",14
+59,bedroom,nightstand_1,bookshelf,0.1,2,"[(1.65, 1.6), (0.15, 4.1)]",16
+60,bedroom,wardrobe,table lamp,0.1,0,[],8
+61,bedroom,mirror,bookshelf,0.1,2,"[(0.025, 2.2), (0.15, 1.0)]",17
+62,bedroom,door_2,bench,0.1,2,"[(4.913, 2.9), (2.5, 2.3)]",17
+63,bedroom,nightstand,bed_1,0.1,2,"[(1.4, 0.3), (0.6, 1.1)]",13
+64,bedroom,nightstand_2,plant,0.1,3,"[(3.25, 4.0), (3.1, 2.1), (0.475, 2.1)]",16
+65,bedroom,table lamp_2,nightstand_1,0.1,0,[],14
+66,bedroom,window,table lamp_2,0.1,0,[],11
+67,bedroom,window_1,window_2,0.1,2,"[(1.1, 3.981), (2.45, 3.981)]",16
+68,bedroom,desk,nightstand,0.1,3,"[(0.6, 2.56), (0.95, 2.41), (1.08, 0.3)]",10
+69,bedroom,table lamp_1,dresser,0.1,0,[],13
+70,bedroom,table lamp_2,armchair,0.1,0,[],17
+71,bedroom,bench,floor lamp,0.1,3,"[(2.49, 2.3), (1.44, 2.2), (0.6, 1.7)]",17
+72,bedroom,table lamp_1,dresser,0.1,0,[],16
+73,bedroom,dresser,floor lamp,0.1,5,"[(0.25, 2.75), (0.7, 2.5), (1.7, 2.4), (2.7, 2.4), (3.0, 2.8)]",12
+74,bedroom,desk_2,bookshelf,0.1,3,"[(0.35, 2.8), (0.7, 3.4), (2.25, 4.2)]",20
+75,bedroom,wardrobe,table lamp_1,0.1,3,"[(0.25, 0.5), (0.4, 0.85), (0.75, 2.47)]",12
+76,bedroom,table lamp,plant,0.1,0,[],9
+77,bedroom,dresser,window_2,0.1,2,"[(2.14, 4.42), (4.211, 1.58)]",15
+78,bedroom,floor lamp,table lamp_2,0.1,0,[],15
+79,bedroom,window_2,mirror,0.1,0,[],18
+80,bedroom,nightstand_2,nightstand_1,0.1,6,"[(3.75, 0.25), (3.55, 2.1), (3.35, 2.6), (1.65, 2.6), (1.45, 2.1), (1.25, 0.25)]",19
+81,bedroom,bed,mirror,0.1,5,"[(2.65, 1.05), (0.7, 1.9), (-0.0, 1.9), (0.0, 1.8), (0.125, 1.4)]",9
+82,bedroom,armchair,plant,0.1,2,"[(0.5, 1.9), (4.2, 3.2)]",16
+83,bedroom,table lamp_1,bench,0.1,0,[],18
+84,bedroom,door,chair,0.1,3,"[(0.088, 0.5), (0.75, 0.9), (0.95, 1.6)]",13
+85,bedroom,door,bed,0.1,2,"[(2.4, 3.412), (3.7, 1.75)]",15
+86,bedroom,wardrobe,table lamp_2,0.1,0,[],13
+87,bedroom,nightstand,window,0.1,0,[],12
+88,bedroom,window_2,dresser,0.1,2,"[(3.981, 1.6), (3.75, 0.5)]",11
+89,bedroom,plant,table lamp,0.1,0,[],13
+90,bedroom,table lamp,bed,0.1,2,"[(1.1, 0.95), (0.45, 1.7)]",11
+91,bedroom,wardrobe,nightstand,0.1,3,"[(3.36, 1.6), (1.95, 0.7), (1.8, 0.2)]",10
+92,bedroom,dresser,door,0.1,2,"[(0.25, 1.7), (0.088, 0.63)]",13
+93,bedroom,chair,nightstand,0.1,2,"[(1.2, 0.4), (2.035, 3.91)]",10
+94,bedroom,bed,nightstand_2,0.1,2,"[(1.6, 1.1), (2.8, 0.35)]",17
+95,bedroom,plant,side table,0.1,3,"[(0.3, 0.3), (1.75, 5.1), (1.85, 5.6)]",21
+96,bedroom,bookshelf,chair,0.1,2,"[(1.0, 2.65), (1.37, 0.95)]",13
+97,bedroom,plant,table lamp_2,0.1,0,[],20
+98,bedroom,door_1,floor lamp,0.1,5,"[(0.088, 0.5), (1.3, 0.9), (1.3, 1.5), (0.9, 1.9), (0.15, 1.95)]",19
+99,bedroom,window_2,plant,0.1,3,"[(3.28, 0.019), (4.13, 0.1375), (5.7, 0.3)]",20
+100,bedroom,dresser,table lamp_2,0.1,0,[],15
+101,bedroom,nightstand_1,window,0.1,3,"[(0.45, 3.8), (0.6, 1.9), (2.781, 1.9)]",9
+102,bedroom,bench,door_2,0.1,2,"[(2.28, 3.56), (3.975, 0.088)]",15
+103,bedroom,bed,floor lamp,0.1,2,"[(2.21, 1.0), (3.28, 2.77)]",10
+104,bedroom,table lamp_1,bench,0.1,0,[],20
+105,bedroom,nightstand,window,0.1,2,"[(2.1, 1.0), (1.56, 0.019)]",10
+106,bedroom,door_1,window_4,0.1,3,"[(0.088, 3.5), (3.86, 3.38), (6.001, 1.95)]",23
+107,bedroom,bench,mirror,0.1,2,"[(2.75, 2.25), (0.025, 3.9)]",15
+108,bedroom,dresser,nightstand,0.1,2,"[(1.4, 2.575), (1.9, 0.2)]",12
+109,bedroom,window_3,fireplace,0.1,2,"[(1.1, 4.481), (2.6, 4.4)]",16
+110,bedroom,mirror,door,0.1,0,[],13
+111,bedroom,table lamp_1,door_2,0.1,2,"[(0.25, 1.1), (0.088, 0.46)]",14
+112,bedroom,door_1,mirror,0.1,3,"[(0.45, 0.088), (0.275, 0.92), (0.025, 1.85)]",17
+113,bedroom,armchair,window_2,0.1,2,"[(2.65, 0.5), (2.6, 0.019)]",14
+114,bedroom,table lamp_1,armchair,0.1,0,[],20
+115,bedroom,window_3,floor lamp,0.1,4,"[(1.25, 0.019), (2.6, 1.4), (2.6, 3.2), (2.05, 5.6)]",19
+116,bedroom,nightstand_1,table lamp_2,0.1,0,[],18
+117,bedroom,mirror,window_4,0.1,2,"[(5.05, 6.375), (0.019, 3.35)]",20
+118,bedroom,window,nightstand_2,0.1,5,"[(0.019, 1.84), (0.1375, 2.84), (1.64, 5.79), (2.09, 6.04), (3.99, 6.24)]",16
+119,bedroom,table lamp_2,floor lamp,0.1,0,[],19
+120,bedroom,table lamp,floor lamp,0.1,0,[],10
+121,bedroom,table lamp,door,0.1,0,[],10
+122,bedroom,window_2,nightstand_1,0.1,0,[],18
+123,bedroom,window_1,dresser,0.1,3,"[(0.019, 0.78), (0.55, 0.8), (4.33, 1.1)]",14
+124,bedroom,wardrobe,mirror,0.1,2,"[(1.3, 0.4), (1.8, 2.975)]",12
+125,bedroom,door,dresser,0.1,2,"[(3.712, 2.4), (3.35, 0.275)]",14
+126,bedroom,plant,door_2,0.1,3,"[(0.4, 2.3), (2.15, 2.9), (5.913, 3.4)]",20
+127,bedroom,desk,nightstand_2,0.1,4,"[(1.68, 0.35), (0.98, 0.75), (1.28, 2.77), (3.18, 2.92)]",17
+128,bedroom,window,wardrobe,0.1,3,"[(2.881, 1.6), (2.7625, 2.5), (1.45, 3.3)]",13
+129,bedroom,floor lamp,window_3,0.1,3,"[(0.35, 0.75), (0.1, 1.0), (0.019, 1.75)]",17
+130,bedroom,window,door,0.1,4,"[(1.75, 0.019), (1.35, 0.9), (1.0, 1.4), (0.088, 1.9)]",13
+131,bedroom,closet alcove,bench,0.1,2,"[(6.15, 2.0), (3.25, 1.8)]",16
+132,bedroom,bed,mirror,0.1,2,"[(0.6, 1.2), (1.5, 0.125)]",10
+133,bedroom,armchair,side table,0.1,2,"[(3.4, 4.9), (2.8, 4.9)]",18
+134,bedroom,dresser,mirror,0.1,2,"[(1.51, 3.58), (0.025, 1.85)]",11
+135,bedroom,bed,plant,0.1,2,"[(0.7, 2.4), (3.2, 0.3)]",16
+136,bedroom,floor lamp,table lamp_1,0.1,0,[],14
+137,bedroom,nightstand,bed,0.1,2,"[(2.2, 0.2), (2.85, 1.0)]",13
+138,bedroom,armchair,fireplace,0.1,2,"[(3.6, 1.49), (1.95, 5.58)]",17
+139,bedroom,desk,bookshelf,0.1,3,"[(0.2, 1.25), (1.1, 2.3), (1.4, 2.85)]",13
+140,bedroom,dresser,nightstand_1,0.1,2,"[(3.65, 0.5), (0.35, 1.85)]",15
+141,bedroom,closet alcove,bench,0.1,2,"[(0.32, 2.09), (2.555, 2.25)]",18
+142,bedroom,mirror,door,0.1,4,"[(0.405, 3.305), (0.7, 2.1), (0.7, 0.9), (0.5, 0.088)]",11
+143,bedroom,window_1,dresser,0.1,3,"[(1.25, 0.019), (2.1, 0.1375), (4.2, 0.25)]",16
+144,bedroom,bookshelf,window_2,0.1,3,"[(0.2, 2.15), (1.45, 0.75), (1.5, 0.019)]",10
+145,bedroom,nightstand,window,0.1,4,"[(0.25, 1.86), (0.04, 0.65), (0.04, 0.1375), (0.74, 0.019)]",9
+146,bedroom,wardrobe,window_3,0.1,2,"[(0.3, 3.75), (0.019, 2.25)]",18
+147,bedroom,nightstand,bed,0.1,2,"[(1.1, 1.05), (0.45, 1.8)]",9
+148,bedroom,wardrobe,table lamp_3,0.1,0,[],17
+149,bedroom,mirror,closet alcove,0.1,2,"[(1.975, 1.15), (1.0, 0.4)]",16
+150,bedroom,mirror,chair_2,0.1,3,"[(4.455, 2.45), (4.08, 2.1), (3.1, 1.0)]",12
+151,bedroom,window_2,wardrobe,0.1,4,"[(3.481, 1.6), (2.7, 2.1), (1.1, 2.2), (0.5, 1.8)]",13
+152,bedroom,mirror,desk,0.1,3,"[(2.6, 0.175), (1.8, 2.31), (1.1, 2.71)]",13
+153,bedroom,nightstand_1,chair,0.1,2,"[(0.95, 4.0), (0.7, 0.95)]",16
+154,bedroom,window_1,window_2,0.1,2,"[(1.75, 5.481), (3.35, 5.481)]",15
+155,bedroom,window_3,table lamp_1,0.1,0,[],18
+156,bedroom,table lamp_2,dresser,0.1,0,[],17
+157,bedroom,bed,door,0.1,2,"[(0.75, 2.0), (0.088, 0.5)]",11
+158,bedroom,nightstand_1,window_2,0.1,3,"[(1.11, 4.255), (1.475, 3.43), (4.731, 3.31)]",18
+159,bedroom,table lamp,bookshelf,0.1,0,[],10
+160,bedroom,door,desk,0.1,4,"[(0.52, 0.088), (0.9, 0.85), (2.1, 0.85), (2.91, 1.76)]",13
+161,bedroom,window,bed,0.1,3,"[(0.92, 0.019), (1.77, 0.1375), (2.12, 2.1)]",10
+162,bedroom,mirror,nightstand_2,0.1,3,"[(0.045, 2.3), (0.83, 3.1), (3.13, 3.3)]",18
+163,bedroom,window_2,window_3,0.1,2,"[(4.981, 3.9), (1.25, 5.981)]",19
+164,bedroom,desk,dresser,0.1,3,"[(1.6, 0.3), (2.6, 1.1), (4.75, 1.8)]",15
+165,bedroom,window_2,wardrobe,0.1,2,"[(0.019, 3.7), (6.2, 4.7)]",18
+166,bedroom,window_2,armchair,0.1,3,"[(2.63, 0.019), (3.0, 0.15), (3.5, 0.5)]",12
+167,bedroom,mirror,window_2,0.1,6,"[(2.98, 0.125), (3.58, 0.0), (3.83, -0.0), (5.26, 2.9), (6.0225, 3.58), (6.141, 2.73)]",18
+168,bedroom,fireplace,bed,0.1,2,"[(6.4, 2.4), (3.25, 1.025)]",19
+169,bedroom,bed,door,0.1,2,"[(0.5, 2.19), (0.455, 0.088)]",8
+170,bedroom,bed,door,0.1,2,"[(0.45, 2.77), (0.595, 0.088)]",13
+171,bedroom,plant,bench,0.1,3,"[(0.3, 0.8), (0.7, 2.1), (1.75, 2.3)]",17
+172,bedroom,bench,table lamp_1,0.1,0,[],18
+173,bedroom,door,window,0.1,3,"[(3.212, 0.5), (2.1, 0.1375), (1.25, 0.019)]",13
+174,bedroom,floor lamp,wardrobe,0.1,2,"[(3.43, 0.35), (3.01, 4.91)]",16
+175,bedroom,window_2,bed,0.1,2,"[(3.25, 0.019), (1.0, 2.2)]",17
+176,bedroom,bench,table lamp_1,0.1,0,[],17
+177,bedroom,plant,door,0.1,2,"[(2.85, 0.15), (0.9, 3.412)]",14
+178,bedroom,dresser,plant,0.1,3,"[(0.8, 4.5), (3.1, 2.7), (4.3, 1.2)]",18
+179,bedroom,window_2,plant,0.1,5,"[(0.019, 2.61), (0.1375, 3.46), (0.7, 3.31), (1.3, 3.01), (1.51, 1.28)]",14
+180,bedroom,bed,table lamp_2,0.1,2,"[(1.9, 3.2), (2.85, 4.0)]",12
+181,bedroom,nightstand_2,window_1,0.1,2,"[(3.89, 0.2), (4.311, 0.85)]",16
+182,bedroom,window_1,plant,0.1,5,"[(0.7, 4.781), (1.55, 3.0), (2.9, 2.15), (3.4, 0.9), (3.8, 0.75)]",14
+183,bedroom,nightstand_1,plant,0.1,2,"[(5.25, 1.75), (4.4, 0.3)]",19
+184,bedroom,bench,window_2,0.1,2,"[(1.705, 2.01), (2.42, 0.019)]",11
+185,bedroom,nightstand_1,table lamp_3,0.1,0,[],17
+186,bedroom,window_1,window_2,0.1,4,"[(1.5, 0.019), (2.35, 0.1375), (2.55, 0.7), (3.981, 1.25)]",12
+187,bedroom,plant,door,0.1,3,"[(0.25, 4.95), (1.4, 2.6), (4.113, 2.4)]",18
+188,bedroom,nightstand_1,table lamp_2,0.1,0,[],14
+189,bedroom,desk,chair,0.1,2,"[(1.3, 3.65), (1.25, 3.2)]",14
+190,bedroom,bed,wardrobe,0.1,2,"[(2.28, 1.0), (0.35, 1.75)]",11
+191,bedroom,mirror,nightstand_2,0.1,5,"[(2.1, 0.125), (2.4, 0.0), (2.8, 0.0), (3.635, 3.57), (3.285, 3.87)]",15
+192,bedroom,nightstand_2,nightstand_1,0.1,4,"[(3.75, 4.49), (3.6, 2.56), (1.88, 2.56), (1.73, 4.49)]",16
+193,bedroom,desk,chair,0.1,2,"[(3.48, 1.2), (2.98, 1.2)]",12
+194,bedroom,window_2,door,0.1,2,"[(0.019, 2.61), (0.67, 0.088)]",14
+195,bedroom,table lamp,wardrobe,0.1,0,[],10
+196,bedroom,dresser,window_1,0.1,3,"[(0.25, 1.4), (1.45, 0.7), (2.04, 0.019)]",12
+197,bedroom,table lamp_1,window_1,0.1,0,[],12
+198,bedroom,wardrobe,table lamp_2,0.1,0,[],13
+199,bedroom,window_2,window_1,0.1,0,[],18
+200,bedroom,table lamp_1,window_2,0.1,0,[],18
+201,bedroom,bed,wardrobe,0.1,2,"[(1.12, 1.05), (2.75, 2.71)]",12
+202,bedroom,desk,door,0.1,2,"[(0.6, 0.35), (1.945, 0.088)]",12
+203,bedroom,plant,dresser,0.1,0,[],14
+204,bedroom,window,mirror,0.1,2,"[(2.581, 1.15), (1.3, 0.125)]",9
+205,bedroom,mirror,nightstand_2,0.1,4,"[(2.34, 3.475), (3.125, 2.65), (3.225, 2.2), (3.375, 0.3)]",18
+206,bedroom,wardrobe,door,0.1,3,"[(0.45, 2.99), (0.95, 2.59), (3.115, 3.202)]",11
+207,bedroom,table lamp_1,window_1,0.1,8,"[(1.725, 0.135), (1.55, 0.01), (1.5, 0.0), (1.5, 0.6), (1.9, 2.2), (2.2, 2.8), (2.4, 3.3625), (1.5, 3.481)]",12
+208,bedroom,window_1,table lamp_2,0.1,0,[],18
+209,bedroom,door,desk,0.1,5,"[(2.545, 0.088), (2.2, 0.5), (1.05, 1.025), (0.6, 1.1), (0.25, 0.7)]",10
+210,bedroom,window_2,desk,0.1,2,"[(1.0, 3.2), (0.6, 2.4)]",14
+211,bedroom,bed,mirror,0.1,2,"[(0.7, 2.05), (0.025, 3.4)]",15
+212,bedroom,window_1,desk,0.1,3,"[(3.181, 1.25), (3.1, 0.7), (2.5, 0.35)]",13
+213,bedroom,nightstand_2,dresser,0.1,3,"[(3.35, 3.8), (3.2, 1.9), (0.35, 1.5)]",14
+214,bedroom,floor lamp,mirror,0.1,3,"[(2.25, 0.4), (2.1, 1.1), (0.025, 1.1)]",15
+215,bedroom,window_2,plant,0.1,0,[],20
+216,bedroom,door,wardrobe,0.1,2,"[(0.088, 0.5), (0.35, 1.4)]",11
+217,bedroom,bookshelf,window,0.1,4,"[(2.6, 2.85), (2.85, 2.1), (3.0625, 2.1), (3.181, 1.25)]",13
+218,bedroom,chair_2,desk_2,0.1,2,"[(2.5, 1.65), (2.5, 2.15)]",14
+219,bedroom,table lamp_2,bookshelf,0.1,0,[],14
+220,bedroom,nightstand,desk,0.1,2,"[(2.8, 1.05), (1.25, 0.3)]",13
+221,bedroom,nightstand_2,nightstand_1,0.1,6,"[(3.8, 3.45), (1.9, 3.3), (1.5, 3.1), (1.5, 1.9), (1.9, 1.7), (3.8, 1.55)]",19
+222,bedroom,wardrobe,desk,0.1,3,"[(0.5, 3.48), (0.95, 1.65), (1.35, 0.3)]",15
+223,bedroom,wardrobe,bed,0.1,2,"[(4.0, 6.2), (1.2, 1.5)]",20
+224,bedroom,armchair,door,0.1,2,"[(0.5, 1.48), (0.088, 0.6)]",14
+225,bedroom,bed,nightstand,0.1,2,"[(3.0, 1.05), (2.3, 0.3)]",11
+226,bedroom,table lamp_1,bookshelf,0.1,0,[],13
+227,bedroom,door_1,window_1,0.1,2,"[(0.65, 0.088), (0.019, 1.6)]",20
+228,bedroom,mirror,bench,0.1,2,"[(0.025, 1.5), (1.8, 1.725)]",10
+229,bedroom,wardrobe,nightstand,0.1,2,"[(0.35, 3.25), (3.75, 1.85)]",11
+230,bedroom,dresser,plant,0.1,2,"[(1.95, 0.25), (0.25, 0.25)]",15
+231,bedroom,closet alcove,nightstand_1,0.1,2,"[(1.2, 4.0), (1.15, 0.2)]",15
+232,bedroom,door,wardrobe,0.1,2,"[(0.6, 3.912), (1.7, 3.7)]",14
+233,bedroom,window_1,window_2,0.1,2,"[(0.019, 1.25), (0.019, 2.9)]",14
+234,bedroom,door,mirror,0.1,0,[],14
+235,bedroom,armchair,window_3,0.1,2,"[(1.6, 1.1), (0.019, 1.1)]",17
+236,bedroom,desk,chair,0.1,2,"[(0.6, 0.25), (0.6, 0.75)]",11
+237,bedroom,window_4,wardrobe,0.1,3,"[(5.981, 1.1), (3.85, 2.6), (0.3, 4.1)]",19
+238,bedroom,door_1,dresser,0.1,2,"[(0.087, 0.475), (3.71, 0.35)]",17
+239,bedroom,window_2,table lamp_2,0.1,0,[],17
+240,bedroom,closet alcove,window_2,0.1,2,"[(1.1, 3.35), (3.35, 0.019)]",18
+241,bedroom,window_2,chair,0.1,2,"[(1.5, 2.7), (2.25, 2.15)]",12
+242,bedroom,table lamp_2,door,0.1,2,"[(2.45, 2.635), (0.088, 0.9)]",14
+243,bedroom,table lamp_2,door,0.1,0,[],15
+244,bedroom,dresser,nightstand_2,0.1,2,"[(0.35, 3.4), (4.8, 3.2)]",15
+245,bedroom,nightstand_2,plant,0.1,2,"[(1.7, 2.725), (4.425, 3.25)]",15
+246,bedroom,mirror,floor lamp,0.1,3,"[(0.025, 2.61), (2.05, 1.0), (2.2, 0.25)]",13
+247,bedroom,bed,table lamp_1,0.1,0,[],13
+248,bedroom,plant,window_3,0.1,2,"[(3.0, 6.1), (4.95, 0.019)]",20
+249,bedroom,dresser,window_2,0.1,2,"[(1.5, 4.25), (2.9, 0.019)]",15
+250,bedroom,chair,bed,0.1,2,"[(2.6, 1.3), (1.75, 2.3)]",13
+251,bedroom,window_2,wardrobe,0.1,3,"[(4.481, 2.9), (1.35, 2.1), (0.3, 1.35)]",15
+252,bedroom,plant,armchair,0.1,2,"[(0.3, 4.48), (0.5, 0.5)]",14
+253,bedroom,nightstand_2,nightstand_1,0.1,4,"[(2.35, 3.6), (2.25, 1.3), (1.15, 1.3), (1.05, 3.6)]",12
+254,bedroom,table lamp_1,nightstand,0.1,2,"[(1.65, 0.125), (1.65, 0.2)]",14
+255,bedroom,door,mirror,0.1,3,"[(3.4, 4.913), (0.0, 4.45), (0.025, 3.75)]",16
+256,bedroom,wardrobe,bookshelf,0.1,3,"[(3.5, 1.71), (2.11, 1.31), (1.96, 0.4)]",10
+257,bedroom,door,table lamp_1,0.1,0,[],11
+258,bedroom,bench,dresser,0.1,2,"[(2.38, 2.88), (1.75, 0.25)]",17
+259,bedroom,dresser,bed,0.1,3,"[(1.7, 3.55), (1.0, 2.1), (1.9, 1.0)]",13
+260,bedroom,door,window,0.1,0,[],9
+261,bedroom,table lamp_1,bookshelf,0.1,5,"[(1.25, 1.72), (1.1, 1.5), (1.6, 1.5), (1.6, 2.1), (1.4, 4.38)]",15
+262,bedroom,desk,chair,0.1,2,"[(0.5, 0.2), (0.5, 0.6)]",10
+263,bedroom,window_3,floor lamp,0.1,3,"[(6.981, 1.25), (6.0, 1.1), (5.8, 0.6)]",17
+264,bedroom,chair,window,0.1,5,"[(2.33, 1.1), (2.53, 1.8), (2.83, 2.1), (3.0925, 2.1), (3.211, 1.25)]",16
+265,bedroom,table lamp_2,armchair,0.1,0,[],19
+266,bedroom,table lamp_1,table lamp_3,0.1,0,[],16
+267,bedroom,armchair,nightstand_1,0.1,3,"[(2.0, 0.45), (0.95, 2.0), (0.85, 3.8)]",12
+268,bedroom,plant,nightstand_2,0.1,4,"[(0.2, 0.25), (0.45, 0.5), (1.3, 3.05), (3.1, 3.2)]",17
+269,bedroom,plant,nightstand_2,0.1,3,"[(3.78, 0.25), (2.55, 3.2), (0.2, 3.35)]",15
+270,bedroom,bed,wardrobe,0.1,2,"[(2.63, 1.0), (2.36, 3.37)]",13
+271,bedroom,bed,mirror,0.1,0,[],15
+272,bedroom,nightstand_2,door,0.1,5,"[(3.58, 3.36), (1.68, 3.21), (1.18, 3.11), (0.65, 0.9), (0.088, 0.53)]",15
+273,bedroom,bed,table lamp_2,0.1,2,"[(2.0, 2.8), (3.05, 3.275)]",10
+274,bedroom,bed,nightstand_1,0.1,2,"[(4.25, 1.1), (3.0, 0.35)]",18
+275,bedroom,table lamp_1,door,0.1,0,[],14
+276,bedroom,table lamp_2,bookshelf,0.1,3,"[(1.95, 3.35), (1.75, 3.2), (0.15, 3.3)]",14
+277,bedroom,window_1,mirror,0.1,0,[],10
+278,bedroom,window,nightstand,0.1,3,"[(1.4, 3.181), (1.4, 2.1), (1.2, 0.2)]",10
+279,bedroom,closet alcove,plant,0.1,2,"[(5.15, 3.0), (0.25, 6.15)]",17
+280,bedroom,nightstand_2,dresser,0.1,4,"[(5.05, 0.35), (4.8, 2.2), (4.6, 2.8), (3.2, 4.65)]",14
+281,bedroom,door_1,window_2,0.1,3,"[(0.088, 3.0), (4.8625, 3.1), (4.981, 4.1)]",17
+282,bedroom,table lamp_1,window_1,0.1,0,[],18
+283,bedroom,table lamp_2,plant,0.1,0,[],13
+284,bedroom,bed_1,plant,0.1,2,"[(1.4, 1.05), (0.2, 2.2)]",18
+285,bedroom,chair,desk,0.1,2,"[(1.75, 3.1), (1.75, 3.7)]",16
+286,bedroom,floor lamp,luggage rack,0.1,2,"[(0.95, 0.2), (2.25, 4.2)]",13
+287,bedroom,dresser,window_1,0.1,4,"[(0.25, 3.9), (1.8, 2.9), (2.4, 0.0), (3.3, 0.019)]",16
+288,bedroom,mirror,window_1,0.1,2,"[(1.225, 1.0), (1.15, 3.981)]",10
+289,bedroom,bed,door,0.1,2,"[(2.4, 3.25), (3.712, 0.5)]",12
+290,bedroom,nightstand,bed,0.1,2,"[(2.2, 0.2), (1.5, 1.0)]",10
+291,bedroom,door_1,window_1,0.1,2,"[(0.55, 4.913), (0.95, 0.019)]",16
+292,bedroom,door,window_1,0.1,2,"[(0.55, 0.088), (1.75, 4.981)]",17
+293,bedroom,bed,window_1,0.1,3,"[(2.75, 1.75), (2.2, 0.7), (0.95, 0.019)]",10
+294,bedroom,table lamp_1,window_1,0.1,0,[],15
+295,bedroom,window,desk,0.1,2,"[(1.4, 3.581), (1.2, 3.35)]",10
+296,bedroom,window,door,0.1,3,"[(0.019, 1.5), (0.1375, 0.65), (0.45, 0.088)]",8
+297,bedroom,door,bed,0.1,3,"[(2.275, 0.087), (1.8, 0.6), (0.7, 1.1)]",9
+298,bedroom,bench,door_1,0.1,3,"[(2.0, 2.5), (3.1, 2.3), (4.45, 0.088)]",14
+299,bedroom,dresser,floor lamp,0.1,2,"[(1.95, 0.35), (0.2, 1.55)]",17
+300,bedroom,window_1,wardrobe,0.1,2,"[(1.25, 0.019), (0.4, 3.85)]",19
+301,bedroom,nightstand_2,table lamp_2,0.1,2,"[(2.65, 0.3), (2.65, 0.075)]",11
+302,bedroom,door,desk,0.1,3,"[(0.088, 2.0), (0.3, 0.6), (0.7, 0.4)]",16
+303,bedroom,dresser,door,0.1,3,"[(4.3, 0.5), (0.8, 3.7), (0.088, 4.95)]",14
+304,bedroom,plant,mirror,0.1,3,"[(3.8, 2.0), (1.7, 3.1), (1.4, 3.475)]",14
+305,bedroom,door,floor lamp,0.1,4,"[(0.088, 0.55), (0.7, 1.2), (1.8, 2.65), (3.75, 3.55)]",16
+306,bedroom,wardrobe,nightstand,0.1,2,"[(2.8, 2.3), (1.2, 0.2)]",7
+307,bedroom,bed,dresser,0.1,2,"[(3.6, 2.77), (0.25, 1.6)]",17
+308,bedroom,mirror,nightstand_2,0.1,4,"[(0.025, 1.15), (1.0, 2.1), (2.7, 2.1), (2.85, 0.2)]",14
+309,bedroom,table lamp_2,bed,0.1,0,[],10
+310,bedroom,door,window_1,0.1,3,"[(1.75, 3.912), (1.2, 1.9), (0.019, 1.5)]",13
+311,bedroom,mirror,door,0.1,2,"[(2.95, 1.3), (2.912, 3.025)]",10
+312,bedroom,door_2,nightstand_1,0.1,2,"[(0.088, 3.4), (1.35, 0.35)]",15
+313,bedroom,plant,nightstand_2,0.1,4,"[(0.35, 0.35), (1.7, 2.2), (3.9, 2.2), (4.05, 0.3)]",15
+314,bedroom,nightstand,desk,0.1,2,"[(2.35, 0.7), (0.7, 0.4)]",13
+315,bedroom,window_1,table lamp_1,0.1,3,"[(0.019, 1.75), (0.1375, 2.6), (0.25, 2.7)]",17
+316,bedroom,mirror,nightstand,0.1,2,"[(2.75, 1.5), (1.2, 0.3)]",9
+317,bedroom,table lamp_1,nightstand_1,0.1,2,"[(1.45, 0.3), (1.45, 0.35)]",13
+318,bedroom,bed,mirror,0.1,2,"[(2.55, 2.0), (0.025, 2.15)]",9
+319,bedroom,dresser,plant,0.1,5,"[(0.25, 1.6), (1.8, 0.8), (3.0, 0.5), (3.3, 0.35), (3.65, 0.25)]",14
+320,bedroom,window_2,desk,0.1,2,"[(2.45, 0.019), (3.1, 0.85)]",16
+321,bedroom,bed,window_1,0.1,4,"[(3.3, 2.0), (2.6, 0.9), (1.8, 0.1375), (1.1, 0.019)]",13
+322,bedroom,floor lamp,door_2,0.1,3,"[(1.6, 4.3), (3.8, 1.1), (4.413, 0.6)]",18
+323,bedroom,window_2,bookshelf,0.1,2,"[(2.981, 2.25), (2.85, 1.3)]",14
+324,bedroom,floor lamp,table lamp,0.1,0,[],11
+325,bedroom,window_3,mirror,0.1,3,"[(4.4, 4.481), (5.4, 2.4), (5.975, 2.1)]",16
+326,bedroom,door,floor lamp,0.1,5,"[(0.088, 0.5), (2.0, 0.9), (2.0, 1.5), (1.5, 3.0), (1.05, 3.85)]",12
+327,bedroom,mirror,bed,0.1,0,[],10
+328,bedroom,window_2,door,0.1,5,"[(4.781, 3.15), (4.6625, 2.4), (4.2, 1.6), (4.2, 0.9), (4.3, 0.087)]",15
+329,bedroom,table lamp_1,table lamp_2,0.1,0,[],11
+330,bedroom,plant,table lamp_2,0.1,0,[],13
+331,bedroom,window,chair,0.1,0,[],7
+332,bedroom,window_1,plant,0.1,3,"[(3.181, 1.1), (0.7, 2.4), (0.15, 3.95)]",13
+333,bedroom,chair,bed,0.1,2,"[(0.45, 0.75), (2.425, 1.0)]",12
+334,bedroom,nightstand_2,plant,0.1,2,"[(3.15, 0.35), (3.75, 1.65)]",15
+335,bedroom,plant,dresser,0.1,2,"[(0.3, 0.3), (2.0, 0.25)]",11
+336,bedroom,nightstand_1,table lamp_2,0.1,0,[],11
+337,bedroom,dresser,table lamp_1,0.1,0,[],16
+338,bedroom,nightstand_2,nightstand_1,0.1,4,"[(3.05, 4.25), (2.8, 2.4), (1.0, 2.4), (0.75, 4.25)]",16
+339,bedroom,nightstand,window_2,0.1,2,"[(4.0, 0.85), (2.45, 0.019)]",11
+340,bedroom,wardrobe,door,0.1,2,"[(2.4, 3.1), (0.9, 3.412)]",12
+341,bedroom,mirror,table lamp,0.1,5,"[(1.3, 3.25), (1.6, 1.2), (1.6, 0.6), (1.5, 0.6), (1.25, 0.725)]",10
+342,bedroom,window_2,table lamp_2,0.1,0,[],14
+343,bedroom,closet alcove,table lamp_1,0.1,0,[],15
+344,bedroom,table lamp_2,bed,0.1,0,[],16
+345,bedroom,bookshelf,mirror,0.1,2,"[(2.5, 2.35), (3.985, 1.425)]",11
+346,bedroom,table lamp_2,dresser,0.1,0,[],17
+347,bedroom,plant,chair,0.1,2,"[(2.25, 0.25), (2.25, 0.75)]",11
+348,bedroom,window_2,dresser,0.1,2,"[(2.45, 3.781), (4.25, 1.6)]",16
+349,bedroom,bed,window_1,0.1,2,"[(0.8, 1.75), (1.1, 3.481)]",9
+350,bedroom,table lamp,mirror,0.1,4,"[(2.3, 2.475), (2.15, 1.0), (1.05, 1.0), (0.05, 1.15)]",10
+351,bedroom,mirror,nightstand_1,0.1,3,"[(2.475, 1.2), (2.14, 2.8), (2.04, 4.7)]",14
+352,bedroom,wardrobe,nightstand_1,0.1,2,"[(0.4, 3.95), (0.65, 1.05)]",15
+353,bedroom,wardrobe,door,0.1,4,"[(3.7, 0.4), (4.3, 0.8), (5.1, 0.8), (5.45, 0.088)]",17
+354,bedroom,window,bed,0.1,2,"[(0.019, 2.0), (1.2, 3.05)]",10
+355,bedroom,bed,desk,0.1,3,"[(0.55, 1.1), (2.1, 1.7), (2.5, 2.05)]",11
+356,bedroom,window_2,nightstand,0.1,2,"[(0.019, 2.4), (1.725, 1.25)]",13
+357,bedroom,nightstand_1,armchair,0.1,3,"[(0.45, 3.8), (0.7, 2.0), (3.9, 0.6)]",14
+358,bedroom,window_1,bookshelf,0.1,5,"[(1.4, 0.019), (1.4, 0.7), (1.5, 1.3), (2.3, 1.3), (2.7, 0.2)]",12
+359,bedroom,window_2,floor lamp,0.1,2,"[(3.35, 0.019), (3.85, 0.65)]",15
+360,bedroom,bench,door,0.1,2,"[(2.3, 2.0), (3.5, 3.912)]",14
+361,bedroom,window_1,bed,0.1,3,"[(3.281, 1.05), (3.1625, 1.5), (0.45, 2.2)]",9
+362,bedroom,door,window,0.1,3,"[(0.088, 0.5), (0.9, 1.9), (1.5, 3.381)]",8
+363,bedroom,window_3,mirror,0.1,0,[],15
+364,bedroom,plant,table lamp_2,0.1,0,[],14
+365,bedroom,door_2,table lamp_2,0.1,0,[],15
+366,bedroom,bed,door_2,0.1,2,"[(2.75, 1.025), (0.088, 0.6)]",18
+367,bedroom,floor lamp,window_1,0.1,2,"[(1.25, 3.15), (0.019, 1.5)]",15
+368,bedroom,plant,table lamp_1,0.1,2,"[(0.3, 2.6), (0.75, 4.375)]",12
+369,bedroom,plant,nightstand,0.1,3,"[(0.25, 0.25), (0.7, 0.4), (1.95, 0.65)]",9
+370,bedroom,table lamp,bed,0.1,2,"[(1.2, 0.075), (0.55, 1.05)]",10
+371,bedroom,table lamp_2,nightstand_2,0.1,2,"[(3.7, 5.475), (3.7, 5.75)]",16
+372,bedroom,bed,window,0.1,2,"[(2.55, 1.0), (0.019, 1.65)]",10
+373,bedroom,window_1,nightstand,0.1,5,"[(3.181, 1.5), (3.0625, 0.9), (2.3, 0.9), (0.7, 1.7), (0.6, 3.6)]",10
+374,bedroom,window_2,armchair,0.1,3,"[(3.35, 0.019), (1.0, 1.5), (0.6, 2.1)]",16
+375,bedroom,floor lamp,window_2,0.1,3,"[(1.2, 2.3), (2.4, 2.5), (4.981, 2.5)]",16
+376,bedroom,door_1,window_1,0.1,4,"[(0.5, 5.413), (2.6, 3.85), (2.6, 2.15), (1.75, 0.019)]",18
+377,bedroom,mirror,bed,0.1,2,"[(3.49, 2.55), (1.75, 2.55)]",13
+378,bedroom,bed,nightstand,0.1,2,"[(3.8, 2.85), (2.65, 3.6)]",11
+379,bedroom,plant,mirror,0.1,0,[],16
+380,bedroom,bed,chair,0.1,2,"[(0.45, 1.05), (2.45, 0.85)]",12
+381,bedroom,nightstand_1,table lamp_1,0.1,2,"[(0.25, 1.15), (0.25, 1.1)]",16
+382,bedroom,plant,mirror,0.1,2,"[(3.3, 3.3), (3.45, 2.15)]",11
+383,bedroom,bench,window_3,0.1,3,"[(3.4, 1.8), (4.4, 0.6), (4.95, 0.019)]",18
+384,bedroom,nightstand_2,wardrobe,0.1,4,"[(4.9, 5.0), (4.75, 3.1), (4.45, 2.7), (0.3, 2.6)]",15
+385,bedroom,table lamp_2,nightstand_1,0.1,0,[],15
+386,bedroom,door,mirror,0.1,2,"[(3.3, 0.087), (3.75, 1.4)]",16
+387,bedroom,door,plant,0.1,2,"[(2.35, 3.112), (0.25, 0.25)]",9
+388,bedroom,window_2,bed,0.1,2,"[(3.0, 0.05), (5.0, 2.35)]",17
+389,bedroom,table lamp_2,closet alcove,0.1,0,[],15
+390,bedroom,door,nightstand,0.1,2,"[(0.088, 2.0), (0.6, 3.7)]",11
+391,bedroom,nightstand,wardrobe,0.1,2,"[(1.6, 1.2), (0.4, 0.4)]",10
+392,bedroom,bed,dresser,0.1,3,"[(0.8, 2.225), (2.2, 1.8), (3.55, 1.25)]",12
+393,bedroom,nightstand_2,dresser,0.1,2,"[(3.8, 2.75), (2.2, 3.75)]",13
+394,bedroom,window,chair,0.1,4,"[(1.5, 0.019), (2.4, 0.1375), (2.4, 0.7), (1.9, 0.8)]",9
+395,bedroom,table lamp_3,nightstand_2,0.1,0,[],15
+396,bedroom,window_1,bed,0.1,3,"[(0.019, 1.75), (2.7, 1.9), (3.55, 2.75)]",17
+397,bedroom,nightstand_2,floor lamp,0.1,3,"[(2.95, 0.3), (3.5, 2.1), (4.7, 5.1)]",16
+398,bedroom,window_1,table lamp_1,0.1,0,[],15
+399,bedroom,nightstand,wardrobe,0.1,4,"[(1.75, 2.75), (1.6, 0.9), (0.7, 0.9), (0.3, 1.3)]",8
+400,bedroom,fireplace,nightstand_2,0.1,3,"[(5.9, 2.0), (5.9, 3.2), (4.2, 3.75)]",18
+401,bedroom,table lamp,nightstand,0.1,2,"[(1.1, 0.25), (1.1, 0.3)]",10
+402,bedroom,window_2,dresser,0.1,3,"[(5.981, 3.9), (5.05, 2.9), (0.75, 1.25)]",15
+403,bedroom,bed,nightstand_2,0.1,2,"[(3.2, 1.05), (4.15, 0.3)]",14
+404,bedroom,chair,nightstand_1,0.1,3,"[(3.0, 3.1), (2.1, 0.6), (0.35, 0.5)]",14
+405,bedroom,armchair,window_2,0.1,2,"[(4.15, 0.55), (4.781, 2.45)]",12
+406,bedroom,window,plant,0.1,2,"[(1.4, 3.581), (0.2, 3.4)]",9
+407,bedroom,wardrobe,nightstand_1,0.1,4,"[(6.2, 3.0), (1.2, 2.7), (1.0, 2.2), (0.85, 0.55)]",19
+408,bedroom,floor lamp,mirror,0.1,2,"[(2.1, 0.4), (4.45, 3.25)]",15
+409,bedroom,closet alcove,door_2,0.1,3,"[(0.85, 5.2), (3.1, 2.7), (4.412, 0.85)]",19
+410,bedroom,window,wardrobe,0.1,3,"[(0.019, 1.8), (0.15, 3.0), (0.4, 3.3)]",11
+411,bedroom,floor lamp,table lamp_2,0.1,0,[],16
+412,bedroom,window_1,table lamp_1,0.1,0,[],17
+413,bedroom,wardrobe,table lamp_2,0.1,0,[],15
+414,bedroom,floor lamp,window_2,0.1,3,"[(0.4, 3.7), (2.5, 1.0), (3.15, 0.019)]",18
+415,bedroom,nightstand,bed_1,0.1,2,"[(1.25, 0.35), (0.5, 1.1)]",17
+416,bedroom,table lamp_2,dresser,0.1,0,[],13
+417,bedroom,armchair,floor lamp,0.1,2,"[(3.6, 1.4), (3.85, 0.85)]",14
+418,bedroom,door_1,window_2,0.1,4,"[(0.088, 0.5), (1.05, 0.7), (2.45, 0.7), (3.4, 0.019)]",15
+419,bedroom,table lamp,window_2,0.1,2,"[(0.2, 1.92), (0.019, 2.4)]",16
+420,bedroom,nightstand_2,table lamp_1,0.1,0,[],14
+421,bedroom,desk,door,0.1,4,"[(2.2, 0.3), (1.5, 0.7), (1.5, 1.1), (0.5, 3.412)]",13
+422,bedroom,nightstand_1,floor lamp,0.1,4,"[(0.6, 4.1), (0.25, 3.8), (0.85, 3.3), (2.35, 2.55)]",15
+423,bedroom,closet alcove,nightstand_2,0.1,2,"[(3.5, 3.85), (3.5, 0.35)]",13
+424,bedroom,bed,door_1,0.1,4,"[(5.0, 2.4), (3.9, 3.45), (1.5, 4.1), (0.95, 4.713)]",16
+425,bedroom,door,table lamp,0.1,0,[],10
+426,bedroom,floor lamp,table lamp_1,0.1,0,[],19
+427,bedroom,dresser,nightstand_2,0.1,3,"[(1.5, 0.25), (1.7, 3.0), (3.6, 3.15)]",15
+428,bedroom,dresser,door,0.1,2,"[(2.6, 0.35), (0.5, 0.088)]",13
+429,bedroom,wardrobe,nightstand,0.1,3,"[(2.2, 0.4), (0.9, 1.2), (0.8, 3.0)]",9
+430,bedroom,nightstand_1,table lamp_1,0.1,2,"[(0.95, 0.3), (0.95, 0.075)]",13
+431,bedroom,nightstand_1,window_3,0.1,4,"[(1.95, 6.25), (1.6, 5.9), (2.4, 3.9), (5.481, 2.25)]",18
+432,bedroom,plant,door,0.1,2,"[(3.05, 0.35), (0.5, 0.088)]",10
+433,bedroom,nightstand_2,door,0.1,3,"[(2.95, 0.2), (2.8, 2.0), (0.5, 2.912)]",11
+434,bedroom,bench,bed,0.1,2,"[(1.9, 2.4), (1.9, 1.1)]",13
+435,bedroom,door_1,armchair,0.1,3,"[(0.088, 1.45), (1.2, 2.9), (2.2, 4.5)]",16
+436,bedroom,chair,window,0.1,3,"[(1.2, 0.75), (0.6, 1.1), (0.019, 1.55)]",11
+437,bedroom,bookshelf,desk,0.1,2,"[(3.85, 1.2), (3.4, 0.4)]",13
+438,bedroom,door,nightstand_1,0.1,2,"[(0.9, 3.412), (0.95, 0.2)]",11
+439,bedroom,table lamp,window,0.1,0,[],8
+440,bedroom,dresser,window_2,0.1,3,"[(3.75, 2.3), (0.1375, 2.3), (0.019, 2.9)]",15
+441,bedroom,plant,window_2,0.1,2,"[(0.25, 0.25), (0.019, 1.5)]",15
+442,bedroom,nightstand,plant,0.1,2,"[(2.0, 0.25), (0.175, 0.175)]",11
+443,bedroom,dresser,mirror,0.1,2,"[(2.9, 0.25), (2.9, 0.01)]",14
+444,bedroom,nightstand_1,window_2,0.1,4,"[(0.65, 3.6), (0.8, 1.7), (2.1, 0.1375), (2.65, 0.019)]",12
+445,bedroom,table lamp_2,bookshelf,0.1,5,"[(3.25, 2.925), (3.0, 2.8), (2.9, 2.8), (2.3, 3.0), (1.4, 3.85)]",13
+446,bedroom,plant,window_3,0.1,4,"[(5.55, 0.45), (5.2, 0.9), (2.8, 2.4), (1.6, 4.481)]",17
+447,bedroom,window_3,table lamp_1,0.1,4,"[(5.481, 0.95), (1.9, 2.0), (1.7, 2.4), (1.55, 4.075)]",16
+448,bedroom,window_1,bed,0.1,2,"[(3.481, 1.6), (2.95, 3.05)]",11
+449,bedroom,table lamp_2,window_1,0.1,0,[],11
+450,bedroom,table lamp_3,plant,0.1,0,[],15
+451,bedroom,plant,door,0.1,4,"[(2.75, 0.25), (2.2, 0.9), (1.1, 2.5), (0.088, 3.0)]",11
+452,bedroom,bed,dresser,0.1,2,"[(1.7, 3.25), (2.8, 0.35)]",11
+453,bedroom,side table,nightstand_2,0.1,2,"[(3.1, 6.0), (4.95, 3.8)]",20
+454,bedroom,window_3,table lamp_1,0.1,0,[],18
+455,bedroom,nightstand_2,door,0.1,2,"[(3.75, 4.3), (3.4, 5.913)]",14
+456,bedroom,table lamp_2,nightstand_2,0.1,1,"[(3.765, 0.35)]",17
+457,bedroom,window_3,nightstand_1,0.1,3,"[(1.1, 0.019), (1.9, 0.9), (2.6, 3.2)]",17
+458,bedroom,mirror,window_2,0.1,3,"[(0.7, 1.55), (2.2, 2.0), (4.481, 2.4)]",11
+459,bedroom,desk,bookshelf,0.1,2,"[(1.6, 0.4), (3.45, 0.5)]",16
+460,bedroom,window_2,mirror,0.1,0,[],15
+461,bedroom,table lamp,plant,0.1,0,[],13
+462,bedroom,chair,table lamp_1,0.1,0,[],13
+463,bedroom,table lamp_2,window_2,0.1,4,"[(2.7, 4.075), (2.55, 2.5), (0.95, 2.5), (0.019, 2.85)]",12
+464,bedroom,mirror,floor lamp,0.1,3,"[(4.45, 0.505), (2.55, 3.7), (1.5, 4.6)]",17
+465,bedroom,nightstand,door,0.1,2,"[(2.3, 0.2), (0.088, 1.5)]",11
+466,bedroom,bench,fireplace,0.1,3,"[(4.0, 2.6), (3.0, 2.3), (1.75, 0.1)]",20
+467,bedroom,bookshelf_2,window_3,0.1,2,"[(3.85, 2.35), (3.981, 2.25)]",21
+468,bedroom,mirror,bench,0.1,0,[],19
+469,bedroom,mirror,bed,0.1,3,"[(0.025, 1.95), (0.7, 2.6), (2.0, 3.05)]",11
+470,bedroom,window_1,dresser,0.1,3,"[(1.1, 3.981), (0.4, 3.8625), (0.25, 0.7)]",13
+471,bedroom,armchair,nightstand_2,0.1,4,"[(1.9, 1.1), (3.25, 2.5), (3.4, 2.9), (3.55, 4.8)]",16
+472,bedroom,plant,dresser,0.1,3,"[(0.45, 0.45), (1.6, 2.6), (2.75, 4.25)]",16
+473,bedroom,table lamp_2,table lamp_1,0.1,4,"[(3.9, 4.1), (3.8, 2.5), (2.2, 2.5), (2.0, 4.1)]",12
+474,bedroom,chair,window_1,0.1,2,"[(2.1, 0.5), (0.95, 0.019)]",11
+475,bedroom,nightstand,window_2,0.1,5,"[(2.45, 4.8), (2.3, 2.9), (2.1, 2.5), (0.7, 2.5), (0.019, 3.3)]",10
+476,bedroom,window,plant,0.1,2,"[(1.25, 0.019), (2.4, 0.25)]",9
+477,bedroom,wardrobe,bed,0.1,2,"[(3.7, 1.75), (0.7, 1.45)]",13
+478,bedroom,window_2,nightstand_2,0.1,3,"[(4.781, 1.75), (4.6625, 2.6), (0.35, 2.85)]",15
+479,bedroom,window_1,bench,0.1,2,"[(1.25, 0.019), (2.95, 2.77)]",15
+480,bedroom,plant,nightstand_2,0.1,3,"[(3.2, 0.95), (1.6, 1.3), (1.55, 3.0)]",12
+481,bedroom,table lamp_1,window_2,0.1,0,[],14
+482,bedroom,table lamp_2,plant,0.1,2,"[(4.45, 4.45), (5.25, 3.85)]",16
+483,bedroom,plant,door,0.1,2,"[(0.3, 0.2), (0.088, 1.9)]",13
+484,bedroom,table lamp_1,nightstand_2,0.1,0,[],14
+485,bedroom,plant,bed,0.1,2,"[(1.85, 1.45), (2.55, 2.55)]",13
+486,bedroom,nightstand_1,plant,0.1,2,"[(1.05, 3.8), (0.3, 0.7)]",12
+487,bedroom,nightstand,mirror,0.1,3,"[(2.1, 3.1), (1.8, 2.8), (0.1, 0.63)]",9
+488,bedroom,armchair,floor lamp,0.1,2,"[(0.5, 2.0), (1.15, 1.85)]",15
+489,bedroom,window_1,armchair,0.1,2,"[(1.1, 0.019), (2.9, 0.6)]",10
+490,bedroom,bed,desk,0.1,3,"[(0.45, 0.95), (2.7, 1.3), (2.8, 1.6)]",11
+491,bedroom,table lamp,door,0.1,2,"[(1.2, 3.175), (2.3, 0.087)]",10
+492,bedroom,mirror,window,0.1,2,"[(2.775, 1.45), (1.25, 0.019)]",9
+493,bedroom,table lamp_1,window_2,0.1,0,[],16
+494,bedroom,dresser,nightstand_1,0.1,4,"[(3.6, 4.7), (2.1, 3.4), (2.1, 1.6), (3.95, 1.45)]",13
+495,bedroom,nightstand,mirror,0.1,2,"[(1.9, 0.3), (2.0, 2.75)]",10
+496,bedroom,window_2,window_1,0.1,2,"[(2.25, 0.019), (1.25, 0.019)]",10
+497,bedroom,bed,chair,0.1,2,"[(0.45, 0.95), (2.4, 1.25)]",8
+498,bedroom,mirror,door,0.1,3,"[(4.2, 1.1), (2.6, 3.225), (2.1, 3.412)]",16
+499,bedroom,closet alcove,nightstand_2,0.1,2,"[(4.7, 4.25), (0.25, 4.3)]",18
+500,bedroom,window,mirror,0.1,6,"[(1.5, 0.019), (2.2, 0.75), (1.8, 0.75), (1.7, 0.8), (1.35, 1.2), (0.025, 1.85)]",11
+501,bedroom,bookshelf,door,0.1,2,"[(0.25, 2.3), (0.088, 1.4)]",16
+502,bedroom,window_3,fireplace,0.1,4,"[(4.981, 2.1), (3.3, 2.7), (1.7, 2.7), (0.1, 2.4)]",17
+503,bedroom,nightstand,bed,0.1,2,"[(1.6, 0.3), (2.25, 1.1)]",10
+504,bedroom,nightstand_1,table lamp_2,0.1,0,[],12
+505,bedroom,door,plant,0.1,4,"[(0.088, 3.4), (0.9, 2.9), (2.7, 2.0), (3.65, 0.25)]",16
+506,bedroom,window_3,nightstand_2,0.1,4,"[(0.019, 2.3), (0.0, 3.1), (0.0, 4.5), (0.3, 4.85)]",13
+507,bedroom,dresser,armchair,0.1,2,"[(2.95, 3.3), (0.45, 3.65)]",11
+508,bedroom,table lamp,wardrobe_2,0.1,4,"[(1.4, 3.675), (1.6, 2.1), (2.8, 2.1), (3.55, 2.25)]",17
+509,bedroom,door,wardrobe,0.1,2,"[(0.45, 3.113), (0.3, 1.8)]",6
+510,bedroom,window_2,nightstand_2,0.1,2,"[(2.6, 3.781), (4.0, 2.85)]",14
+511,bedroom,chair,mirror,0.1,2,"[(1.5, 0.95), (0.15, 1.4)]",9
+512,bedroom,mirror,desk,0.1,2,"[(3.15, 1.4), (0.5, 1.3)]",13
+513,bedroom,nightstand_1,door,0.1,2,"[(0.95, 0.25), (0.088, 2.1)]",13
+514,bedroom,plant,window_2,0.1,5,"[(0.25, 0.2), (0.4, 0.7), (0.7, 1.3), (1.5, 1.3), (2.4, 0.019)]",15
+515,bedroom,dresser,table lamp_2,0.1,0,[],17
+516,bedroom,desk,wardrobe,0.1,2,"[(0.4, 1.75), (1.0, 0.3)]",10
+517,bedroom,plant,nightstand_2,0.1,2,"[(5.2, 1.4), (3.0, 0.3)]",15
+518,bedroom,window_2,mirror,0.1,2,"[(3.481, 2.4), (0.025, 2.1)]",13
+519,bedroom,armchair,mirror,0.1,0,[],17
+520,bedroom,nightstand_2,window_1,0.1,4,"[(0.3, 3.35), (0.0, 3.0), (0.0, 0.9), (1.55, 0.019)]",11
+521,bedroom,door,table lamp_2,0.1,3,"[(0.5, 0.088), (0.5, 1.65), (0.25, 1.8)]",13
+522,bedroom,table lamp_1,nightstand,0.1,2,"[(2.3, 0.1), (2.3, 0.2)]",11
+523,bedroom,bench,nightstand_1,0.1,3,"[(2.4, 2.4), (1.5, 2.2), (1.35, 0.325)]",14
+524,bedroom,nightstand_1,dresser,0.1,4,"[(1.05, 4.55), (1.2, 2.7), (1.4, 2.3), (3.4, 0.5)]",16
+525,bedroom,mirror,plant,0.1,2,"[(2.85, 3.55), (3.3, 0.3)]",14
+526,bedroom,wardrobe,plant,0.1,3,"[(2.9, 4.25), (2.25, 1.35), (2.0, 1.0)]",15
+527,bedroom,window_2,window_1,0.1,2,"[(2.85, 3.981), (1.25, 3.981)]",19
+528,bedroom,door_1,plant,0.1,3,"[(1.45, 5.013), (1.4, 0.6), (0.95, 0.35)]",16
+529,bedroom,window_1,nightstand_2,0.1,2,"[(5.981, 1.7), (5.45, 4.65)]",20
+530,bedroom,window_1,nightstand,0.1,2,"[(1.75, 3.781), (1.25, 1.4)]",12
+531,bedroom,door_1,table lamp_2,0.1,0,[],16
+532,bedroom,chair,door,0.1,2,"[(2.6, 1.6), (3.0, 0.088)]",15
+533,bedroom,mirror,nightstand,0.1,2,"[(1.2, 2.95), (1.7, 0.3)]",11
+534,bedroom,bed,closet alcove,0.1,2,"[(1.1, 3.0), (0.3, 0.75)]",13
+535,bedroom,nightstand_1,window_3,0.1,3,"[(1.8, 0.5), (0.1375, 0.4), (0.019, 1.1)]",14
+536,bedroom,bookshelf_1,table lamp_2,0.1,6,"[(0.25, 1.6), (2.3, 2.2), (3.5, 2.2), (3.8, 2.0), (4.0, 1.95), (4.25, 2.1)]",15
+537,bedroom,bed,window_1,0.1,2,"[(2.25, 1.1), (1.25, 0.019)]",16
+538,bedroom,window_2,door,0.1,0,[],13
+539,bedroom,table lamp,wardrobe,0.1,0,[],11
+540,bedroom,wardrobe,nightstand_1,0.1,3,"[(3.9, 2.7), (1.95, 2.2), (1.75, 0.35)]",12
+541,bedroom,window_1,wardrobe,0.1,0,[],12
+542,bedroom,bed,floor lamp,0.1,2,"[(2.05, 0.6), (0.3, 3.6)]",13
+543,bedroom,wardrobe,door,0.1,2,"[(2.8, 0.8), (3.1, 2.912)]",10
+544,bedroom,nightstand_2,armchair,0.1,2,"[(3.05, 0.35), (3.4, 3.2)]",15
+545,bedroom,plant,nightstand,0.1,3,"[(2.85, 3.35), (2.0, 2.0), (1.9, 0.2)]",8
+546,bedroom,door_1,armchair,0.1,4,"[(4.95, 4.913), (4.4, 4.2), (1.0, 4.0), (0.5, 4.5)]",15
+547,bedroom,plant,nightstand_1,0.1,2,"[(0.25, 3.65), (1.05, 3.6)]",16
+548,bedroom,window_1,bed,0.1,0,[],15
+549,bedroom,table lamp_1,table lamp_2,0.1,0,[],14
+550,bedroom,window_1,table lamp_1,0.1,0,[],15
+551,bedroom,table lamp_2,door_1,0.1,5,"[(0.35, 3.825), (0.1, 3.95), (0.0, 3.95), (0.0, 1.15), (0.65, 0.088)]",18
+552,bedroom,window_3,wardrobe,0.1,3,"[(1.5, 0.019), (0.9, 0.1375), (0.5, 4.1)]",14
+553,bedroom,mirror,nightstand_1,0.1,0,[],17
+554,bedroom,bookshelf,plant,0.1,4,"[(2.4, 0.35), (1.9, 1.3), (1.1, 1.3), (0.35, 0.45)]",14
+555,bedroom,table lamp_1,window_1,0.1,0,[],17
+556,bedroom,nightstand_1,window_2,0.1,4,"[(0.65, 3.6), (0.8, 1.8), (2.4, 1.8), (3.181, 3.0)]",12
+557,bedroom,door,window_2,0.1,2,"[(0.088, 3.6), (3.781, 2.9)]",11
+558,bedroom,dresser,table lamp_2,0.1,0,[],16
+559,bedroom,nightstand_2,bench,0.1,3,"[(3.5, 0.35), (3.3, 2.2), (2.1, 2.4)]",15
+560,bedroom,door_2,window_3,0.1,2,"[(4.913, 4.5), (4.1, 4.981)]",15
+561,bedroom,bed,nightstand,0.1,2,"[(2.5, 2.05), (1.55, 1.3)]",9
+562,bedroom,floor lamp,nightstand_2,0.1,3,"[(1.3, 3.0), (3.5, 2.3), (3.65, 0.3)]",14
+563,bedroom,mirror,table lamp,0.1,0,[],10
+564,bedroom,mirror,door,0.1,0,[],17
+565,bedroom,window_1,nightstand_1,0.1,2,"[(0.019, 1.05), (1.585, 4.61)]",17
+566,bedroom,desk,mirror,0.1,4,"[(2.55, 1.9), (2.2, 1.3), (0.8, 2.0), (0.025, 2.6)]",14
+567,bedroom,table lamp,window_1,0.1,4,"[(0.85, 3.575), (1.0, 1.9), (1.1, 1.1), (1.2, 0.019)]",10
+568,bedroom,window,nightstand_2,0.1,2,"[(3.481, 1.8), (2.6, 0.2)]",11
+569,bedroom,plant,table lamp_1,0.1,0,[],20
+570,bedroom,window_5,bench,0.1,2,"[(0.019, 4.75), (4.7, 3.0)]",21
+571,bedroom,nightstand_1,door,0.1,3,"[(3.8, 0.95), (1.9, 1.1), (0.088, 2.0)]",12
+572,bedroom,door,table lamp,0.1,0,[],10
+573,bedroom,table lamp,bookshelf,0.1,0,[],14
+574,bedroom,table lamp_2,dresser,0.1,0,[],10
+575,bedroom,nightstand,plant,0.1,0,[],13
+576,bedroom,mirror,plant,0.1,3,"[(2.05, 0.025), (1.25, 1.65), (0.25, 3.0)]",17
+577,bedroom,bed,plant,0.1,2,"[(0.7, 1.85), (0.25, 3.3)]",11
+578,bedroom,table lamp_3,plant,0.1,0,[],15
+579,bedroom,door,plant,0.1,3,"[(3.4, 3.912), (2.55, 1.2), (0.3, 0.3)]",14
+580,bedroom,plant,dresser,0.1,3,"[(4.0, 0.4), (1.95, 1.65), (0.3, 4.0)]",16
+581,bedroom,nightstand,bed,0.1,2,"[(0.775, 0.3), (1.4, 1.1)]",9
+582,bedroom,table lamp_1,wardrobe,0.1,0,[],15
+583,bedroom,nightstand_2,window_1,0.1,5,"[(0.25, 2.975), (2.15, 2.775), (2.65, 2.55), (2.65, 0.85), (1.1, 0.019)]",17
+584,bedroom,window_1,closet alcove,0.1,4,"[(1.35, 0.019), (0.65, 0.1375), (0.6, 0.6), (0.3, 2.0)]",14
+585,bedroom,nightstand_2,window_2,0.1,4,"[(0.35, 3.65), (2.2, 3.5), (2.7, 3.4), (3.35, 0.019)]",16
+586,bedroom,closet alcove,armchair,0.1,3,"[(5.1, 4.4), (2.95, 2.0), (0.9, 0.9)]",17
+587,bedroom,mirror,bookshelf,0.1,2,"[(0.025, 3.8), (1.4, 4.65)]",16
+588,bedroom,bed,nightstand,0.1,2,"[(0.45, 0.95), (1.1, 0.2)]",10
+589,bedroom,floor lamp,door,0.1,4,"[(3.6, 2.7), (2.7, 2.9), (1.1, 3.4), (0.5, 3.912)]",13
+590,bedroom,window,nightstand,0.1,2,"[(2.781, 1.9), (1.2, 0.2)]",10
+591,bedroom,bed,nightstand_1,0.1,2,"[(1.0, 2.5), (0.25, 1.2)]",15
+592,bedroom,window_1,mirror,0.1,3,"[(1.4, 4.481), (2.1, 4.3625), (3.475, 1.4)]",17
+593,bedroom,wardrobe,window_2,0.1,3,"[(0.3, 1.4), (2.7, 1.6), (3.981, 2.9)]",11
+594,bedroom,dresser,fireplace,0.1,2,"[(0.4, 2.15), (3.25, 0.1)]",16
+595,bedroom,plant,window_1,0.1,4,"[(3.65, 4.2), (3.6, 3.6), (2.7, 3.6), (1.1, 4.481)]",10
+596,bedroom,bench,armchair,0.1,2,"[(2.5, 2.3), (2.5, 5.3)]",19
+597,bedroom,plant,door_2,0.1,4,"[(4.25, 0.35), (3.7, 0.3), (3.2, 0.3), (0.088, 0.55)]",18
+598,bedroom,chair,plant,0.1,3,"[(1.4, 1.1), (0.7, 0.8), (0.25, 0.25)]",14
+599,bedroom,table lamp_2,window_1,0.1,0,[],13

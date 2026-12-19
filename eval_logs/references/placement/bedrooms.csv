@@ -1,0 +1,601 @@
+layout_id,room_type,object_name,object_width,object_depth,answer,N_objects
+0,bedroom,Shelving Unit (Architectural Steel Frame Large Base),3.0,0.6,False,12
+1,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,13
+2,bedroom,Shelving Unit (Architectural Steel Frame Large Base),3.0,0.6,True,16
+3,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,11
+4,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,19
+5,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,True,15
+6,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,False,10
+7,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,False,12
+8,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,15
+9,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,11
+10,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,12
+11,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,12
+12,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,19
+13,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,11
+14,bedroom,Dresser (Quadruple Dresser),4.0,0.7,True,13
+15,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,False,13
+16,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,True,19
+17,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,12
+18,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,15
+19,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,10
+20,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,14
+21,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,15
+22,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,15
+23,bedroom,Bed (Built-in Alcove Bed Base with Storage - Grand),3.5,1.5,False,12
+24,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,15
+25,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,17
+26,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,19
+27,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,True,17
+28,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,19
+29,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,17
+30,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,20
+31,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,17
+32,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,18
+33,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,19
+34,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,12
+35,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,11
+36,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,16
+37,bedroom,Dresser (Quadruple Dresser),4.0,0.7,False,11
+38,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,16
+39,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,11
+40,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,False,16
+41,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,13
+42,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,9
+43,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,12
+44,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,13
+45,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,False,15
+46,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,10
+47,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,12
+48,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,False,11
+49,bedroom,Bed (Built-in Alcove Bed Base with Storage - Grand),3.5,1.5,True,19
+50,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,False,12
+51,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,17
+52,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,17
+53,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,14
+54,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,False,17
+55,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,15
+56,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,15
+57,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,16
+58,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,14
+59,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,False,16
+60,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,8
+61,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,17
+62,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,True,17
+63,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,13
+64,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,16
+65,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,14
+66,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,False,11
+67,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,False,16
+68,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,10
+69,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,13
+70,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,True,17
+71,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,17
+72,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,16
+73,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,12
+74,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,20
+75,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,12
+76,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,False,9
+77,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,15
+78,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,15
+79,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,18
+80,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,True,19
+81,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,9
+82,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,16
+83,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,18
+84,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,13
+85,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,15
+86,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,13
+87,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,12
+88,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,11
+89,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,False,13
+90,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,11
+91,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,10
+92,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,True,13
+93,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,10
+94,bedroom,Bed (Built-in Alcove Bed Base with Storage - Grand),3.5,1.5,True,17
+95,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,True,21
+96,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,13
+97,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,20
+98,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,19
+99,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,20
+100,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,15
+101,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,False,9
+102,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,True,15
+103,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,False,10
+104,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,20
+105,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,10
+106,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,23
+107,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,15
+108,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,12
+109,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,16
+110,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,13
+111,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,True,14
+112,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,17
+113,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,14
+114,bedroom,Dresser (Quadruple Dresser),4.0,0.7,True,20
+115,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,True,19
+116,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,18
+117,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,20
+118,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,16
+119,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,19
+120,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,10
+121,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,10
+122,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,18
+123,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,14
+124,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,False,12
+125,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,False,14
+126,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,20
+127,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,17
+128,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,13
+129,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,17
+130,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,False,13
+131,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,16
+132,bedroom,Shelving Unit (Architectural Steel Frame Large Base),3.0,0.6,False,10
+133,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,18
+134,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,11
+135,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,16
+136,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,14
+137,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,13
+138,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,17
+139,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,False,13
+140,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,True,15
+141,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,18
+142,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,11
+143,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,True,16
+144,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,False,10
+145,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,9
+146,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,18
+147,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,9
+148,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,17
+149,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,16
+150,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,12
+151,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,13
+152,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,13
+153,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,16
+154,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,15
+155,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,18
+156,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,17
+157,bedroom,Bed (Built-in Alcove Bed Base with Storage - Grand),3.5,1.5,False,11
+158,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,18
+159,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,False,10
+160,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,13
+161,bedroom,Safe (Walk-in Style Base),1.5,1.5,False,10
+162,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,18
+163,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,True,19
+164,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,False,15
+165,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,18
+166,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,True,12
+167,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,18
+168,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,19
+169,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,8
+170,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,False,13
+171,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,True,17
+172,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,18
+173,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,13
+174,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,16
+175,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,17
+176,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,17
+177,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,14
+178,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,18
+179,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,14
+180,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,12
+181,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,16
+182,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,14
+183,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,19
+184,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,11
+185,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,17
+186,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,12
+187,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,18
+188,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,14
+189,bedroom,Armoire (Museum Grade Grand),3.0,1.0,False,14
+190,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,False,11
+191,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,15
+192,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,16
+193,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,12
+194,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,14
+195,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,10
+196,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,12
+197,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,12
+198,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,13
+199,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,18
+200,bedroom,Bed (Built-in Alcove Bed Base with Storage - Grand),3.5,1.5,False,18
+201,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,False,12
+202,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,12
+203,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,False,14
+204,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,9
+205,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,18
+206,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,11
+207,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,False,12
+208,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,18
+209,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,10
+210,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,14
+211,bedroom,Dresser (Quadruple Dresser),4.0,0.7,False,15
+212,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,13
+213,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,14
+214,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,15
+215,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,False,20
+216,bedroom,Safe (Walk-in Style Base),1.5,1.5,False,11
+217,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,13
+218,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,False,14
+219,bedroom,Dresser (Quadruple Dresser),4.0,0.7,False,14
+220,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,False,13
+221,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,19
+222,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,15
+223,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,20
+224,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,14
+225,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,11
+226,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,13
+227,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,20
+228,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,10
+229,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,11
+230,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,15
+231,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,15
+232,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,14
+233,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,14
+234,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,14
+235,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,17
+236,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,11
+237,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,19
+238,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,17
+239,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,17
+240,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,18
+241,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,False,12
+242,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,14
+243,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,15
+244,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,15
+245,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,15
+246,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,13
+247,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,False,13
+248,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,True,20
+249,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,True,15
+250,bedroom,Armoire (Museum Grade Grand),3.0,1.0,False,13
+251,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,15
+252,bedroom,Shelving Unit (Architectural Steel Frame Large Base),3.0,0.6,True,14
+253,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,12
+254,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,14
+255,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,16
+256,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,False,10
+257,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,11
+258,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,True,17
+259,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,13
+260,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,False,9
+261,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,15
+262,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,10
+263,bedroom,Shelving Unit (Architectural Steel Frame Large Base),3.0,0.6,True,17
+264,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,16
+265,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,19
+266,bedroom,Armoire (Museum Grade Grand),3.0,1.0,False,16
+267,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,12
+268,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,17
+269,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,False,15
+270,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,13
+271,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,15
+272,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,15
+273,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,10
+274,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,True,18
+275,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,14
+276,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,14
+277,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,10
+278,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,10
+279,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,17
+280,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,14
+281,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,17
+282,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,18
+283,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,13
+284,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,False,18
+285,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,16
+286,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,13
+287,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,True,16
+288,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,10
+289,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,12
+290,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,10
+291,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,16
+292,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,17
+293,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,10
+294,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,15
+295,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,10
+296,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,8
+297,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,False,9
+298,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,14
+299,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,17
+300,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,19
+301,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,11
+302,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,False,16
+303,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,14
+304,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,14
+305,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,16
+306,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,7
+307,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,17
+308,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,14
+309,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,False,10
+310,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,13
+311,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,10
+312,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,True,15
+313,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,15
+314,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,13
+315,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,17
+316,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,9
+317,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,False,13
+318,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,9
+319,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,14
+320,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,16
+321,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,13
+322,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,18
+323,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,14
+324,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,11
+325,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,True,16
+326,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,12
+327,bedroom,Armoire (Museum Grade Grand),3.0,1.0,False,10
+328,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,15
+329,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,11
+330,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,13
+331,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,7
+332,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,13
+333,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,12
+334,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,15
+335,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,11
+336,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,11
+337,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,16
+338,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,16
+339,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,11
+340,bedroom,Bedside Sideboard (Grand),2.0,0.6,False,12
+341,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,False,10
+342,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,14
+343,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,True,15
+344,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,16
+345,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,False,11
+346,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,False,17
+347,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,11
+348,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,16
+349,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,9
+350,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,10
+351,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,14
+352,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,15
+353,bedroom,Dresser (Quadruple Dresser),4.0,0.7,True,17
+354,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,10
+355,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,11
+356,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,13
+357,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,14
+358,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,12
+359,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,15
+360,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,14
+361,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,9
+362,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,8
+363,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,15
+364,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,14
+365,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,15
+366,bedroom,Bed (Built-in Alcove Bed Base with Storage - Grand),3.5,1.5,True,18
+367,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,15
+368,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,12
+369,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,9
+370,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,10
+371,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,16
+372,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,10
+373,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,10
+374,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,16
+375,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,16
+376,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,18
+377,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,False,13
+378,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,11
+379,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,16
+380,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,False,12
+381,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,16
+382,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,11
+383,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,18
+384,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,True,15
+385,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,15
+386,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,16
+387,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,9
+388,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,17
+389,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,15
+390,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,11
+391,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,10
+392,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,False,12
+393,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,13
+394,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,9
+395,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,15
+396,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,True,17
+397,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,True,16
+398,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,True,15
+399,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,8
+400,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,True,18
+401,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,True,10
+402,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,15
+403,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,14
+404,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,False,14
+405,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,12
+406,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,9
+407,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,True,19
+408,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,15
+409,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,19
+410,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,11
+411,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,16
+412,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,17
+413,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,15
+414,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,18
+415,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,17
+416,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,13
+417,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,14
+418,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,True,15
+419,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,16
+420,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,14
+421,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,13
+422,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,15
+423,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,13
+424,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,16
+425,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,10
+426,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,19
+427,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,15
+428,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,13
+429,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,9
+430,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,13
+431,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,18
+432,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,10
+433,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,11
+434,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,13
+435,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,True,16
+436,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,11
+437,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,13
+438,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,False,11
+439,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,8
+440,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,15
+441,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,15
+442,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,11
+443,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,14
+444,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,12
+445,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,13
+446,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,17
+447,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,16
+448,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,11
+449,bedroom,Shelving Unit (Architectural Steel Frame Large Base),3.0,0.6,True,11
+450,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,15
+451,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,11
+452,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,11
+453,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,20
+454,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,18
+455,bedroom,Recliner (Oversized Cinema Style - Full Recline Footprint),1.2,2.0,True,14
+456,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,True,17
+457,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,17
+458,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,11
+459,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,16
+460,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,15
+461,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,13
+462,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,13
+463,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,12
+464,bedroom,Dresser (Quadruple Dresser),4.0,0.7,True,17
+465,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,11
+466,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,True,20
+467,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,21
+468,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,19
+469,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,11
+470,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,13
+471,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,16
+472,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,16
+473,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,12
+474,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,11
+475,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,10
+476,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,9
+477,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,False,13
+478,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,15
+479,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,True,15
+480,bedroom,Bookshelf (Deep Cube Storage System Grand),3.0,0.6,True,12
+481,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,14
+482,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,True,16
+483,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,13
+484,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,14
+485,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,False,13
+486,bedroom,Wardrobe (Sliding Door Four Door Wide),5.0,0.8,False,12
+487,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,9
+488,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,15
+489,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,10
+490,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,11
+491,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,10
+492,bedroom,Safe (Walk-in Style Base),1.5,1.5,False,9
+493,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,True,16
+494,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,13
+495,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,10
+496,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,10
+497,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,False,8
+498,bedroom,Wardrobe (Integrated Storage Wall System - Base),5.0,0.75,False,16
+499,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,True,18
+500,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,11
+501,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,16
+502,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,17
+503,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,10
+504,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,12
+505,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,16
+506,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,13
+507,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,11
+508,bedroom,Desk (Grand Partner Desk with Integrated Return),3.0,2.0,False,17
+509,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,6
+510,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,14
+511,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,9
+512,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,13
+513,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,13
+514,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,15
+515,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,17
+516,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,False,10
+517,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,True,15
+518,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,13
+519,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,17
+520,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,11
+521,bedroom,Dresser (Quadruple Dresser),4.0,0.7,False,13
+522,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,11
+523,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,14
+524,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,16
+525,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,14
+526,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,15
+527,bedroom,Large Indoor Sculpture (Grand Scale),2.0,2.0,False,19
+528,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,True,16
+529,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,False,20
+530,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,False,12
+531,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,True,16
+532,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,False,15
+533,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,11
+534,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,13
+535,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,14
+536,bedroom,Floor Mirror (Integrated Wall Mirror System Base),3.0,0.5,True,15
+537,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,16
+538,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,13
+539,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,11
+540,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,False,12
+541,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,12
+542,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,13
+543,bedroom,Display Cabinet (Curio Cabinet Wall System Base),4.0,0.7,False,10
+544,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,False,15
+545,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,8
+546,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,True,15
+547,bedroom,Antique Storage Chest (Extra Large & Deep),2.5,1.0,False,16
+548,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,15
+549,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,14
+550,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,15
+551,bedroom,Dresser (Integrated Entertainment Wall Unit Base),5.0,0.65,True,18
+552,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,14
+553,bedroom,Bench (Window Seat Built-in System Base - Extra Long),4.0,0.8,True,17
+554,bedroom,Ottoman (Massive Square Coffee Table / Ottoman),2.5,2.5,False,14
+555,bedroom,Armoire (Museum Grade Grand),3.0,1.0,True,17
+556,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,12
+557,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,False,11
+558,bedroom,Wardrobe (Corner System - Grand Curved approx),2.0,2.0,False,16
+559,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,15
+560,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,True,15
+561,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,False,9
+562,bedroom,Bedroom Storage Wall System (Lower Cabinet Section),6.0,0.8,False,14
+563,bedroom,Chest of Drawers (Massive Tall & Wide),1.5,0.7,True,10
+564,bedroom,Bed (Built-in Alcove Bed Base with Storage - Grand),3.5,1.5,False,17
+565,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,17
+566,bedroom,Sofa (Curved Sofa - Grand Bedroom),3.5,1.5,False,14
+567,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,10
+568,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,11
+569,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,True,20
+570,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,21
+571,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,12
+572,bedroom,Vanity Table (Professional Makeup Station Grand),3.0,0.7,False,10
+573,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,False,14
+574,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,10
+575,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,False,13
+576,bedroom,Bedside Sideboard (Grand),2.0,0.6,True,17
+577,bedroom,Built-in Wardrobe System (Mega Wide Section),6.0,0.8,False,11
+578,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,False,15
+579,bedroom,Planter Box (Very Long Indoor Garden Feature),4.0,0.6,False,14
+580,bedroom,Dresser (Grand Master Dresser with Mirror Base),3.5,0.75,True,16
+581,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,9
+582,bedroom,Divan (Grand Lounge Area Base),3.5,1.5,False,15
+583,bedroom,Gentleman's Chest (Mega Size),2.0,0.8,True,17
+584,bedroom,Bedroom Sideboard/Buffet (Extra Long),3.5,0.7,False,14
+585,bedroom,Bedside Table (Sculptural Pedestal - Grand),1.2,1.2,True,16
+586,bedroom,Storage Unit (Low & Very Long Entertainment Console Wall),5.0,0.7,True,17
+587,bedroom,Decorative Fireplace Surround (Ornate Stone/Marble Grand),3.5,0.8,True,16
+588,bedroom,Bedside Chest of Drawers (Triple Wide),2.5,0.65,True,10
+589,bedroom,Desk (Executive U-Shape System Footprint - Grand),3.0,2.5,False,13
+590,bedroom,Desk (Built-in Wall Unit Desk Base - Deep & Wide),3.5,1.2,False,10
+591,bedroom,Bed (Custom Upholstered Wall Bed Footprint),4.5,0.8,False,15
+592,bedroom,Wardrobe (Eight Door Standard Depth),4.0,0.6,False,17
+593,bedroom,Safe (Walk-in Style Base),1.5,1.5,True,11
+594,bedroom,Desk Chair Footprint (Massage Recliner with Ottoman),1.5,2.5,True,16
+595,bedroom,Shelving Unit (Architectural Steel Frame Large Base),3.0,0.6,True,10
+596,bedroom,Bookshelf (Full Library Wall System - Base Section),6.0,0.6,True,19
+597,bedroom,Daybed Ensemble (Integrated with Backs and Ottomans),4.0,1.8,False,18
+598,bedroom,Bedside Cabinet (Deep & Wide Double),1.5,0.7,True,14
+599,bedroom,Room Divider Screen (Solid Structure Base),2.5,0.5,True,13

@@ -1,0 +1,201 @@
+answer,layout_id,room_type,object_1,object_2,N_points_obj_1,N_points_obj_2,center_1,center_2,N_objects
+"['rug', 'sofa', 'dining set_1']",0,bedroom,dining set_4,chair_2,6,12,"(-16.109, 0.678)","(-16.98, 4.068)",27
+['rug'],1,bedroom,dresser,floor,5,13,"(-1.263, 0.555)","(-2.153, 0.48)",11
+"['lamp', 'rug', 'dining set_6']",2,dining room,dining set_1,fabric,9,10,"(-5.842, -5.586)","(-7.938, -4.312)",14
+"['fridge', 'appliance_1', 'appliance_2', 'cabinet_6', 'cabinet_8']",3,kitchen,cabinet_2,cabinet_7,5,7,"(-3.942, -1.508)","(-7.619, -1.335)",16
+[],4,bathroom,bath,door,23,5,"(-9.043, 0.128)","(-7.821, 1.423)",10
+"['rug_2', 'pillow_5']",5,living room,pillow_15,shelf_1,9,5,"(-2.304, -5.482)","(0.693, -3.429)",40
+['table_1'],6,living room,chair_1,chair_3,9,11,"(-1.041, -1.412)","(-2.44, -3.484)",17
+['nightstand_2'],7,bedroom,door_1,lamp_3,5,10,"(-7.817, -1.726)","(-11.451, -1.667)",17
+['shower curtain'],8,bathroom,bath,rod,6,9,"(-8.916, 1.987)","(-8.901, 1.607)",8
+['rug'],9,bathroom,shower,door_1,6,5,"(-6.033, -0.582)","(-3.118, -0.881)",11
+"['sofa', 'rug']",10,living room,door,window_4,5,5,"(-8.117, -1.01)","(-6.832, -6.905)",22
+['rug'],11,bedroom,chair_1,door,8,5,"(2.832, -1.177)","(0.79, -4.126)",16
+"['bed', 'table_1', 'rug']",12,bedroom,lamp_1,wardrobe,11,5,"(-4.665, -5.741)","(-2.341, -2.654)",18
+"['table', 'bed_1']",13,bedroom,lamp,door_1,12,5,"(-9.494, -9.094)","(-10.058, -6.08)",11
+[],14,bathroom,sink,radiator,7,7,"(-12.229, -4.291)","(-13.647, -4.499)",11
+[],15,office,door_1,chair_2,5,9,"(-5.159, -13.487)","(-5.167, -15.083)",12
+['shelf_1'],16,bedroom,mirror,table,6,19,"(1.983, -0.447)","(2.216, 0.691)",13
+['mirror_1'],17,bathroom,sink_2,mirror_2,5,4,"(6.279, -2.693)","(7.825, -0.11)",11
+"['bed', 'chest_2']",18,bedroom,chest_1,window_1,6,5,"(1.287, -6.881)","(4.324, -7.092)",11
+"['loveseat', 'sofa', 'table_1', 'lamp_2', 'table_3', 'rug']",19,living room,table_2,lamp_1,5,5,"(-7.39, -14.706)","(-5.167, -11.867)",15
+['island'],20,kitchen,cabinet_6,furniture_2,5,6,"(-10.301, -10.648)","(-10.616, -12.858)",25
+['toilet_2'],21,bathroom,window,towel,5,6,"(-6.155, -3.055)","(-5.779, -4.589)",9
+"['nightstand_1', 'bed', 'lamp_2']",22,bedroom,lamp_3,nightstand_2,13,5,"(23.811, -0.332)","(27.007, -0.432)",15
+['dresser_2'],23,living room,fabric_2,mirror_1,10,5,"(16.776, -8.165)","(17.29, -6.46)",12
+[],24,bedroom,lamp_1,curtain_2,7,6,"(12.146, -3.193)","(11.787, -4.162)",15
+['bathroom fixture_3'],25,bathroom,bathroom fixture_2,bin,5,9,"(17.523, -6.113)","(20.592, -8.047)",11
+['vanity'],26,bathroom,bin_2,toilet_1,5,15,"(25.37, -5.601)","(22.528, -7.898)",9
+[],27,bathroom,mat_2,shower,5,8,"(-18.437, 6.923)","(-22.499, 6.928)",14
+['rug'],28,bedroom,door_1,armchair,5,17,"(-16.441, 2.217)","(-22.3, 5.326)",10
+[],29,bedroom,door_1,tv,5,7,"(14.615, -6.686)","(14.657, -8.445)",13
+"['cabinet_5', 'shelves_2']",30,kitchen,cabinet_2,cabinet_4,5,5,"(17.381, -17.213)","(17.651, -16.906)",21
+['curtain'],31,bathroom,door,shower,5,7,"(-0.661, 3.032)","(-0.906, 4.958)",10
+['chair'],32,living room,desk,sign_2,5,4,"(5.098, 4.853)","(5.056, 5.333)",21
+"['cabinet_1', 'hood', 'cabinet_17']",33,kitchen,stove,cabinet_16,7,5,"(-8.68, -0.226)","(-11.017, 0.291)",23
+['bed'],34,bedroom,door_2,rug,5,5,"(-29.298, -14.605)","(-30.671, -11.233)",12
+[],35,office,cabinet_1,desk_1,6,5,"(-29.079, -22.323)","(-30.036, -20.892)",19
+"['ottoman_1', 'rug']",36,bedroom,ottoman_2,chair_2,21,11,"(-5.301, -22.302)","(-5.434, -19.72)",13
+['bathmat'],37,bathroom,towel rack,shower_2,5,5,"(-7.263, -0.132)","(-7.245, -1.012)",7
+['nightstand'],38,bedroom,picture_3,bed,5,5,"(-0.115, -1.93)","(-1.186, -0.959)",11
+"['bed', 'rug', 'dresser']",39,bedroom,tv,window_3,9,5,"(-21.923, -10.623)","(-23.236, -8.13)",13
+[],40,bedroom,window_2,nightstand,5,5,"(-23.236, -4.053)","(-23.042, -3.708)",12
+"['stairs_1', 'rack_1', 'painting']",41,living room,sofa_2,door_3,9,5,"(-7.061, -7.756)","(-4.298, -10.744)",23
+"['desk_2', 'chair']",42,office,desk_1,window_2,15,5,"(-1.498, -8.604)","(-2.143, -10.744)",7
+['table'],43,dining room,chair_4,chair_2,9,9,"(-2.303, -2.297)","(-2.853, -1.746)",8
+['island'],44,kitchen,furniture_4,furniture_1,6,7,"(-8.012, -3.868)","(-10.264, -1.503)",12
+"['cabinet_1', 'cabinet_5', 'cabinet_9']",45,kitchen,window_1,cabinet_15,5,5,"(-2.365, 1.95)","(-2.073, 1.109)",35
+"['sofa', 'rug', 'fireplace']",46,living room,window_2,shelves_2,5,6,"(-4.781, -5.649)","(-6.398, -2.081)",18
+"['rug_1', 'rug_2']",47,bedroom,lamp_1,window_2,13,5,"(-0.807, -0.935)","(2.609, 0.654)",22
+['bath_2'],48,bathroom,bath_1,cistern,6,11,"(-22.314, 13.255)","(-20.889, 12.37)",11
+"['chair_2', 'island', 'stove']",49,kitchen,ovenhood,chair_1,8,11,"(-6.081, 7.467)","(-8.188, 8.019)",20
+"['bed_1', 'rug']",50,bedroom,window_1,door_3,5,5,"(-18.224, 18.236)","(-20.386, 14.534)",19
+[],51,bathroom,rug,door,5,5,"(-11.022, 11.788)","(-10.851, 11.105)",5
+['table'],52,dining room,stool_4,rug,8,5,"(-8.683, 10.271)","(-7.863, 10.223)",8
+['bed'],53,bedroom,curtains_2,mirror_1,10,7,"(-9.975, -1.166)","(-7.037, -2.506)",13
+[],54,bathroom,holder,toilet,7,11,"(-7.222, -9.441)","(-6.98, -9.858)",8
+"['rug_2', 'table_2', 'sofa_1', 'chandelier']",55,living room,window_1,table_3,5,5,"(0.293, -0.072)","(-1.534, -1.9)",20
+"['bed_1', 'rug', 'nightstand_2', 'nightstand_3']",56,bedroom,clock_2,lamp_2,5,17,"(-1.242, -8.215)","(-4.136, -11.124)",19
+['bed'],57,bedroom,chest,window,5,5,"(8.185, 1.31)","(11.534, 0.246)",9
+[],58,living room,sofa,fabric_2,14,11,"(-0.363, -2.279)","(0.24, -0.599)",14
+"['lamp_2', 'bed']",59,bedroom,nightstand_1,fabric_1,5,10,"(-3.192, 3.688)","(0.234, 2.447)",19
+"['bed', 'rug_1', 'computer_1', 'lamp_4', 'chair', 'desk_1']",60,bedroom,nightstand_3,bin,5,17,"(-12.326, -14.4)","(-8.08, -17.999)",29
+"['rug', 'table']",61,dining room,stool_10,stool_9,7,9,"(-10.1, -7.415)","(-9.574, -6.887)",23
+[],62,bedroom,table,mirror_2,5,6,"(-1.764, -11.771)","(-1.836, -13.342)",13
+[],63,bedroom,table_1,fabric,5,10,"(-6.665, -14.845)","(-5.864, -15.039)",9
+['rug'],64,office,fabric,door,10,5,"(-0.617, -16.614)","(-4.187, -16.963)",12
+['door'],65,office,pouf,board,17,5,"(-10.864, -10.398)","(-13.341, -9.425)",15
+['table_2'],66,bathroom,door,window,5,5,"(-10.546, -6.411)","(-10.496, -9.076)",14
+"['stool_1', 'stool_3', 'island_2']",67,kitchen,board_1,stool_2,4,8,"(-9.442, -0.061)","(-9.086, -2.28)",19
+"['rug_1', 'fabric_1', 'bench', 'window_3', 'window_4']",68,living room,curtains,door_2,12,5,"(-1.942, -11.989)","(-7.022, -13.841)",24
+"['lamp_2', 'lamp_3', 'bed_1', 'bed_3', 'table_1', 'rug']",69,bedroom,lamp_1,table_2,7,17,"(-11.886, -0.373)","(-13.747, -2.29)",18
+"['cabinet_3', 'island_1']",70,kitchen,cabinet_4,board_1,5,4,"(-11.785, -7.976)","(-13.203, -7.677)",23
+['lamp_1'],71,living room,table_2,window_3,11,5,"(-17.183, -12.921)","(-19.538, -14.349)",17
+"['furniture', 'case']",72,kitchen,fridge,picture,5,6,"(-18.37, -10.549)","(-13.076, -5.045)",22
+[],73,bedroom,dresser,night table_3,26,12,"(-4.514, -8.662)","(-5.173, -10.605)",13
+"['table', 'chair_4']",74,dining room,window,chair_1,5,87,"(-17.676, -5.03)","(-18.835, -6.44)",9
+['lamp_1'],75,bedroom,lamp_2,pouf,29,40,"(12.046, -13.96)","(10.537, -15.714)",10
+"['rug', 'chair', 'computer']",76,bedroom,wardrobe,desk,5,14,"(-0.769, -12.092)","(2.226, -7.721)",13
+"['bath_2', 'mat']",77,bathroom,bath_1,rail,47,34,"(5.854, -16.511)","(4.302, -18.702)",11
+['rug'],78,living room,pouf,door_1,64,5,"(7.104, -6.844)","(10.722, -8.042)",11
+['bench'],79,bedroom,rug,window_2,19,5,"(-5.312, 2.428)","(-8.5, 2.029)",15
+"['rug_1', 'rug_2']",80,terrace,daybed_1,daybed_2,12,49,"(-9.293, 7.341)","(-9.293, 5.132)",11
+['rug'],81,dining room,lamp,furniture_7,55,15,"(-7.69, -2.382)","(-7.689, -2.452)",6
+['scale'],82,bathroom,bathroom fixture_4,door,48,5,"(3.586, -5.072)","(4.006, -3.544)",11
+['stool'],83,office,armchair,table_3,212,20,"(4.276, 1.83)","(5.749, 3.074)",13
+['mat'],84,bathroom,window_1,toilet,5,78,"(-8.344, -0.087)","(-5.583, -1.567)",11
+['rug'],85,bedroom,nightstand_3,blinds_1,9,16,"(-12.516, 6.344)","(-13.121, 10.872)",16
+[],86,kitchen,clock,door_1,30,5,"(-9.141, -4.887)","(-9.596, -3.726)",21
+"['rug', 'bed']",87,bedroom,door,television,5,12,"(-3.545, -12.259)","(-5.706, -16.161)",16
+"['lamp_2', 'rug', 'shelf', 'bed']",88,bedroom,television,night table_2,19,16,"(-5.909, -5.043)","(-0.81, -3.903)",16
+[],89,bathroom,vanity_2,rug,7,19,"(0.303, -1.18)","(-1.765, -2.333)",15
+['island'],90,kitchen,cabinet_7,stool_2,24,23,"(-1.396, -5.507)","(-4.601, -8.895)",24
+['bed'],91,bedroom,lamp_1,wardrobe_1,31,12,"(-7.513, -8.546)","(-6.735, -10.457)",12
+"['rug', 'sofa', 'bed']",92,bedroom,nightstand_2,dresser_2,16,23,"(-7.296, -0.408)","(-1.354, 2.059)",18
+"['blind_3', 'rug']",93,bedroom,window_3,door,5,5,"(-6.687, -18.968)","(-6.116, -14.954)",18
+"['rug_2', 'painting']",94,dining room,rug_1,chair,7,70,"(-9.651, -6.355)","(-10.958, -8.012)",21
+"['bathroom fixture', 'container']",95,bathroom,waste bin,holder,34,14,"(-3.775, -2.998)","(-4.278, -4.213)",11
+"['rug_1', 'nightstand', 'table_1']",96,bedroom,lamp,table_2,121,51,"(-0.816, -3.9)","(-1.89, -4.875)",21
+"['desk_1', 'desk_2']",97,bedroom,shelf_2,stool_2,13,57,"(-1.002, -9.897)","(-1.272, -9.31)",13
+['bed_1'],98,bedroom,tab_3,door,33,5,"(-6.989, 2.102)","(-5.134, -1.052)",14
+"['bed_2', 'lamp', 'rug_2', 'wardrobe']",99,bedroom,door_1,table_1,5,9,"(-4.421, -7.226)","(0.071, -8.767)",21
+"['fabric', 'piano']",100,bedroom,window_1,stool,5,20,"(0.679, 1.349)","(0.179, 1.006)",17
+['door_1'],101,dining room,sideboard,door_2,11,5,"(-14.494, -4.355)","(-14.729, -7.927)",17
+[],102,living room,sofa_1,picture,42,7,"(-8.326, -8.539)","(-7.49, -8.92)",8
+[],103,bathroom,toilet_2,toilet_3,21,21,"(-6.212, -8.786)","(-6.219, -8.523)",10
+['mat_2'],104,bathroom,door_1,ladder,5,25,"(-4.1, -1.4)","(-4.429, -0.098)",11
+['rug'],105,bedroom,nightstand,television,21,21,"(-3.266, -8.711)","(-2.543, -4.601)",11
+"['chair', 'table']",106,bedroom,window_2,desk,5,16,"(-8.234, -8.52)","(-7.867, -5.418)",7
+"['desk', 'chair']",107,bedroom,bed_2,computer_2,65,28,"(-7.546, 3.861)","(-5.563, 5.258)",9
+"['rug', 'chaise longue']",108,living room,armrest,window,73,5,"(-8.503, 2.32)","(-8.535, 1.493)",13
+['sofa_1'],109,living room,door,sofa_2,5,70,"(-9.372, -5.206)","(-12.09, -1.609)",14
+"['desk', 'rug']",110,bedroom,computer,window,32,5,"(-4.448, 0.999)","(-4.949, 2.488)",15
+[],111,bathroom,trash can,pan,33,39,"(-1.284, -0.251)","(-0.433, -0.452)",9
+[],112,bedroom,bed,curtain_2,13,23,"(-5.929, 0.639)","(-7.598, 0.515)",13
+"['holder_2', 'seat']",113,bedroom,bin,holder_1,41,12,"(-18.086, -5.789)","(-17.715, -4.665)",9
+"['rug', 'bed']",114,bedroom,wardrobe,nightstand_1,11,15,"(-10.679, -22.3)","(-14.707, -23.757)",12
+"['nightstand_1', 'bed', 'rug', 'bench']",115,bedroom,wardrobe,lamp_2,12,61,"(-7.814, -16.186)","(-11.575, -18.153)",13
+[],116,bedroom,print_2,print_1,8,8,"(-6.981, -20.13)","(-9.644, -20.13)",11
+"['stove', 'rug', 'lamp_1']",117,bedroom,window_2,nightstand_2,5,12,"(-2.707, -23.99)","(-0.41, -20.613)",13
+"['lamp_2', 'bed', 'rug']",118,bedroom,nightstand,door,15,5,"(-3.393, -17.317)","(-1.898, -14.226)",12
+['bed_2'],119,bedroom,fabric_2,door,32,5,"(-47.618, 7.283)","(-47.232, 4.19)",12
+"['mat', 'vanity_1']",120,bathroom,door_1,vanity_2,5,11,"(-7.415, 2.967)","(-8.287, 3.935)",10
+['rug'],121,bedroom,dresser,bed_2,25,19,"(-5.015, 3.954)","(-4.582, 0.489)",11
+"['rug', 'toilet_1']",122,bathroom,door,ring_3,5,15,"(-12.058, -2.587)","(-12.975, -0.426)",12
+[],123,bedroom,bed_1,table_5,42,46,"(-12.951, -4.047)","(-12.01, -3.378)",9
+"['furniture', 'rug', 'curtain_1']",124,bedroom,window_1,door_2,5,5,"(7.33, -0.167)","(5.076, -4.515)",18
+"['rug', 'curtain_3', 'nightstand_1']",125,bedroom,window_2,bed,5,21,"(7.2, -13.084)","(8.671, -12.008)",26
+['sink'],126,bathroom,mat,bin,25,50,"(10.131, -4.32)","(10.689, -3.33)",14
+"['island_1', 'mat_1', 'cabinet_10', 'mat_5']",127,kitchen,cabinet_5,shelf,10,7,"(-8.182, -7.715)","(-8.494, -13.033)",36
+"['rug', 'dining table_1']",128,dining room,dining table_5,door,7,5,"(-4.014, -10.663)","(-3.357, -13.208)",16
+['rug'],129,living room,chair,cart,9,5,"(-5.876, -2.897)","(0.747, -4.053)",24
+"['rug', 'drumshade', 'sheepskin']",130,bedroom,bag,mirror_3,11,8,"(-4.679, -1.243)","(-1.936, -3.332)",16
+[],131,bedroom,bed,mirror,5,5,"(-1.071, -7.794)","(-2.875, -7.037)",9
+['wall_1'],132,bedroom,wall_2,bed,5,5,"(-0.062, -3.032)","(-2.377, -1.538)",13
+"['rug', 'shelf']",133,bedroom,door,chair,5,10,"(-9.169, -3.297)","(-11.704, -2.885)",10
+"['rug_1', 'sofa_2', 'sofa_3', 'sofa_4']",134,living room,door_1,trunk,5,5,"(-0.668, 2.059)","(0.142, -2.327)",36
+"['table_1', 'lamp', 'rug']",135,kitchen,table_2,chair_1,7,8,"(6.718, -3.009)","(8.821, -1.88)",32
+"['chest', 'rug']",136,bedroom,door_1,tv,5,7,"(-5.47, -13.783)","(-8.066, -12.513)",17
+"['cabinet_3', 'island_1']",137,kitchen,blind,cabinet_6,5,5,"(-0.15, -11.065)","(-2.163, -11.954)",21
+"['rug_1', 'stove']",138,living room,chair,drape_2,8,11,"(-8.511, -8.239)","(-9.282, -6.612)",22
+"['bath', 'lamp_1', 'bed']",139,bedroom,table_1,door_3,17,5,"(-2.742, -1.315)","(-7.011, -2.248)",19
+"['desk', 'lamp_4']",140,bedroom,lamp_3,fabric_1,5,10,"(-8.772, -7.979)","(-8.769, -9.657)",20
+[],141,bedroom,fabric,window,8,5,"(-16.765, 1.389)","(-16.897, 1.382)",14
+['dresser'],142,bedroom,tv,door_2,8,5,"(-6.117, -8.726)","(-10.179, -8.087)",12
+['island'],143,kitchen,stool_1,cabinet_7,7,5,"(-8.628, -2.656)","(-9.976, -0.073)",15
+"['bed', 'lamp_2', 'lamp_3']",144,bathroom,rug,table_2,5,5,"(-9.824, 2.938)","(-10.981, 4.521)",15
+[],145,bedroom,fireplace,nightstand_2,5,6,"(-16.965, -4.88)","(-16.99, -3.653)",13
+"['desk', 'bed_2']",146,bedroom,door,picture_6,5,5,"(-9.286, 13.456)","(-6.103, 13.258)",18
+['rug'],147,rec/game,door,stool,5,5,"(-2.946, -4.189)","(-0.515, -6.468)",10
+[],148,bathroom,shower,shelf,5,5,"(-14.663, 1.297)","(-16.199, -0.665)",6
+[],149,bedroom,map_2,sign,4,5,"(-13.001, 8.467)","(-12.691, 7.915)",15
+"['sofa_1', 'sofa_4', 'rug']",150,living room,loveseat_3,chair_1,6,17,"(-4.598, 8.421)","(1.153, 9.667)",15
+[],151,bedroom,curtain_4,curtain_1,8,8,"(-5.255, -5.335)","(-4.057, -5.335)",17
+['rug'],152,bedroom,dresser,window,7,5,"(-7.027, -2.041)","(-9.007, -0.069)",10
+"['cabinet_6', 'stool_1']",153,kitchen,stool_2,window_1,10,5,"(1.918, -2.796)","(2.299, -5.405)",21
+"['bed_2', 'rug', 'desk_5']",154,bedroom,pouf_2,table,9,5,"(-8.239, 9.136)","(-8.838, 5.772)",20
+['rug'],155,bedroom,dresser,bed_1,5,5,"(-3.975, -2.885)","(-2.909, -5.011)",27
+['sink'],156,bathroom,cabinet,shower,5,5,"(-7.079, -1.153)","(-4.95, -2.4)",10
+[],157,bathroom,bin,shower,9,6,"(-8.107, 0.233)","(-7.748, -0.396)",10
+"['rug', 'wardrobe']",158,bedroom,door_2,chest,5,5,"(-6.229, 0.933)","(-5.28, 6.443)",22
+"['rug', 'bedroom furniture_2']",159,bedroom,door,instrument,5,5,"(0.06, 8.008)","(6.322, 6.366)",18
+[],160,bedroom,furniture,trunk_1,19,7,"(4.544, 5.19)","(6.254, 5.421)",10
+[],161,bedroom,door_1,bed,5,11,"(-10.78, -8.164)","(-8.232, -7.024)",14
+[],162,bedroom,chair_2,desk,13,9,"(-9.746, -13.523)","(-10.18, -13.517)",11
+['kitchen'],163,kitchen,window_3,bar set_2,5,9,"(-1.598, -7.243)","(-3.994, -8.753)",13
+['bed_2'],164,bedroom,tv,picture_3,9,5,"(-14.697, -3.913)","(-15.676, -2.26)",10
+"['table_1', 'rug_1', 'rug_2', 'sofa_1']",165,living room,sofa_2,chair_7,9,13,"(1.096, -4.183)","(-4.51, -4.144)",27
+"['curtain_1', 'rug', 'nightstand_1', 'lamp_2']",166,bedroom,window_2,window_4,5,5,"(1.717, -11.876)","(-1.118, -12.611)",15
+"['rug', 'entertainment center_2', 'table_3']",167,living room,shelf_2,tv,6,8,"(-11.256, -0.407)","(-6.473, 1.725)",21
+['mat'],168,bathroom,door,curtain,5,10,"(-2.615, -5.57)","(-2.338, -2.706)",8
+['tv'],169,living room,clock,entertainment center_1,6,9,"(-5.888, -4.383)","(-6.103, -4.415)",9
+[],170,bathroom,appliance_2,sink,10,8,"(-4.94, 2.576)","(-3.067, 1.667)",6
+"['appliance_1', 'rug_1', 'cabinet_5']",171,kitchen,hood,cabinet_1,5,6,"(-8.926, 2.088)","(-5.804, 3.112)",24
+[],172,bathroom,toilet_2,cabinet,11,5,"(1.86, 5.23)","(3.194, 3.466)",15
+['island'],173,kitchen,kitchen appliance_2,stool,5,6,"(-2.63, -1.43)","(-6.259, -1.784)",14
+[],174,rec/game,door,stool,5,5,"(0.006, -6.783)","(-1.341, -6.081)",6
+"['desk_1', 'chair']",175,office,door,desk_2,5,6,"(1.675, -2.6)","(-1.508, -1.937)",9
+"['curtains_2', 'rug']",176,office,curtains_5,window_6,8,5,"(-25.797, -1.681)","(-22.607, -5.385)",20
+"['trunk', 'tv_1']",177,bedroom,rug,dresser,5,5,"(-3.377, -17.6)","(-3.434, -19.294)",25
+[],178,bedroom,chest,rug_2,8,5,"(-4.051, -6.177)","(-4.261, -6.163)",11
+[],179,bedroom,door_2,door_1,5,5,"(4.176, -1.834)","(6.349, -0.308)",15
+"['table', 'bridge', 'appliance_2']",180,kitchen,appliance_1,cabinet_7,5,5,"(-2.633, -9.076)","(-0.397, -8.655)",20
+[],181,office,chair,desk,10,5,"(-8.528, -6.832)","(-8.576, -7.273)",10
+[],182,bathroom,bathroom fixture_2,chandelier_2,11,17,"(-13.667, 5.919)","(-14.384, 4.967)",10
+[],183,bedroom,door_2,door_3,5,5,"(-9.507, -1.727)","(-10.349, -2.256)",19
+[],184,living room,pillow_1,rug,25,5,"(-4.349, -4.875)","(-5.632, -4.715)",13
+[],185,bedroom,wardrobe,door_2,5,5,"(-4.226, -1.268)","(-6.326, -2.293)",7
+['mat_1'],186,bathroom,bath,blinds_2,7,6,"(-5.558, 30.339)","(-4.826, 29.422)",8
+"['stand_2', 'window_1']",187,bedroom,painting,lamp,5,17,"(-3.131, 30.888)","(-2.481, 28.163)",11
+['rug_2'],188,bedroom,mirror_2,chair,9,10,"(-2.776, -5.522)","(-0.944, -5.558)",16
+['island'],189,kitchen,stool_3,lamp_1,9,15,"(30.952, -26.052)","(31.362, -25.789)",17
+"['rug', 'sofa']",190,office,print_1,lamp_2,5,8,"(-3.434, 1.231)","(-6.214, 0.375)",19
+"['organizer_1', 'organizer_2']",191,familyroom,door_2,board,5,7,"(-2.695, 4.367)","(-5.127, 4.47)",21
+[],192,bathroom,door,shower,5,5,"(-5.498, -6.276)","(-5.248, -9.354)",7
+"['dresser', 'window_3']",193,bedroom,fabric,tv,6,7,"(-0.859, -9.735)","(-2.742, -9.792)",16
+['shower curtain'],194,bedroom,door,bathtub_2,5,5,"(-4.71, -6.265)","(-3.971, -8.422)",11
+[],195,bedroom,bed_1,locker_1,9,5,"(-9.902, -6.456)","(-12.192, -6.795)",14
+['bed'],196,bedroom,door_1,rug,5,5,"(-14.026, -5.461)","(-15.013, -6.402)",15
+['toilet_1'],197,bathroom,window,door,5,5,"(-16.275, -3.11)","(-14.555, -4.8)",10
+['holder'],198,bathroom,vanity_3,shower,5,5,"(-7.079, -3.375)","(-8.83, -3.55)",10
+"['table_1', 'shelf_2', 'shelf_3', 'table_2', 'ottoman']",199,living room,lamp_1,rug,10,5,"(-10.027, -6.88)","(-12.299, -6.886)",15
