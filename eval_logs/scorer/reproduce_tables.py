@@ -12,7 +12,7 @@ base/reasoning_models_accuracy_by_{full,valid} and *_token_limit).
 Shortest-path collision validity needs the layouts
 (https://huggingface.co/datasets/OldDelorean/FloorplanQA-Layouts); without
 --layouts those cells are skipped. Raw responses are Git LFS files: fetch them
-first with `git lfs pull --include="eval_logs/responses/json_only/**"`.
+first with `git lfs pull --exclude="" --include="eval_logs/responses/json_only/**"`.
 """
 import argparse
 import csv
@@ -46,7 +46,8 @@ def main():
         refs = list(csv.DictReader(open(ROOT / f"references/{task}/{cohort}.csv")))
         resp = ROOT / files[stem].replace("<task>", task).replace("<cohort>", cohort)
         if resp.stat().st_size < 1024 and resp.read_bytes().startswith(b"version https://git-lfs"):
-            raise SystemExit(f"{resp} is a Git LFS pointer; run `git lfs pull` first")
+            raise SystemExit(f"{resp} is a Git LFS pointer; run "
+                             '`git lfs pull --exclude="" --include="eval_logs/responses/json_only/**"` first')
         rows = S.score_file(task, cohort, resp, refs, layouts_dir=args.layouts,
                             processes=args.processes)
         summaries[(task, cohort, stem)] = S.summarize(rows)

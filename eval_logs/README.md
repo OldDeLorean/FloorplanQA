@@ -20,9 +20,9 @@ tables (`graded/`, 17 MB) and the small CSVs. Raw responses (~370 MB) and prompt
 ```bash
 git lfs install
 git clone https://github.com/OldDeLorean/FloorplanQA.git && cd FloorplanQA
-git lfs pull --include="eval_logs/graded/**"                       # graded tables (included by default)
-git lfs pull --include="eval_logs/responses/json_only/max_box/**,eval_logs/responses/json_only/repositioning/**"
-git lfs pull --include="eval_logs/prompts/**,eval_logs/responses/**"  # everything
+# --exclude="" overrides the default exclusion of responses/ and prompts/ (see .lfsconfig)
+git lfs pull --exclude="" --include="eval_logs/responses/json_only/max_box/**,eval_logs/responses/json_only/repositioning/**"
+git lfs pull --exclude="" --include="eval_logs/**"                   # everything (~390 MB)
 ```
 
 Layouts are the Hugging Face release
@@ -103,7 +103,7 @@ Answers that cannot be parsed are wrong. Collision validity requires the layouts
 
 ```bash
 pip install numpy pandas shapely
-git lfs pull --include="eval_logs/responses/json_only/**"
+git lfs pull --exclude="" --include="eval_logs/responses/json_only/**"
 # layouts: download OldDelorean/FloorplanQA-Layouts and pass its layouts/ folder
 python eval_logs/scorer/reproduce_tables.py --layouts /path/to/FloorplanQA-Layouts/layouts
 python eval_logs/scorer/reproduce_tables.py --tasks max_box repositioning     # faster subset, no layouts needed
