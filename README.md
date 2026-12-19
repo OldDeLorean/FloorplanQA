@@ -35,7 +35,6 @@
 
 <p>TL;DR: FloorplanQA asks LLMs eight families of geometric questions (distance, view angle, free space, max box, placement, visibility, repositioning, shortest path) over structured JSON floorplans, and shows that models answering shallow queries often fail to respect physical constraints.</p>
 </div>
->>>>>>> 2426712 (Add per-question evaluation logs and publication scorer; new README header)
 
 Code release for **FloorplanQA**, a benchmark of spatial-reasoning questions over
 top-down floorplan layouts. The repository contains the layout-rendering
