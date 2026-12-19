@@ -31,13 +31,17 @@ const TASKS = [
 
 
 const BIBTEX = `@inproceedings{rodionov2025floorplanqa,
-  title     = {FloorplanQA: A Benchmark for Spatial Reasoning in LLMs
+  title     = {{F}loorplan{QA}: A Benchmark for Spatial Reasoning in {LLM}s
                using Structured Representations},
   author    = {Rodionov, Fedor and Eldesokey, Abdelrahman and Birsak, Michael
                and Femiani, John and Ghanem, Bernard and Wonka, Peter},
-  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
-  year      = {2025},
-  address   = {Seoul, South Korea}
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages     = {105474--105511},
+  year      = {2026},
+  volume    = {306},
+  series    = {Proceedings of Machine Learning Research},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/rodionov26a.html}
 }`;
 
 const ABSTRACT = `We introduce FloorplanQA, a diagnostic benchmark for evaluating spatial reasoning in
@@ -417,6 +421,33 @@ function PaperPage() {
           )}
           <li style={{ borderTop: '1px solid var(--rule)', padding: 0, height: 0, listStyle: 'none' }} />
         </ol>
+        <Figure caption="Left: Shortest Path in a living room. The ground-truth path (purple) keeps clear of the furniture; gpt-oss-120B's answer (red) cuts through an armchair. 14 of 15 models fail this question. Right: a Placement question: can a 2.5 × 1.0 m antique storage chest be placed without overlapping walls or furniture?">
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: '1.11fr 1fr',
+            gap: 14,
+            alignItems: 'end'
+          }}>
+            {[
+            { src: 'assets/fail-shortest-path.png', label: 'Shortest path · failure' },
+            { src: 'assets/task-placement.png', label: 'Placement' }].
+            map(({ src, label }) =>
+            <div key={src} style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                <div style={{ background: '#fff', border: '1px solid var(--rule)' }}>
+                  <img src={src} alt={label} style={{ width: '100%', display: 'block' }} />
+                </div>
+                <div style={{
+                fontFamily: 'var(--mono)',
+                fontSize: 10.5,
+                letterSpacing: '0.08em',
+                textTransform: 'uppercase',
+                color: 'var(--muted)',
+                textAlign: 'center'
+              }}>{label}</div>
+              </div>
+            )}
+          </div>
+        </Figure>
       </Section>
 
       <Section number="06" title="Vision–language ablation">

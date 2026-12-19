@@ -47,6 +47,23 @@ verify the pipeline end-to-end.
 > and the scorer that produced the paper's tables are in [`eval_logs/`](eval_logs/).
 > This repository contains the **code** plus example layouts.
 
+## Examples
+
+<table>
+  <tr>
+    <th>Shortest Path: a typical failure</th>
+    <th>Placement</th>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/fail-shortest-path.png" height="280" alt="Shortest path failure"></td>
+    <td><img src="docs/assets/task-placement.png" height="280" alt="Placement question"></td>
+  </tr>
+  <tr>
+    <td>Ground-truth path (purple) vs. gpt-oss-120B's answer (red), which cuts through an armchair. 14 of 15 models fail this question.</td>
+    <td>Can a 2.5 × 1.0 m antique storage chest be placed without overlapping walls or furniture?</td>
+  </tr>
+</table>
+
 ## What's here
 
 ```
@@ -118,7 +135,7 @@ Released under the MIT license (see `LICENSE`).
 If you use FloorplanQA in your work, please cite:
 
 ```bibtex
-@inproceedings{pmlr-v306-rodionov26a,
+@inproceedings{rodionov2025floorplanqa,
   title     = {{F}loorplan{QA}: A Benchmark for Spatial Reasoning in {LLM}s
                using Structured Representations},
   author    = {Rodionov, Fedor and Eldesokey, Abdelrahman and Birsak, Michael
