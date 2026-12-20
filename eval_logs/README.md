@@ -84,9 +84,13 @@ The text after the last `</think>` is searched for the final answer (regexes in 
 `numpy.isclose(a, b, rtol=t, atol=t)` accepts `|reference − prediction| ≤ t + t·|prediction|`. Besides the relative
 tolerance described in the paper, this also accepts differences of up to `t` units (0.02 m, m² or degrees;
 0.05 m² for Free Space), e.g. 0.10 m for a reference of 0.09 m. `grade_relative_only` gives the strictly relative
-version, `|reference − prediction| ≤ t·|reference|`. Model rankings are the same under both.
+version, `|reference − prediction| ≤ t·|reference|`. Averaged over the four room sets, the model order is the
+same under both for View Angle, Free Space and Repositioning; in Pair Distance (4 pairs) and Max Box (1 pair),
+models less than 2 points apart swap places.
 
-Answers that cannot be parsed are wrong. Collision validity requires the layouts and the pathfinder in
+Answers that cannot be parsed are wrong, with one exception: in Placement, any answer other than `true`
+(including an unparseable one) counts as `false`, so it is graded correct when the reference is False
+(57 of 26,554 completed Placement answers). Collision validity requires the layouts and the pathfinder in
 `src/qa_generation/shortest_path/`.
 
 ### Denominators and attempts
