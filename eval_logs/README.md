@@ -134,3 +134,9 @@ The 13 cells that differ:
 - **12 drop-rate cells** (Max Box, View Angle and Shortest Path for some standard models; Free Space, living rooms, for
   DeepSeek-R1): differences of 0.2–2.8 points. The accuracy-on-completed-answers table for the same cells
   agrees with the logs. The per-question `failure` column shows what was dropped in each case.
+
+## License
+
+The logs (everything in `eval_logs/` except `scorer/`) are released under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see [`LICENSE-DATA`](../LICENSE-DATA)).
+The scorer is MIT-licensed, like the rest of the code.
