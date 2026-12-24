@@ -139,4 +139,4 @@ The 13 cells that differ:
 
 The logs (everything in `eval_logs/` except `scorer/`) are released under
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see [`LICENSE-DATA`](../LICENSE-DATA)).
-The scorer is MIT-licensed, like the rest of the code.
+The scorer is under the MIT + NO CLAUDE License (MITNC-1.0, see [`LICENSE`](../LICENSE)), like the rest of the code.

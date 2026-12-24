@@ -7,7 +7,8 @@ Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 This covers the layouts released on Hugging Face
 (https://huggingface.co/datasets/OldDelorean/FloorplanQA-Layouts) and, in this
 repository, eval_logs/ (except eval_logs/scorer/), data/examples/ and figures/.
-The source code is licensed separately under the MIT license (see LICENSE).
+The source code is licensed separately under the MIT + NO CLAUDE License
+(MITNC-1.0, see LICENSE).
 
 The HSSD layouts are derived from the Habitat Synthetic Scenes Dataset
 (https://huggingface.co/datasets/hssd/hssd-hab), which is itself released

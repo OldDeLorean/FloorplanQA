@@ -14,7 +14,7 @@
   <a href="https://arxiv.org/abs/2507.07644"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2507.07644-b31b1b?logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/datasets/OldDelorean/FloorplanQA-Layouts"><img alt="HF Layouts" src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Layouts-ffc107"></a>
   <a href="eval_logs/"><img alt="Evaluation Logs" src="https://img.shields.io/badge/📊%20Eval%20Logs-per--question-2e7d32"></a>
-  <a href="LICENSE"><img alt="Code License: MIT" src="https://img.shields.io/badge/Code-MIT-green"></a>
+  <a href="LICENSE"><img alt="Code License: MIT + NO CLAUDE" src="https://img.shields.io/badge/Code-MITNC--1.0-green"></a>
   <a href="LICENSE-DATA"><img alt="Data License: CC BY-NC 4.0" src="https://img.shields.io/badge/Data-CC%20BY--NC%204.0-lightgrey"></a>
 </div>
 
@@ -129,7 +129,7 @@ top-down view while keeping furniture positions fixed. Requires
 
 ## License
 
-- **Code** (`src/`, `scripts/`, `eval_logs/scorer/`): MIT license (see [`LICENSE`](LICENSE)).
+- **Code** (`src/`, `scripts/`, `eval_logs/scorer/`): MIT + NO CLAUDE License (MITNC-1.0), see [`LICENSE`](LICENSE).
 - **Data** (the layouts on Hugging Face, `eval_logs/` except the scorer, `data/examples/`, `figures/`):
   [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)
   (see [`LICENSE-DATA`](LICENSE-DATA)). The HSSD layouts are derived from
